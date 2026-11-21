@@ -9,7 +9,7 @@
 - [x] Python (3.15.2)
 - [x] Project folder + starter files
 - [x] Python virtual environment (.venv, Python 3.15.2)
-- [ ] Create GitHub repo `dzud-risk` (private for now) and upload
+- [x] Create GitHub repo `dzud-risk` (private for now) and upload (2026-11-20)
 - [ ] Log in to Claude Code from this folder
 
 ## Phase 1: Livestock panel (Dec 2026 break)
