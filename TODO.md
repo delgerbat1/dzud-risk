@@ -1,0 +1,26 @@
+# TODO
+
+## Phase 0: Setup (Nov 2026)
+- [x] Feasibility research
+- [x] Check macOS version (26.6)
+- [x] GitHub account (delgerbat1)
+- [x] git (2.50.1)
+- [x] Claude Code (2.1.330)
+- [x] Python (3.15.2)
+- [x] Project folder + starter files
+- [x] Python virtual environment (.venv, Python 3.15.2)
+- [ ] Create GitHub repo `dzud-risk` (private for now) and upload
+- [ ] Log in to Claude Code from this folder
+
+## Phase 1: Livestock panel (Dec 2026 break)
+- [ ] Test whether the NSO PxWeb API works; otherwise download manually
+- [ ] Download counts (021V1), losses (029V1), disease deaths (013V3)
+- [ ] Find herder household table
+- [ ] Translate headers; build soum crosswalk
+- [ ] Reproduce 2024 national total (57,647.9 thousand head)
+- [ ] Audit: units, joins, missing values
+
+## Phase 2: Climate merge
+- [ ] Pull Open-Meteo data per soum
+- [ ] Aggregate to winters; merge
+- [ ] Codebook, README, publish repo, Zenodo DOI
