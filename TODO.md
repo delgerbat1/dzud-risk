@@ -13,7 +13,7 @@
 - [ ] Log in to Claude Code from this folder
 
 ## Phase 1: Livestock panel (Dec 2026 break)
-- [ ] Test whether the NSO PxWeb API works; otherwise download manually
+- [x] Test whether the NSO PxWeb API works (yes, 2026-11-20; scripts/01_test_download.py)
 - [ ] Download counts (021V1), losses (029V1), disease deaths (013V3)
 - [ ] Find herder household table
 - [ ] Translate headers; build soum crosswalk

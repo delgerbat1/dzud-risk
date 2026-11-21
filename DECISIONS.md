@@ -13,3 +13,6 @@ Mongolia's existing index insurance (IBLI) pays on soum-level mortality by speci
 
 ## D4 (2026-11-20): Do not claim "first" soum-level dataset
 Colorado State University published soum-level livestock numbers 1970–2014 (Angerer & Jamiyansharav, 2020). Our contribution: to 2025, includes losses, climate merge, boundary crosswalk, English codebook.
+
+## D5 (2026-11-20): Verification benchmark = final figures, not first releases
+Test download (scripts/01_test_download.py) matched NSO's published national totals for 2021, 2022 and 2023 for every species (within 0.1 thousand head). 2024 differed slightly (Total +1.8 thousand head, 0.003%). Likely reason: the bulletin printed the first (preliminary) 2024 count, and the database (updated Aug 2026) holds a revised count. This reason is UNVERIFIED; confirm with a later NSO publication that shows a 2024 column. Rule: the database is our source of truth; we record its download date.
