@@ -8,3 +8,5 @@
 - **L6:** Soum names and borders change over time; some soum-years may be merged or dropped.
 - **L7:** NSO units are thousand heads, but published with 3 decimals, so counts are exact to the head (checked 2026-11-20).
 - **L8:** NSO revises recent years after first release. Figures for the latest year may change; every file records its download date.
+- **L9:** Soum-level losses on the NSO portal start in 2012. Earlier dzuds (1999-2002, 2009/10) can be analysed at aimag level only, unless older soum data is found.
+- **L10:** Before 2014 the portal's soum list is today's 341 soums; soums that were merged, split or renamed are missing, so soum totals fall 1-4% short of aimag totals. The 2009 national total (44,023.9 thousand) is 42.7 thousand above the sum of aimags; reason unknown.

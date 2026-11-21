@@ -14,7 +14,8 @@
 
 ## Phase 1: Livestock panel (Dec 2026 break)
 - [x] Test whether the NSO PxWeb API works (yes, 2026-11-20; scripts/01_test_download.py)
-- [ ] Download counts (021V1), losses (029V1), disease deaths (013V3)
+- [x] Download counts (021V1), losses (029V1), disease deaths (013V3) - soum/aimag, all years (2026-11-20)
+- [ ] Search for soum-level losses before 2012 (old NSO database, aimag yearbooks)
 - [ ] Find herder household table
 - [ ] Translate headers; build soum crosswalk
 - [ ] Reproduce 2024 national total (57,647.9 thousand head)

@@ -16,3 +16,11 @@ Colorado State University published soum-level livestock numbers 1970–2014 (An
 
 ## D5 (2026-11-20): Verification benchmark = final figures, not first releases
 Test download (scripts/01_test_download.py) matched NSO's published national totals for 2021, 2022 and 2023 for every species (within 0.1 thousand head). 2024 differed slightly (Total +1.8 thousand head, 0.003%). Likely reason: the bulletin printed the first (preliminary) 2024 count, and the database (updated Aug 2026) holds a revised count. This reason is UNVERIFIED; confirm with a later NSO publication that shows a 2024 column. Rule: the database is our source of truth; we record its download date.
+
+## D6 (2026-11-20): Two-level panel: soum 2012-2025, aimag 1971-2025
+Full download (scripts/02_download_nso_livestock.py, 2026-11-20) showed:
+- Adult losses (DT_NSO_1001_029V1): soum-level values exist only from 2012 (340 soums in 2012, 338 in 2013, all 341 from 2014). For 1971-2011 only aimag and national values exist; soum cells are "..".
+- Livestock counts (DT_NSO_1001_021V1): soums add up exactly to aimags from 2014. For 1970-2013 soums cover about 96-99% of the aimag total and 11-36 soums have no value, because the portal lists today's 341 soums only.
+- Disease deaths (DT_NSO_1001_013V3): 1991-2025, soum values for all years; small soum-vs-aimag gaps before 2012.
+Decision: build (1) a soum-year panel for 2012-2025 (winters 2011/12 to 2024/25, incl. the 2023/24 dzud) and (2) an aimag-year panel for 1971-2025 (incl. 1999-2002 and 2009/10 dzuds). The soum panel is the main basis-risk analysis; the aimag panel gives the long history.
+Open question (UNVERIFIED): soum-level losses before 2012 probably exist in older NSO databases or aimag yearbooks (the insurance scheme used soum mortality from 2006). Search later; do not assume.
