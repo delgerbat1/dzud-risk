@@ -108,3 +108,7 @@ New columns: a_soil_moist_pct_normal (top-soil moisture Sep-Oct before the winte
 - 2022/23 nationally: autumn soil moisture 85% of normal (somewhat dry); snow density about normal (-1 kg/m3). So ice-crust snow does not explain 2022/23 in this data; a dry autumn might contribute a little.
 - Caution: soil-moisture percentages can be extreme in very dry desert soums with a tiny normal (max 403%); snow density is blank for soum-winters with no snow-covered month (225 rows).
 Running list of candidate explanations for 2022/23: cold spring (D16), dry autumn (weak), record herd size, pasture condition (to add: MODIS NDVI).
+
+## D18 (2026-11-23): Daily data for key winters postponed
+scripts/06e_download_daily_key_winters.py (daily minimum temperature and snow depth, Nov-May of 2022/23 and 2023/24) waited about 8 hours in the Copernicus queue without starting and was stopped. Daily data was optional: the project uses monthly ERA5-Land (D14). Limitation L14 (monthly averages can hide short extremes) remains. Revisit in Phase 3 only if a specific question needs daily data; the script is kept and can be rerun as is.
+Evidence (CDS 'Your requests' page, 2026-11-23 09:40): the daily-statistics product allows 60 requests running at once and had 2,336 waiting; one one-month daily request submitted 2026-11-22 22:05 finished 9 h 22 min later. At that speed the 8 key-winter requests would take days.
