@@ -47,4 +47,5 @@
 - [x] First test of April-May (D16): little effect at soum level; cold spring may matter
 - [ ] Phase 3: add pasture condition (MODIS NDVI) and herd size relative to pasture as candidate explanations
 - [x] Extra monthly ERA5-Land: soil moisture + snow density 1970-2025 (D17)
+- [ ] Daily ERA5-Land for 2022/23 and 2023/24, Nov-May (scripts/06e; started overnight 2026-11-23): look for short cold snaps hidden by monthly averages (L14)
 - [ ] Design 3-4 transparent weather triggers; compare with the 6% / 10% mortality index
