@@ -46,5 +46,5 @@
 - [ ] Delgerbat: check the Mongolian sources in docs/insurance_scheme_notes.md (translations, numbers, UNVERIFIED items)
 - [x] First test of April-May (D16): little effect at soum level; cold spring may matter
 - [ ] Phase 3: add pasture condition (MODIS NDVI) and herd size relative to pasture as candidate explanations
-- [ ] Extra monthly ERA5-Land: soil moisture + snow density 1970-2025 (scripts/06d_download_extra_monthly.py; downloading overnight 2026-11-23)
+- [x] Extra monthly ERA5-Land: soil moisture + snow density 1970-2025 (D17)
 - [ ] Design 3-4 transparent weather triggers; compare with the 6% / 10% mortality index

@@ -30,6 +30,11 @@ Columns (see docs/codebook.csv):
   sp_temp_anom_c             average temperature Apr-May (Y) minus normal (spring after the winter)
   sp_snow_anom_cm            average snow depth Apr-May (Y) minus normal
   sp_snowfall_pct_normal     snowfall Apr-May (Y) as % of normal (late storms)
+  a_soil_moist_pct_normal    top-soil moisture Sep-Oct (Y-1) as % of normal (dry autumn = poor pasture)
+  w_snow_density_kgm3        average snow density Nov-Mar, months with snow cover only (kg/m3)
+  w_snow_density_anom        w_snow_density_kgm3 minus the 1991-2020 normal (positive = denser, icier snow)
+  (soil moisture and snow density come from scripts/06d_download_extra_monthly.py; if those
+   files are missing, these columns are left blank)
   weather_n_cells, weather_cell_method, weather_missing_months
 Units: temperature K -> C; snow depth m -> cm; precipitation and snowfall are
 stored as metres per day -> x1000 x days in month (ECMWF guidance; D12).
@@ -96,7 +101,8 @@ def load_monthly():
     data = defaultdict(list)
     lats = lons = None
     for group, names in (("temp_snowdepth", {"t2m": ["t2m"], "sde": ["sde", "sd"]}),
-                         ("precip_snowfall", {"tp": ["tp"], "sf": ["sf"]})):
+                         ("precip_snowfall", {"tp": ["tp"], "sf": ["sf"]}),
+                         ("soilwater_snowdensity", {"swvl1": ["swvl1"], "rsn": ["rsn"]})):
         for path in sorted(RAW.glob(f"monthly_{group}_*.nc")):
             ds = xr.open_dataset(path)
             lats, lons = ds["latitude"].values.astype(float), ds["longitude"].values.astype(float)
@@ -109,6 +115,8 @@ def load_monthly():
                     arr = arr - 273.15
                 elif key == "sde":
                     arr = arr * 100                      # m -> cm
+                elif key in ("swvl1", "rsn"):
+                    pass                                 # m3/m3 and kg/m3, used as stored
                 else:
                     for k, mo in enumerate(months):      # m/day -> mm per month
                         arr[k] *= 1000 * calendar.monthrange(int(mo[:4]), int(mo[5:]))[1]
@@ -135,6 +143,10 @@ def winter_stats(s, Y):
     wm = [f"{Y-1}-11", f"{Y-1}-12", f"{Y}-01", f"{Y}-02", f"{Y}-03"]
     sm = [f"{Y-1}-06", f"{Y-1}-07", f"{Y-1}-08"]
     spm = [f"{Y}-04", f"{Y}-05"]
+    am = [f"{Y-1}-09", f"{Y-1}-10"]
+    sw = [s.get("swvl1", {}).get(m) for m in am]
+    dens = [s.get("rsn", {}).get(m) for m, depth in zip(wm, [s["sde"].get(m) for m in wm])
+            if depth is not None and depth >= 1]
     spt = [s["t2m"].get(m) for m in spm]
     spd = [s["sde"].get(m) for m in spm]
     spf = [s["sf"].get(m) for m in spm]
@@ -154,6 +166,8 @@ def winter_stats(s, Y):
         "sp_temp": sum(ok(spt)) / 2 if len(ok(spt)) == 2 else None,
         "sp_snow": sum(ok(spd)) / 2 if len(ok(spd)) == 2 else None,
         "sp_snowfall": sum(ok(spf)) if len(ok(spf)) == 2 else None,
+        "a_soil": sum(ok(sw)) / 2 if len(ok(sw)) == 2 else None,
+        "w_dens": sum(ok(dens)) / len(ok(dens)) if ok(dens) else None,
         "_missing": missing,
     }
 
@@ -169,6 +183,7 @@ def build(series, cells, years, label):
         nt, ns, nf, nr = (normal("w_mean_temp_c"), normal("w_mean_snow_cm"),
                           normal("w_snowfall_mm_we"), normal("s_prev_summer_rain_mm"))
         nspt, nsps, nspf = normal("sp_temp"), normal("sp_snow"), normal("sp_snowfall")
+        nsoil, ndens = normal("a_soil"), normal("w_dens")
         for Y in years:
             w = allw[Y]
             r1 = lambda x: None if x is None else round(x, 1)
@@ -188,6 +203,9 @@ def build(series, cells, years, label):
                 "sp_temp_anom_c": r1(None if w["sp_temp"] is None or nspt is None else w["sp_temp"] - nspt),
                 "sp_snow_anom_cm": r1(None if w["sp_snow"] is None or nsps is None else w["sp_snow"] - nsps),
                 "sp_snowfall_pct_normal": pct(w["sp_snowfall"], nspf),
+                "a_soil_moist_pct_normal": pct(w["a_soil"], nsoil),
+                "w_snow_density_kgm3": None if w["w_dens"] is None else round(w["w_dens"]),
+                "w_snow_density_anom": None if w["w_dens"] is None or ndens is None else round(w["w_dens"] - ndens),
                 "weather_n_cells": len(cells[code][0]),
                 "weather_cell_method": cells[code][2],
                 "weather_missing_months": w["_missing"],
@@ -250,7 +268,8 @@ def main():
             if r["code"] == code and r["year"] in (2016, 2021, 2023, 2024, 2025):
                 print(f"  {code} {r['year']-1}/{str(r['year'])[2:]}: temp anomaly {r['w_temp_anom_c']} C | "
                       f"snow {r['w_mean_snow_cm']} cm (anomaly {r['w_snow_anom_cm']}) | "
-                      f"snowfall {r['w_snowfall_pct_normal']}% of normal | prev summer rain {r['s_prev_summer_rain_pct_normal']}%")
+                      f"snowfall {r['w_snowfall_pct_normal']}% of normal | prev summer rain {r['s_prev_summer_rain_pct_normal']}% | "
+                      f"autumn soil moisture {r['a_soil_moist_pct_normal']}% | snow density vs normal {r['w_snow_density_anom']} kg/m3")
 
 
 if __name__ == "__main__":

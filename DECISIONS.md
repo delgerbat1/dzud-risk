@@ -101,3 +101,10 @@ Added sp_temp_anom_c, sp_snow_anom_cm, sp_snowfall_pct_normal (scripts/07_build_
 - Aimags 1971-2025: colder spring -0.36, snowier spring +0.30, spring snowfall +0.14.
 - 2022/23 nationally: winter snow slightly below normal, spring snowfall only 54% of normal, but spring 2.2 C colder than normal (the coldest spring in the soum period). 2020/21: spring snowfall 129% of normal.
 Reading: spring snow does not explain 2022/23; a cold spring might contribute. Non-weather factors are also candidates, e.g. record herd size (71.1 M at end of 2022) and pasture condition. Association only; to be examined in Phase 3.
+
+## D17 (2026-11-23): Soil moisture and snow density added (scripts/06d, 07)
+New columns: a_soil_moist_pct_normal (top-soil moisture Sep-Oct before the winter, % of 1991-2020 normal) and w_snow_density_kgm3 / w_snow_density_anom (Nov-Mar, months with at least 1 cm of snow).
+- Soums 2012-2025: drier autumn soil goes with higher deaths, weakly (rho -0.19; -0.18 without flagged rows); denser snow weakly (+0.12; +0.16). Aimags 1971-2025: +0.09 and +0.19.
+- 2022/23 nationally: autumn soil moisture 85% of normal (somewhat dry); snow density about normal (-1 kg/m3). So ice-crust snow does not explain 2022/23 in this data; a dry autumn might contribute a little.
+- Caution: soil-moisture percentages can be extreme in very dry desert soums with a tiny normal (max 403%); snow density is blank for soum-winters with no snow-covered month (225 rows).
+Running list of candidate explanations for 2022/23: cold spring (D16), dry autumn (weak), record herd size, pasture condition (to add: MODIS NDVI).

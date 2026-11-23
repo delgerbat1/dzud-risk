@@ -78,6 +78,9 @@ soum_panel_with_weather_2012_2025.csv,s_prev_summer_rain_pct_normal,s_prev_summe
 soum_panel_with_weather_2012_2025.csv,sp_temp_anom_c,Average temperature Apr-May of year Y minus the unit's 1991-2020 average (spring after the winter),deg C,derived (L15),,
 soum_panel_with_weather_2012_2025.csv,sp_snow_anom_cm,Average snow depth Apr-May of year Y minus the unit's 1991-2020 average,cm,derived (L15),,L13
 soum_panel_with_weather_2012_2025.csv,sp_snowfall_pct_normal,Snowfall Apr-May of year Y as % of the unit's 1991-2020 average (late storms),percent,derived (L15),,
+soum_panel_with_weather_2012_2025.csv,a_soil_moist_pct_normal,Top-soil (0-7 cm) moisture Sep-Oct of year Y-1 as % of the unit's 1991-2020 average (low = dry autumn),percent,ERA5-Land monthly means (Copernicus CDS),,scripts/06d
+soum_panel_with_weather_2012_2025.csv,w_snow_density_kgm3,"Average snow density Nov-Mar, months with at least 1 cm snow only",kg/m3,ERA5-Land monthly means (Copernicus CDS),,scripts/06d
+soum_panel_with_weather_2012_2025.csv,w_snow_density_anom,"w_snow_density_kgm3 minus the unit's 1991-2020 average (positive = denser, icier snow)",kg/m3,derived,,
 soum_panel_with_weather_2012_2025.csv,weather_n_cells,Number of 0.1-degree grid cells averaged for this unit,cells,derived (D11),,
 soum_panel_with_weather_2012_2025.csv,weather_cell_method,"Cells inside the unit, or nearest cell for units smaller than one cell",,derived (D11),,
 soum_panel_with_weather_2012_2025.csv,weather_missing_months,Months in the winter/summer windows with a missing weather value,count,derived,,
@@ -129,6 +132,9 @@ aimag_panel_with_weather_1971_2025.csv,s_prev_summer_rain_pct_normal,s_prev_summ
 aimag_panel_with_weather_1971_2025.csv,sp_temp_anom_c,Average temperature Apr-May of year Y minus the unit's 1991-2020 average (spring after the winter),deg C,derived (L15),,
 aimag_panel_with_weather_1971_2025.csv,sp_snow_anom_cm,Average snow depth Apr-May of year Y minus the unit's 1991-2020 average,cm,derived (L15),,L13
 aimag_panel_with_weather_1971_2025.csv,sp_snowfall_pct_normal,Snowfall Apr-May of year Y as % of the unit's 1991-2020 average (late storms),percent,derived (L15),,
+aimag_panel_with_weather_1971_2025.csv,a_soil_moist_pct_normal,Top-soil (0-7 cm) moisture Sep-Oct of year Y-1 as % of the unit's 1991-2020 average (low = dry autumn),percent,ERA5-Land monthly means (Copernicus CDS),,scripts/06d
+aimag_panel_with_weather_1971_2025.csv,w_snow_density_kgm3,"Average snow density Nov-Mar, months with at least 1 cm snow only",kg/m3,ERA5-Land monthly means (Copernicus CDS),,scripts/06d
+aimag_panel_with_weather_1971_2025.csv,w_snow_density_anom,"w_snow_density_kgm3 minus the unit's 1991-2020 average (positive = denser, icier snow)",kg/m3,derived,,
 aimag_panel_with_weather_1971_2025.csv,weather_n_cells,Number of 0.1-degree grid cells averaged for this unit,cells,derived (D11),,
 aimag_panel_with_weather_1971_2025.csv,weather_cell_method,"Cells inside the unit, or nearest cell for units smaller than one cell",,derived (D11),,
 aimag_panel_with_weather_1971_2025.csv,weather_missing_months,Months in the winter/summer windows with a missing weather value,count,derived,,
