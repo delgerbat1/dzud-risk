@@ -17,7 +17,10 @@
 - [x] Download counts (021V1), losses (029V1), disease deaths (013V3) - soum/aimag, all years (2026-11-20)
 - [ ] Search for soum-level losses before 2012 (old NSO database, aimag yearbooks)
 - [ ] Find herder household table
-- [ ] Translate headers; build soum crosswalk
+- [x] English + Mongolian names for all places (data/processed/places.csv)
+- [x] Build soum panel 2012-2025 and aimag panel 1971-2025 (scripts/03_build_panels.py)
+- [ ] Crosswalk: NSO soum codes to boundary map (HDX / NSO 2021)
+- [ ] Codebook
 - [ ] Reproduce 2024 national total (57,647.9 thousand head)
 - [ ] Audit: units, joins, missing values
 

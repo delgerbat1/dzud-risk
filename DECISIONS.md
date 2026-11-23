@@ -24,3 +24,11 @@ Full download (scripts/02_download_nso_livestock.py, 2026-11-20) showed:
 - Disease deaths (DT_NSO_1001_013V3): 1991-2025, soum values for all years; small soum-vs-aimag gaps before 2012.
 Decision: build (1) a soum-year panel for 2012-2025 (winters 2011/12 to 2024/25, incl. the 2023/24 dzud) and (2) an aimag-year panel for 1971-2025 (incl. 1999-2002 and 2009/10 dzuds). The soum panel is the main basis-risk analysis; the aimag panel gives the long history.
 Open question (UNVERIFIED): soum-level losses before 2012 probably exist in older NSO databases or aimag yearbooks (the insurance scheme used soum mortality from 2006). Search later; do not assume.
+
+## D7 (2026-11-22): Panel definitions
+- Row year Y = winter (Y-1)/Y. Losses are counted per calendar year; the deadliest dzud months (Jan-Apr) fall in year Y.
+- head_start = NSO count at the end of year Y-1 (the start of year Y). NSO defines the loss percentage against livestock counted at the beginning of the year (table DT_NSO_1001_029V1 metadata).
+- mortality_pct = adult_losses / head_start x 100, per species and total. Left blank when head_start is 0 or missing (e.g., soums with no livestock recorded).
+- Units converted from thousand heads to heads (NSO values have 3 decimals).
+- English names = NSO's own English labels (table 029V1); Mongolian names = NSO labels (table 021V1). Same codes in both.
+- Ulaanbaatar districts are kept but flagged (is_ulaanbaatar = 1) so analysis can exclude them.
