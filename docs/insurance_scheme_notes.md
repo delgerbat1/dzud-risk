@@ -1,6 +1,13 @@
 # Mongolia's index-based livestock insurance (МИД): research notes
 
-Status: FIRST PASS by Claude, 2026-11-23 (sources accessed 2026-11-23). Mongolian sources to be checked by Delgerbat: confirm translations, numbers, and that each source says what is written here. Items marked UNVERIFIED are not yet confirmed.
+Status: FIRST PASS by Claude, 2026-11-23 (sources accessed 2026-11-23). Checked by Delgerbat 2026-11-23: itoim.mn, mongolianre.com and news.mn say what is summarised here. Mongolian sources to be checked by Delgerbat: confirm translations, numbers, and that each source says what is written here. Items marked UNVERIFIED are not yet confirmed.
+
+## Source types (judge each claim by who is making it)
+- Operator / interested party: National Reinsurance (mongolianre.com) is the state-owned company that runs the scheme. Its pages read like promotion (Delgerbat, 2026-11-23). Use them for HOW the scheme works and what it paid, not for whether it works well.
+- Regulator: Financial Regulatory Commission (frc.mn) reports. More neutral; best for contracts, premiums and payouts.
+- Law: the Law on Index-Based Livestock Insurance (legalinfo.mn). Best source for official rules and thresholds.
+- News: itoim.mn, mass.mn, news.mn, 24tsag.mn. Useful for events, quotes and debates; check numbers against the regulator.
+- Research and development agencies: academic papers, ADB, World Bank, CPR. Independent views, but may be older.
 
 ## How the trigger works (current)
 - Pays on the soum's death rate for each species, not on an individual herder's losses. The payout is the soum mortality minus the soum threshold of 5 or 6 percent. Source: National Reinsurance (Үндэсний давхар даатгал) news page, http://www.mongolianre.com/index.php?lan=mn&page=news&pid=0
@@ -20,11 +27,11 @@ Status: FIRST PASS by Claude, 2026-11-23 (sources accessed 2026-11-23). Mongolia
 - ADB 2026 workshop material lists IBLI with "limited coverage and uptake; poorest and most remote herders" as a gap: https://events.development.asia/system/files/materials/2026/07/mongolia-dzud_rlm_20260405.pdf
 
 ## Cross-checks with our data (to do)
-- CPR reports 2024 aimag mortality: Sukhbaatar 47.2%, Govisumber 27.2%, Dornogovi 26.8%, Khentii 22.8% ... https://www.cpr.mn/?p=910&lang=en  Compare with aimag_panel 2024 total_mortality_pct.
+- CPR reports 2024 aimag mortality: Sukhbaatar 47.2%, Govisumber 27.2%, Dornogovi 26.8%, Khentii 22.8% ... https://www.cpr.mn/?p=910&lang=en  Compared 2026-11-23 with aimag_panel 2024 total_mortality_pct: same ranking of the worst aimags; Sukhbaatar identical (47.29% vs 47.2%); our rates are higher elsewhere (Khentii 34.2% vs 22.8%, Govisumber 32.2% vs 27.2%, Dornogovi 29.8% vs 26.8%, Tuv 17.1% vs 14.7%, Dundgovi 12.0% vs 9.3%). Likely reason: CPR used earlier (preliminary, mid-2024) loss counts, while NSO's final 2024 figures came later (UNVERIFIED). Our figures follow NSO's final database.
 - ADB material says the 2024 "iron dzud" killed eight million livestock (12.5%); NSO adult losses 2024 = 9.36 million. Definitions differ (sources, adult vs all, timing). Note, do not mix.
 
 ## Open questions for Phase 3
-1. Exact current thresholds by species and aimag (5% vs 6%): where are they published?
+1. Exact current thresholds by species and aimag (5% vs 6%): confirm in the law or its regulations (legalinfo.mn), not only the operator's page.
 2. Number of insured herders and insured animals per year (uptake).
 3. Which soums received payouts in 2023 and 2024? (Would let us compare our simulated index with actual payouts, if public.)
 4. Status of the law amendments.
