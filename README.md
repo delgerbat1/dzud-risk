@@ -37,7 +37,7 @@ Scripts run in number order: 02 (NSO download) -> 03 (panels) -> 04 (crosswalk) 
 ## Data sources (details in SOURCES.md)
 - Livestock: National Statistics Office of Mongolia (Source: National Statistics Office of Mongolia), CC BY 4.0
 - Weather: ERA5-Land monthly means, Copernicus Climate Data Store, CC BY 4.0
-- Boundaries: OCHA COD-AB Mongolia v01 (source: NSO), CC BY-IGO (UNVERIFIED: confirm on HDX Metadata)
+- Boundaries: OCHA COD-AB Mongolia v01 (source: NSO), CC BY-IGO
 
 ## Place notes
 - **Khatgal** (Khuvsgul) is a village inside **Alag-Erdene** soum. Its livestock is counted in Alag-Erdene's numbers. NSO's separate Khatgal entry is always zero and is not mapped.

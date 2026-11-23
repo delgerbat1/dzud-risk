@@ -38,7 +38,12 @@
 - [x] Mongolian terms checked against NSO's Mongolian exports; all three tables verified, 0 differences (D13)
 - [x] Missing-data rules and analysis flags (D10), README, publish repo, Zenodo DOI
 
+## Practice (Delgerbat)
+- [ ] Write 3 sentences, no notes: what is basis risk, and what did 2022/23 vs 2023/24 show? Send to Claude for feedback
+
 ## Phase 3 notes
+- [x] First pass on insurance scheme sources (docs/insurance_scheme_notes.md)
+- [ ] Delgerbat: check the Mongolian sources in docs/insurance_scheme_notes.md (translations, numbers, UNVERIFIED items)
 - [x] First test of April-May (D16): little effect at soum level; cold spring may matter
 - [ ] Phase 3: add pasture condition (MODIS NDVI) and herd size relative to pasture as candidate explanations
 - [ ] Design 3-4 transparent weather triggers; compare with the 6% / 10% mortality index
