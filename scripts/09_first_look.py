@@ -16,7 +16,8 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 WEATHER = ["w_temp_anom_c", "w_coldest_month_temp_c", "w_snow_anom_cm", "w_max_month_snow_cm",
-           "w_snowfall_pct_normal", "s_prev_summer_rain_pct_normal"]
+           "w_snowfall_pct_normal", "s_prev_summer_rain_pct_normal",
+           "sp_temp_anom_c", "sp_snow_anom_cm", "sp_snowfall_pct_normal"]
 
 
 def num(x):
@@ -93,7 +94,10 @@ def main():
         snow = sorted(num(r["w_snow_anom_cm"]) for r in rs)
         deaths = sum(num(r["total_adult_losses"]) or 0 for r in rs)
         start = sum(num(r["total_head_start"]) or 0 for r in rs)
-        print(f"  {y-1}/{str(y)[2:]}: median snow anomaly {snow[len(snow)//2]:+5.1f} cm | "
+        spf = sorted(num(r["sp_snowfall_pct_normal"]) for r in rs if r["sp_snowfall_pct_normal"] != "")
+        spt = sorted(num(r["sp_temp_anom_c"]) for r in rs if r["sp_temp_anom_c"] != "")
+        print(f"  {y-1}/{str(y)[2:]}: median winter snow {snow[len(snow)//2]:+5.1f} cm | "
+              f"spring snowfall {spf[len(spf)//2]:4.0f}% | spring temp {spt[len(spt)//2]:+4.1f} C | "
               f"deaths {deaths/1e6:5.2f} M ({100*deaths/start:4.1f}% of herds)")
 
 

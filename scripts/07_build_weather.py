@@ -27,6 +27,9 @@ Columns (see docs/codebook.csv):
   w_snowfall_pct_normal      w_snowfall_mm_we as % of the 1991-2020 normal
   s_prev_summer_rain_mm      total precipitation Jun-Aug before the winter (mm)
   s_prev_summer_rain_pct_normal   as % of the 1991-2020 normal (low = drought)
+  sp_temp_anom_c             average temperature Apr-May (Y) minus normal (spring after the winter)
+  sp_snow_anom_cm            average snow depth Apr-May (Y) minus normal
+  sp_snowfall_pct_normal     snowfall Apr-May (Y) as % of normal (late storms)
   weather_n_cells, weather_cell_method, weather_missing_months
 Units: temperature K -> C; snow depth m -> cm; precipitation and snowfall are
 stored as metres per day -> x1000 x days in month (ECMWF guidance; D12).
@@ -131,6 +134,10 @@ def unit_series(grids, cells):
 def winter_stats(s, Y):
     wm = [f"{Y-1}-11", f"{Y-1}-12", f"{Y}-01", f"{Y}-02", f"{Y}-03"]
     sm = [f"{Y-1}-06", f"{Y-1}-07", f"{Y-1}-08"]
+    spm = [f"{Y}-04", f"{Y}-05"]
+    spt = [s["t2m"].get(m) for m in spm]
+    spd = [s["sde"].get(m) for m in spm]
+    spf = [s["sf"].get(m) for m in spm]
     t = [s["t2m"].get(m) for m in wm]
     d = [s["sde"].get(m) for m in wm]
     f = [s["sf"].get(m) for m in wm]
@@ -144,6 +151,9 @@ def winter_stats(s, Y):
         "w_max_month_snow_cm": max(ok(d)) if ok(d) else None,
         "w_snowfall_mm_we": sum(ok(f)) if len(ok(f)) == 5 else None,
         "s_prev_summer_rain_mm": sum(ok(p)) if len(ok(p)) == 3 else None,
+        "sp_temp": sum(ok(spt)) / 2 if len(ok(spt)) == 2 else None,
+        "sp_snow": sum(ok(spd)) / 2 if len(ok(spd)) == 2 else None,
+        "sp_snowfall": sum(ok(spf)) if len(ok(spf)) == 2 else None,
         "_missing": missing,
     }
 
@@ -158,6 +168,7 @@ def build(series, cells, years, label):
             return sum(vals) / len(vals) if vals else None
         nt, ns, nf, nr = (normal("w_mean_temp_c"), normal("w_mean_snow_cm"),
                           normal("w_snowfall_mm_we"), normal("s_prev_summer_rain_mm"))
+        nspt, nsps, nspf = normal("sp_temp"), normal("sp_snow"), normal("sp_snowfall")
         for Y in years:
             w = allw[Y]
             r1 = lambda x: None if x is None else round(x, 1)
@@ -174,6 +185,9 @@ def build(series, cells, years, label):
                 "w_snowfall_pct_normal": pct(w["w_snowfall_mm_we"], nf),
                 "s_prev_summer_rain_mm": r1(w["s_prev_summer_rain_mm"]),
                 "s_prev_summer_rain_pct_normal": pct(w["s_prev_summer_rain_mm"], nr),
+                "sp_temp_anom_c": r1(None if w["sp_temp"] is None or nspt is None else w["sp_temp"] - nspt),
+                "sp_snow_anom_cm": r1(None if w["sp_snow"] is None or nsps is None else w["sp_snow"] - nsps),
+                "sp_snowfall_pct_normal": pct(w["sp_snowfall"], nspf),
                 "weather_n_cells": len(cells[code][0]),
                 "weather_cell_method": cells[code][2],
                 "weather_missing_months": w["_missing"],

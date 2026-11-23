@@ -75,6 +75,9 @@ soum_panel_with_weather_2012_2025.csv,w_snowfall_mm_we,Total snowfall Nov-Mar,mm
 soum_panel_with_weather_2012_2025.csv,w_snowfall_pct_normal,w_snowfall_mm_we as % of the unit's 1991-2020 average,percent,derived (D14),,
 soum_panel_with_weather_2012_2025.csv,s_prev_summer_rain_mm,Total precipitation Jun-Aug of year Y-1 (summer before the winter),mm,ERA5-Land monthly means (Copernicus CDS),,Stored as m/day; x1000 x days in month (D12)
 soum_panel_with_weather_2012_2025.csv,s_prev_summer_rain_pct_normal,s_prev_summer_rain_mm as % of the unit's 1991-2020 average (low = drought),percent,derived (D14),,
+soum_panel_with_weather_2012_2025.csv,sp_temp_anom_c,Average temperature Apr-May of year Y minus the unit's 1991-2020 average (spring after the winter),deg C,derived (L15),,
+soum_panel_with_weather_2012_2025.csv,sp_snow_anom_cm,Average snow depth Apr-May of year Y minus the unit's 1991-2020 average,cm,derived (L15),,L13
+soum_panel_with_weather_2012_2025.csv,sp_snowfall_pct_normal,Snowfall Apr-May of year Y as % of the unit's 1991-2020 average (late storms),percent,derived (L15),,
 soum_panel_with_weather_2012_2025.csv,weather_n_cells,Number of 0.1-degree grid cells averaged for this unit,cells,derived (D11),,
 soum_panel_with_weather_2012_2025.csv,weather_cell_method,"Cells inside the unit, or nearest cell for units smaller than one cell",,derived (D11),,
 soum_panel_with_weather_2012_2025.csv,weather_missing_months,Months in the winter/summer windows with a missing weather value,count,derived,,
@@ -123,6 +126,9 @@ aimag_panel_with_weather_1971_2025.csv,w_snowfall_mm_we,Total snowfall Nov-Mar,m
 aimag_panel_with_weather_1971_2025.csv,w_snowfall_pct_normal,w_snowfall_mm_we as % of the unit's 1991-2020 average,percent,derived (D14),,
 aimag_panel_with_weather_1971_2025.csv,s_prev_summer_rain_mm,Total precipitation Jun-Aug of year Y-1 (summer before the winter),mm,ERA5-Land monthly means (Copernicus CDS),,Stored as m/day; x1000 x days in month (D12)
 aimag_panel_with_weather_1971_2025.csv,s_prev_summer_rain_pct_normal,s_prev_summer_rain_mm as % of the unit's 1991-2020 average (low = drought),percent,derived (D14),,
+aimag_panel_with_weather_1971_2025.csv,sp_temp_anom_c,Average temperature Apr-May of year Y minus the unit's 1991-2020 average (spring after the winter),deg C,derived (L15),,
+aimag_panel_with_weather_1971_2025.csv,sp_snow_anom_cm,Average snow depth Apr-May of year Y minus the unit's 1991-2020 average,cm,derived (L15),,L13
+aimag_panel_with_weather_1971_2025.csv,sp_snowfall_pct_normal,Snowfall Apr-May of year Y as % of the unit's 1991-2020 average (late storms),percent,derived (L15),,
 aimag_panel_with_weather_1971_2025.csv,weather_n_cells,Number of 0.1-degree grid cells averaged for this unit,cells,derived (D11),,
 aimag_panel_with_weather_1971_2025.csv,weather_cell_method,"Cells inside the unit, or nearest cell for units smaller than one cell",,derived (D11),,
 aimag_panel_with_weather_1971_2025.csv,weather_missing_months,Months in the winter/summer windows with a missing weather value,count,derived,,

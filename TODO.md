@@ -39,5 +39,6 @@
 - [x] Missing-data rules and analysis flags (D10), README, publish repo, Zenodo DOI
 
 ## Phase 3 notes
-- [ ] Test winter windows that include April-May (L15)
+- [x] First test of April-May (D16): little effect at soum level; cold spring may matter
+- [ ] Phase 3: add pasture condition (MODIS NDVI) and herd size relative to pasture as candidate explanations
 - [ ] Design 3-4 transparent weather triggers; compare with the 6% / 10% mortality index

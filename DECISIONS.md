@@ -94,3 +94,10 @@ First look (Spearman rank correlation with total death rate; association, not ca
 - Same without 2012-13 and low-death flags: similar (-0.33, -0.30, +0.29, +0.30, -0.02, -0.36), so the flags do not drive the pattern.
 - Aimags 1971-2025: colder -0.45, more snow +0.40, snowfall +0.24, previous summer rain -0.02.
 Reading: weather is moderately associated with deaths, never close to perfectly. That gap is exactly what basis risk measures. Notable: 2022/23 (4.9 M deaths) had below-normal winter snow nationally (see L15).
+
+## D16 (2026-11-23): Spring (Apr-May) test for L15
+Added sp_temp_anom_c, sp_snow_anom_cm, sp_snowfall_pct_normal (scripts/07_build_weather.py). Re-run of 07 without the old duplicate precipitation file gave identical winter results.
+- Soums 2012-2025: spring weather is barely associated with deaths (rho -0.04, -0.09, -0.07).
+- Aimags 1971-2025: colder spring -0.36, snowier spring +0.30, spring snowfall +0.14.
+- 2022/23 nationally: winter snow slightly below normal, spring snowfall only 54% of normal, but spring 2.2 C colder than normal (the coldest spring in the soum period). 2020/21: spring snowfall 129% of normal.
+Reading: spring snow does not explain 2022/23; a cold spring might contribute. Non-weather factors are also candidates, e.g. record herd size (71.1 M at end of 2022) and pasture condition. Association only; to be examined in Phase 3.
