@@ -8,3 +8,5 @@
 | NSO year-end 2024 livestock bulletin | https://downloads.1212.mn/LIw4s_EFj0rbSK-PjdqG-Ml32-0z_2eJB-caGto_.pdf | 2026-11-20 | — | Verification target (57,647.9 thousand head, 2024) |
 | Open-Meteo Historical Weather API | https://open-meteo.com/en/docs/historical-weather-api | 2026-11-20 | CC BY 4.0 | Climate |
 | OCHA COD-AB Mongolia v01, admin boundaries (source: National Statistical Office of Mongolia) | https://data.humdata.org/dataset/cod-ab-mng | 2026-11-22 | CC BY-IGO (UNVERIFIED: confirm on dataset Metadata page) | Soum and aimag map shapes |
+| NSO DT_NSO_1001_021V1, manual Excel export in Mongolian (cross-check) | https://data.1212.mn/pxweb/en/NSO/NSO__Industry,%20service__Livestock/DT_NSO_1001_021V1.px/ | 2026-11-22 | CC BY 4.0 | Verification (D13) and official Mongolian terms |
+| Copernicus ERA5-Land daily statistics and monthly means | https://cds.climate.copernicus.eu/datasets/derived-era5-land-daily-statistics ; https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land-monthly-means | 2026-11-22 | CC BY 4.0 | Weather (D11) |

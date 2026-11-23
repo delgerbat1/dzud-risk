@@ -1,8 +1,9 @@
 """
 05_draft_map.py  -  DRAFT preview map (not the final website)
 
-Draws every soum, coloured by the share of its animals that died that winter,
-with a slider to move between winters 2011/12 and 2024/25.
+Draws every soum for winters 2011/12 to 2024/25 (slider), coloured by a
+chosen layer: share of animals that died, snow anomaly, temperature anomaly,
+or the previous summer's rain (% of normal).
 Output: outputs/draft_map.html  (open it by double-clicking; works offline)
 
 Steps: simplify the soum shapes (fewer points, so the file is small),
@@ -56,11 +57,11 @@ def path(geom, tol):
 def main():
     cw = {r["map_pcode"]: r for r in csv.DictReader(open(ROOT / "data/processed/crosswalk_nso_to_map.csv", encoding="utf-8")) if r["map_pcode"]}
     panel = {}
-    for r in csv.DictReader(open(ROOT / "data/processed/soum_panel_2012_2025.csv", encoding="utf-8")):
+    f = lambda x, t=float: t(x) if x not in ("", None) else None
+    for r in csv.DictReader(open(ROOT / "data/processed/soum_panel_with_weather_2012_2025.csv", encoding="utf-8")):
         panel.setdefault(r["code"], {})[r["year"]] = [
-            float(r["total_mortality_pct"]) if r["total_mortality_pct"] else None,
-            int(r["total_adult_losses"]) if r["total_adult_losses"] else None,
-            int(r["total_head_start"]) if r["total_head_start"] else None]
+            f(r["total_mortality_pct"]), f(r["total_adult_losses"], int), f(r["total_head_start"], int),
+            f(r["w_snow_anom_cm"]), f(r["w_temp_anom_c"]), f(r["s_prev_summer_rain_pct_normal"])]
     # Tsengel shape also covers Tsagaannuur (zero livestock), so its numbers are Tsengel's.
     soums = []
     for f in json.load(open(ROOT / "data/raw/boundaries/mng_admin2.geojson", encoding="utf-8"))["features"]:
@@ -93,24 +94,30 @@ path.a{fill:none;stroke:#333;stroke-width:.9;pointer-events:none}
 .lg i{width:14px;height:14px;display:inline-block;border:1px solid #ccc}
 #tip{margin-top:8px;font-size:14px;min-height:20px}
 </style></head><body>
-<h1>Share of animals that died each winter, by soum (DRAFT)</h1>
-<p>Adult livestock losses / animals at start of year, all species. Source: National Statistics Office of Mongolia (CC BY 4.0); boundaries: OCHA / NSO (HDX). Draft preview, not for citation.</p>
-<div class="ctl"><input id="s" type="range" min="2012" max="2025" step="1" value="2024" style="width:320px"><span id="yr"></span></div>
+<h1>Dzud by soum: livestock deaths and winter weather (DRAFT)</h1>
+<p>Deaths: adult livestock losses / animals at start of year (NSO, CC BY 4.0). Weather: ERA5-Land monthly (Copernicus, CC BY 4.0), soum averages, compared with each soum's 1991-2020 normal. Boundaries: OCHA / NSO (HDX). Draft preview, not for citation.</p>
+<div class="ctl"><select id="layer"><option value="0">Share of animals that died</option><option value="3">Snow depth vs normal (Nov-Mar)</option><option value="4">Temperature vs normal (Nov-Mar)</option><option value="5">Previous summer rain, % of normal</option></select>
+<input id="s" type="range" min="2012" max="2025" step="1" value="2024" style="width:320px"><span id="yr"></span></div>
 <svg viewBox="0 0 __W__ __H__" id="m"></svg>
 <div class="lg" id="lg"></div><div id="tip">Hover over a soum.</div>
 <script>
 const S=__SOUMS__, A=__AIMAGS__;
-const B=[[2,'#fff5eb'],[6,'#fdd0a2'],[15,'#fd8d3c'],[30,'#d94801'],[101,'#7f2704']];
-const L=['under 2%','2-6%','6-15%','15-30%','30% or more'];
-const col=v=>v==null?'#ddd':B.find(b=>v<b[0])[1];
+const LAYERS={
+ 0:{b:[[2,'#fff5eb'],[6,'#fdd0a2'],[15,'#fd8d3c'],[30,'#d94801'],[1e9,'#7f2704']],l:['under 2%','2-6%','6-15%','15-30%','30% or more'],u:v=>v+'% died'},
+ 3:{b:[[-2,'#c6dbef'],[0,'#f7f7f7'],[3,'#d9d9f3'],[8,'#9e9ac8'],[1e9,'#54278f']],l:['less snow (< -2 cm)','-2 to 0 cm','0 to +3 cm','+3 to +8 cm','much more snow (> +8 cm)'],u:v=>(v>0?'+':'')+v+' cm snow vs normal'},
+ 4:{b:[[-2,'#2166ac'],[-0.5,'#92c5de'],[0.5,'#f7f7f7'],[2,'#f4a582'],[1e9,'#b2182b']],l:['much colder (< -2 C)','colder','near normal','warmer','much warmer (> +2 C)'],u:v=>(v>0?'+':'')+v+' C vs normal'},
+ 5:{b:[[60,'#8c510a'],[85,'#d8b365'],[115,'#f5f5f5'],[140,'#5ab4ac'],[1e9,'#01665e']],l:['very dry (< 60%)','dry','near normal','wet','very wet (> 140%)'],u:v=>v+'% of normal summer rain'}};
 const m=document.getElementById('m'),ns='http://www.w3.org/2000/svg';
 const ps=S.map(s=>{const p=document.createElementNS(ns,'path');p.setAttribute('d',s.d);p.setAttribute('class','s');m.appendChild(p);return p;});
 A.forEach(d=>{const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('class','a');m.appendChild(p);});
-document.getElementById('lg').innerHTML=B.map((b,i)=>`<span><i style="background:${b[1]}"></i>${L[i]}</span>`).join('')+'<span><i style="background:#ddd"></i>no data</span>';
-const tip=document.getElementById('tip'),sl=document.getElementById('s');
-function draw(){const y=sl.value;document.getElementById('yr').textContent=(y-1)+'/'+String(y).slice(2);
- ps.forEach((p,i)=>{const v=S[i].v[y];p.style.fill=col(v&&v[0]);
-  p.onmouseenter=()=>{tip.textContent=v&&v[0]!=null?`${S[i].n}, winter ${y-1}/${String(y).slice(2)}: ${v[0]}% died (${v[1].toLocaleString()} of ${v[2].toLocaleString()} animals)`:`${S[i].n}: no data`;};});}
+const tip=document.getElementById('tip'),sl=document.getElementById('s'),ly=document.getElementById('layer');
+function draw(){const y=sl.value,k=+ly.value,L=LAYERS[k];document.getElementById('yr').textContent=(y-1)+'/'+String(y).slice(2);
+ document.getElementById('lg').innerHTML=L.b.map((b,i)=>`<span><i style="background:${b[1]}"></i>${L.l[i]}</span>`).join('')+'<span><i style="background:#ddd"></i>no data</span>';
+ ps.forEach((p,i)=>{const v=S[i].v[y];const x=v?v[k]:null;p.style.fill=x==null?'#ddd':L.b.find(b=>x<b[0])[1];
+  p.onmouseenter=()=>{if(!v){tip.textContent=S[i].n+': no data';return;}
+   const d=v[0]!=null?`${v[0]}% died (${v[1].toLocaleString()} of ${v[2].toLocaleString()})`:'deaths: no data';
+   tip.textContent=`${S[i].n}, winter ${y-1}/${String(y).slice(2)}: ${d} | snow ${v[3]>0?'+':''}${v[3]} cm vs normal | temp ${v[4]>0?'+':''}${v[4]} C vs normal | prev summer rain ${v[5]}% of normal`;};});}
+ly.onchange=draw;
 sl.oninput=draw;draw();
 </script></body></html>"""
 

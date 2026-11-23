@@ -69,3 +69,28 @@ Raw grids (large) are not stored on GitHub; the script rebuilds them.
 - Units: ERA5-Land monthly-averaged precipitation and snowfall are stored as metres per day. Monthly total (mm) = value x 1000 x days in month (ECMWF staff guidance on the ECMWF forum). Baruun-Urt 2024: about 360 mm.
 - Soum weather = average over the 0.1-degree cells whose centre lies inside the soum shape (median 43 cells; list in data/processed/grid_cells_to_soum.csv). Six aimag-centre soums smaller than one cell use the nearest cell; that cell may also lie inside the surrounding soum. Cells over lakes have no land data and are skipped.
 - Cold days and snow days count days when the soum AVERAGE crosses the threshold; parts of a soum can be colder or snowier.
+
+## D13 (2026-11-22): Second verification of the livestock counts (manual Mongolian export)
+Delgerbat exported table DT_NSO_1001_021V1 by hand from NSO's website in Mongolian (data/raw/nso/manual_exports/). Every national, regional, aimag and soum value for all species and years 1970-2025 was compared with our script download: 83,664 values, 0 differences (scripts/02b_check_manual_export.py). The export also gives NSO's official Mongolian terms: table title "МАЛЫН ТОО, малын төрөл, баг, хороо, жилээр"; species Бүгд, Адуу, Үхэр, Тэмээ, Хонь, Ямаа; unit "Мянган толгой"; source survey "Мал, тэжээвэр амьтад, хашаа, худгийн тооллого" (livestock and domestic animals, fences and wells census). Codebook updated.
+- Update (same day): losses (DT_NSO_1001_029V1) and disease deaths (DT_NSO_1001_013V3) were also exported by hand in Mongolian and compared: 82,170 and 52,290 values, 0 differences in both.
+- NSO's Mongolian definitions (from the exports):
+  - Losses table title: "ТОМ МАЛЫН ЗҮЙ БУС ХОРОГДОЛ" (untimely losses of adult animals). Includes animals lost to natural hazards, disease (infectious and non-infectious), predators, theft and other causes; EXCLUDES young animals (төл).
+  - Disease table title: "ӨВЧНӨӨР ХОРОГДСОН МАЛЫН ТОО". NSO notes that adult losses include disease, natural-hazard (snow, dzud, flood, fire, lightning) and other losses; this table records the disease part.
+  - NSO's official loss rate: "Оны эхний малд том малын зүй бус хорогдлын эзлэх хувь" = untimely adult losses / livestock at the start of the year x 100. This is exactly our mortality_pct (D7), so our death rate matches NSO's own indicator.
+- Update (2026-11-22, evening): a 5-month daily request sat in the CDS queue for 5+ hours, while a 1-month test took ~3 minutes. The script now requests one month at a time (70 winter months x 2 variables = 140 small requests, files named daily_<variable>_<statistic>_<year>_<month>.nc). Winter 2010/11 and 2025/26 months are skipped because they are outside the panel.
+
+## D14 (2026-11-23): Monthly instead of daily weather (Delgerbat's decision)
+The daily-statistics product is computed on request; on 2026-11-22/23 one month took 2+ hours in the CDS queue, and 140 months were needed. Copernicus's own warning also said multi-month daily requests are "significantly slower". The pre-computed monthly product arrived in about 2 minutes. Options were explained (switch to monthly / keep waiting / both); Delgerbat chose monthly.
+- Source: reanalysis-era5-land-monthly-means, 1970-2025, 2 m temperature, snow depth, total precipitation, snowfall (6 requests).
+- Winter indicators: average temperature, coldest month, average and peak-month snow depth, total snowfall, previous summer's rain, each also compared with the unit's own 1991-2020 normal (the standard 30-year climate period).
+- Gain: weather for the aimag panel back to 1971 (covers 1999-2002 and 2009/10), and anomalies against a 30-year normal.
+- Loss: no counts of individual extreme days (e.g., days below -30 C). Short cold snaps inside an otherwise mild month are averaged away (L14).
+- Daily files already downloaded (2011) are kept but not used.
+
+## D15 (2026-11-23): Phase 2 audit and first look (scripts/09_first_look.py)
+Audit: soum panel 4,774 rows; all 4,612 analysis rows have weather; no duplicate soum-years; weather missing only for the two village entries without a map shape (28 rows). Aimag panel 1,210 rows, weather complete 1971-2025. Value ranges plausible (largest monthly snow depth 117 cm in a mountain soum; ERA5-Land snow may be overestimated, L13).
+First look (Spearman rank correlation with total death rate; association, not causation):
+- Soums 2012-2025: colder than normal -0.25, coldest month -0.30, more snow than normal +0.25, snowiest month +0.34, dry previous summer -0.35 (lower rain, higher deaths), snowfall total +0.01.
+- Same without 2012-13 and low-death flags: similar (-0.33, -0.30, +0.29, +0.30, -0.02, -0.36), so the flags do not drive the pattern.
+- Aimags 1971-2025: colder -0.45, more snow +0.40, snowfall +0.24, previous summer rain -0.02.
+Reading: weather is moderately associated with deaths, never close to perfectly. That gap is exactly what basis risk measures. Notable: 2022/23 (4.9 M deaths) had below-normal winter snow nationally (see L15).

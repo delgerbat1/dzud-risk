@@ -1,0 +1,19 @@
+sample,weather_measure,spearman_rho,n
+soum 2012-2025 (in analysis),w_temp_anom_c,-0.253,4612
+soum 2012-2025 (in analysis),w_coldest_month_temp_c,-0.298,4612
+soum 2012-2025 (in analysis),w_snow_anom_cm,0.246,4612
+soum 2012-2025 (in analysis),w_max_month_snow_cm,0.345,4612
+soum 2012-2025 (in analysis),w_snowfall_pct_normal,0.007,4612
+soum 2012-2025 (in analysis),s_prev_summer_rain_pct_normal,-0.355,4612
+"soum 2014-2025 (no rounded years, no low-death flags)",w_temp_anom_c,-0.333,3726
+"soum 2014-2025 (no rounded years, no low-death flags)",w_coldest_month_temp_c,-0.297,3726
+"soum 2014-2025 (no rounded years, no low-death flags)",w_snow_anom_cm,0.287,3726
+"soum 2014-2025 (no rounded years, no low-death flags)",w_max_month_snow_cm,0.303,3726
+"soum 2014-2025 (no rounded years, no low-death flags)",w_snowfall_pct_normal,-0.016,3726
+"soum 2014-2025 (no rounded years, no low-death flags)",s_prev_summer_rain_pct_normal,-0.364,3726
+aimag 1971-2025 (excl. Ulaanbaatar),w_temp_anom_c,-0.452,1126
+aimag 1971-2025 (excl. Ulaanbaatar),w_coldest_month_temp_c,-0.287,1126
+aimag 1971-2025 (excl. Ulaanbaatar),w_snow_anom_cm,0.399,1126
+aimag 1971-2025 (excl. Ulaanbaatar),w_max_month_snow_cm,0.259,1126
+aimag 1971-2025 (excl. Ulaanbaatar),w_snowfall_pct_normal,0.236,1126
+aimag 1971-2025 (excl. Ulaanbaatar),s_prev_summer_rain_pct_normal,-0.019,1126

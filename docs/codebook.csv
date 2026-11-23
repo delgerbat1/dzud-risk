@@ -19,38 +19,110 @@ crosswalk_nso_to_map.csv,map_area_sqkm,Area of the soum shape,km2,OCHA COD-AB v0
 crosswalk_nso_to_map.csv,map_center_lat,Latitude of the soum shape centre (weather point),degrees,OCHA COD-AB v01,,
 crosswalk_nso_to_map.csv,map_center_lon,Longitude of the soum shape centre (weather point),degrees,OCHA COD-AB v01,,
 crosswalk_nso_to_map.csv,status,How the NSO soum was matched to the map,,scripts/04_crosswalk.py (D8),,
-aimag_panel_1971_2025.csv,code,NSO place code (soums: aimag 3 digits + soum 2 digits),,NSO,,
-aimag_panel_1971_2025.csv,name_en,"Place name, NSO English label",,NSO DT_NSO_1001_029V1,,
-aimag_panel_1971_2025.csv,name_mn,"Place name, NSO Mongolian label",,NSO DT_NSO_1001_021V1,,
-aimag_panel_1971_2025.csv,year,Calendar year Y; deaths are for year Y; the row describes winter Y-1/Y,year,derived (D7),Он,
-aimag_panel_1971_2025.csv,winter,"Winter label, e.g. 2023/24",,derived (D7),Өвөл,
-aimag_panel_1971_2025.csv,total_head_start,Number of all five species at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,Малын тоо: Бүх мал (UNVERIFIED term),
-aimag_panel_1971_2025.csv,total_head_end,Number of all five species at the end of year Y,head,NSO DT_NSO_1001_021V1,Малын тоо: Бүх мал (UNVERIFIED term),
-aimag_panel_1971_2025.csv,total_adult_losses,"Adult all five species lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,Том малын хорогдол: Бүх мал (UNVERIFIED term),
-aimag_panel_1971_2025.csv,total_disease_deaths,all five species died from diseases in year Y,head,NSO DT_NSO_1001_013V3,Өвчнөөр үхсэн мал: Бүх мал (UNVERIFIED term),
-aimag_panel_1971_2025.csv,total_mortality_pct,total_adult_losses / total_head_start x 100,percent,derived (D7),,
-aimag_panel_1971_2025.csv,horse_head_start,Number of horse at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,Малын тоо: Адуу (UNVERIFIED term),
-aimag_panel_1971_2025.csv,horse_head_end,Number of horse at the end of year Y,head,NSO DT_NSO_1001_021V1,Малын тоо: Адуу (UNVERIFIED term),
-aimag_panel_1971_2025.csv,horse_adult_losses,"Adult horse lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,Том малын хорогдол: Адуу (UNVERIFIED term),
-aimag_panel_1971_2025.csv,horse_disease_deaths,horse died from diseases in year Y,head,NSO DT_NSO_1001_013V3,Өвчнөөр үхсэн мал: Адуу (UNVERIFIED term),
-aimag_panel_1971_2025.csv,horse_mortality_pct,horse_adult_losses / horse_head_start x 100,percent,derived (D7),,
-aimag_panel_1971_2025.csv,cattle_head_start,Number of cattle (incl. yak) at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,Малын тоо: Үхэр (UNVERIFIED term),
-aimag_panel_1971_2025.csv,cattle_head_end,Number of cattle (incl. yak) at the end of year Y,head,NSO DT_NSO_1001_021V1,Малын тоо: Үхэр (UNVERIFIED term),
-aimag_panel_1971_2025.csv,cattle_adult_losses,"Adult cattle (incl. yak) lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,Том малын хорогдол: Үхэр (UNVERIFIED term),
-aimag_panel_1971_2025.csv,cattle_disease_deaths,cattle (incl. yak) died from diseases in year Y,head,NSO DT_NSO_1001_013V3,Өвчнөөр үхсэн мал: Үхэр (UNVERIFIED term),
-aimag_panel_1971_2025.csv,cattle_mortality_pct,cattle_adult_losses / cattle_head_start x 100,percent,derived (D7),,
-aimag_panel_1971_2025.csv,camel_head_start,Number of camel at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,Малын тоо: Тэмээ (UNVERIFIED term),
-aimag_panel_1971_2025.csv,camel_head_end,Number of camel at the end of year Y,head,NSO DT_NSO_1001_021V1,Малын тоо: Тэмээ (UNVERIFIED term),
-aimag_panel_1971_2025.csv,camel_adult_losses,"Adult camel lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,Том малын хорогдол: Тэмээ (UNVERIFIED term),
-aimag_panel_1971_2025.csv,camel_disease_deaths,camel died from diseases in year Y,head,NSO DT_NSO_1001_013V3,Өвчнөөр үхсэн мал: Тэмээ (UNVERIFIED term),
-aimag_panel_1971_2025.csv,camel_mortality_pct,camel_adult_losses / camel_head_start x 100,percent,derived (D7),,
-aimag_panel_1971_2025.csv,sheep_head_start,Number of sheep at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,Малын тоо: Хонь (UNVERIFIED term),
-aimag_panel_1971_2025.csv,sheep_head_end,Number of sheep at the end of year Y,head,NSO DT_NSO_1001_021V1,Малын тоо: Хонь (UNVERIFIED term),
-aimag_panel_1971_2025.csv,sheep_adult_losses,"Adult sheep lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,Том малын хорогдол: Хонь (UNVERIFIED term),
-aimag_panel_1971_2025.csv,sheep_disease_deaths,sheep died from diseases in year Y,head,NSO DT_NSO_1001_013V3,Өвчнөөр үхсэн мал: Хонь (UNVERIFIED term),
-aimag_panel_1971_2025.csv,sheep_mortality_pct,sheep_adult_losses / sheep_head_start x 100,percent,derived (D7),,
-aimag_panel_1971_2025.csv,goat_head_start,Number of goat at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,Малын тоо: Ямаа (UNVERIFIED term),
-aimag_panel_1971_2025.csv,goat_head_end,Number of goat at the end of year Y,head,NSO DT_NSO_1001_021V1,Малын тоо: Ямаа (UNVERIFIED term),
-aimag_panel_1971_2025.csv,goat_adult_losses,"Adult goat lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,Том малын хорогдол: Ямаа (UNVERIFIED term),
-aimag_panel_1971_2025.csv,goat_disease_deaths,goat died from diseases in year Y,head,NSO DT_NSO_1001_013V3,Өвчнөөр үхсэн мал: Ямаа (UNVERIFIED term),
-aimag_panel_1971_2025.csv,goat_mortality_pct,goat_adult_losses / goat_head_start x 100,percent,derived (D7),,
+grid_cells_to_soum.csv,nso_code,NSO soum code,,NSO,,
+grid_cells_to_soum.csv,latitude,Latitude of the grid cell centre,degrees,ERA5-Land grid,,
+grid_cells_to_soum.csv,longitude,Longitude of the grid cell centre,degrees,ERA5-Land grid,,
+grid_cells_to_soum.csv,method,"Inside the soum, or nearest cell for a soum smaller than one cell",,derived (D11),,
+soum_panel_with_weather_2012_2025.csv,code,NSO place code (soums: aimag 3 digits + soum 2 digits),,NSO,,
+soum_panel_with_weather_2012_2025.csv,name_en,"Place name, NSO English label",,NSO DT_NSO_1001_029V1,,
+soum_panel_with_weather_2012_2025.csv,name_mn,"Place name, NSO Mongolian label",,NSO DT_NSO_1001_021V1,,
+soum_panel_with_weather_2012_2025.csv,aimag_code,NSO code of the aimag (3 digits),,NSO,,
+soum_panel_with_weather_2012_2025.csv,aimag_name_en,"Aimag (province) name, NSO English label",,NSO DT_NSO_1001_029V1,Аймаг,
+soum_panel_with_weather_2012_2025.csv,is_ulaanbaatar,1 if the place is in Ulaanbaatar (city districts),0/1,derived,,
+soum_panel_with_weather_2012_2025.csv,year,Calendar year Y; deaths are for year Y; the row describes winter Y-1/Y,year,derived (D7),Он,
+soum_panel_with_weather_2012_2025.csv,winter,"Winter label, e.g. 2023/24",,derived (D7),Өвөл,
+soum_panel_with_weather_2012_2025.csv,total_head_start,Number of all five species at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Бүгд,NSO unit: Мянган толгой (thousand heads); converted to heads
+soum_panel_with_weather_2012_2025.csv,total_head_end,Number of all five species at the end of year Y,head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Бүгд,NSO unit: Мянган толгой (thousand heads); converted to heads
+soum_panel_with_weather_2012_2025.csv,total_adult_losses,"Adult all five species lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,ТОМ МАЛЫН ЗҮЙ БУС ХОРОГДОЛ: Бүгд,"NSO: adult animals (excluding young, төл) lost to natural hazards, disease, predators, theft and other causes"
+soum_panel_with_weather_2012_2025.csv,total_disease_deaths,all five species died from diseases in year Y,head,NSO DT_NSO_1001_013V3,ӨВЧНӨӨР ХОРОГДСОН МАЛЫН ТОО: Бүгд,A part of the adult losses
+soum_panel_with_weather_2012_2025.csv,total_mortality_pct,total_adult_losses / total_head_start x 100,percent,derived (D7),Оны эхний малд том малын зүй бус хорогдлын эзлэх хувь,Same formula as NSO's official indicator (D13)
+soum_panel_with_weather_2012_2025.csv,horse_head_start,Number of horse at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Адуу,NSO unit: Мянган толгой (thousand heads); converted to heads
+soum_panel_with_weather_2012_2025.csv,horse_head_end,Number of horse at the end of year Y,head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Адуу,NSO unit: Мянган толгой (thousand heads); converted to heads
+soum_panel_with_weather_2012_2025.csv,horse_adult_losses,"Adult horse lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,ТОМ МАЛЫН ЗҮЙ БУС ХОРОГДОЛ: Адуу,"NSO: adult animals (excluding young, төл) lost to natural hazards, disease, predators, theft and other causes"
+soum_panel_with_weather_2012_2025.csv,horse_disease_deaths,horse died from diseases in year Y,head,NSO DT_NSO_1001_013V3,ӨВЧНӨӨР ХОРОГДСОН МАЛЫН ТОО: Адуу,A part of the adult losses
+soum_panel_with_weather_2012_2025.csv,horse_mortality_pct,horse_adult_losses / horse_head_start x 100,percent,derived (D7),Оны эхний малд том малын зүй бус хорогдлын эзлэх хувь,Same formula as NSO's official indicator (D13)
+soum_panel_with_weather_2012_2025.csv,cattle_head_start,Number of cattle (incl. yak) at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Үхэр,NSO unit: Мянган толгой (thousand heads); converted to heads
+soum_panel_with_weather_2012_2025.csv,cattle_head_end,Number of cattle (incl. yak) at the end of year Y,head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Үхэр,NSO unit: Мянган толгой (thousand heads); converted to heads
+soum_panel_with_weather_2012_2025.csv,cattle_adult_losses,"Adult cattle (incl. yak) lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,ТОМ МАЛЫН ЗҮЙ БУС ХОРОГДОЛ: Үхэр,"NSO: adult animals (excluding young, төл) lost to natural hazards, disease, predators, theft and other causes"
+soum_panel_with_weather_2012_2025.csv,cattle_disease_deaths,cattle (incl. yak) died from diseases in year Y,head,NSO DT_NSO_1001_013V3,ӨВЧНӨӨР ХОРОГДСОН МАЛЫН ТОО: Үхэр,A part of the adult losses
+soum_panel_with_weather_2012_2025.csv,cattle_mortality_pct,cattle_adult_losses / cattle_head_start x 100,percent,derived (D7),Оны эхний малд том малын зүй бус хорогдлын эзлэх хувь,Same formula as NSO's official indicator (D13)
+soum_panel_with_weather_2012_2025.csv,camel_head_start,Number of camel at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Тэмээ,NSO unit: Мянган толгой (thousand heads); converted to heads
+soum_panel_with_weather_2012_2025.csv,camel_head_end,Number of camel at the end of year Y,head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Тэмээ,NSO unit: Мянган толгой (thousand heads); converted to heads
+soum_panel_with_weather_2012_2025.csv,camel_adult_losses,"Adult camel lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,ТОМ МАЛЫН ЗҮЙ БУС ХОРОГДОЛ: Тэмээ,"NSO: adult animals (excluding young, төл) lost to natural hazards, disease, predators, theft and other causes"
+soum_panel_with_weather_2012_2025.csv,camel_disease_deaths,camel died from diseases in year Y,head,NSO DT_NSO_1001_013V3,ӨВЧНӨӨР ХОРОГДСОН МАЛЫН ТОО: Тэмээ,A part of the adult losses
+soum_panel_with_weather_2012_2025.csv,camel_mortality_pct,camel_adult_losses / camel_head_start x 100,percent,derived (D7),Оны эхний малд том малын зүй бус хорогдлын эзлэх хувь,Same formula as NSO's official indicator (D13)
+soum_panel_with_weather_2012_2025.csv,sheep_head_start,Number of sheep at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Хонь,NSO unit: Мянган толгой (thousand heads); converted to heads
+soum_panel_with_weather_2012_2025.csv,sheep_head_end,Number of sheep at the end of year Y,head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Хонь,NSO unit: Мянган толгой (thousand heads); converted to heads
+soum_panel_with_weather_2012_2025.csv,sheep_adult_losses,"Adult sheep lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,ТОМ МАЛЫН ЗҮЙ БУС ХОРОГДОЛ: Хонь,"NSO: adult animals (excluding young, төл) lost to natural hazards, disease, predators, theft and other causes"
+soum_panel_with_weather_2012_2025.csv,sheep_disease_deaths,sheep died from diseases in year Y,head,NSO DT_NSO_1001_013V3,ӨВЧНӨӨР ХОРОГДСОН МАЛЫН ТОО: Хонь,A part of the adult losses
+soum_panel_with_weather_2012_2025.csv,sheep_mortality_pct,sheep_adult_losses / sheep_head_start x 100,percent,derived (D7),Оны эхний малд том малын зүй бус хорогдлын эзлэх хувь,Same formula as NSO's official indicator (D13)
+soum_panel_with_weather_2012_2025.csv,goat_head_start,Number of goat at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Ямаа,NSO unit: Мянган толгой (thousand heads); converted to heads
+soum_panel_with_weather_2012_2025.csv,goat_head_end,Number of goat at the end of year Y,head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Ямаа,NSO unit: Мянган толгой (thousand heads); converted to heads
+soum_panel_with_weather_2012_2025.csv,goat_adult_losses,"Adult goat lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,ТОМ МАЛЫН ЗҮЙ БУС ХОРОГДОЛ: Ямаа,"NSO: adult animals (excluding young, төл) lost to natural hazards, disease, predators, theft and other causes"
+soum_panel_with_weather_2012_2025.csv,goat_disease_deaths,goat died from diseases in year Y,head,NSO DT_NSO_1001_013V3,ӨВЧНӨӨР ХОРОГДСОН МАЛЫН ТОО: Ямаа,A part of the adult losses
+soum_panel_with_weather_2012_2025.csv,goat_mortality_pct,goat_adult_losses / goat_head_start x 100,percent,derived (D7),Оны эхний малд том малын зүй бус хорогдлын эзлэх хувь,Same formula as NSO's official indicator (D13)
+soum_panel_with_weather_2012_2025.csv,in_analysis,1 if this soum-winter is used in the analysis,0/1,derived (D10),,
+soum_panel_with_weather_2012_2025.csv,exclude_reason,Why a soum-winter is excluded (blank if included),,derived (D10),,
+soum_panel_with_weather_2012_2025.csv,flag_rounded_2012_2013,"1 for 2012-2013, when NSO soum values are rounded to 100 head",0/1,derived (L11),,
+soum_panel_with_weather_2012_2025.csv,flag_very_low_deaths,"1 if deaths < 0.05% of a herd of 20,000+ (kept; checked separately)",0/1,derived (D10),,
+soum_panel_with_weather_2012_2025.csv,w_mean_temp_c,"Average temperature Nov (Y-1) - Mar (Y), averaged over the unit's area",deg C,ERA5-Land monthly means (Copernicus CDS),,D14
+soum_panel_with_weather_2012_2025.csv,w_temp_anom_c,w_mean_temp_c minus the unit's 1991-2020 average winter (negative = colder than normal),deg C,derived (D14),,
+soum_panel_with_weather_2012_2025.csv,w_coldest_month_temp_c,"Average temperature of the coldest month, Nov-Mar",deg C,ERA5-Land monthly means (Copernicus CDS),,
+soum_panel_with_weather_2012_2025.csv,w_mean_snow_cm,Average snow depth Nov-Mar,cm,ERA5-Land monthly means (Copernicus CDS),,ERA5-Land snow depth may be overestimated (L13)
+soum_panel_with_weather_2012_2025.csv,w_snow_anom_cm,w_mean_snow_cm minus the unit's 1991-2020 average (positive = snowier than normal),cm,derived (D14),,
+soum_panel_with_weather_2012_2025.csv,w_max_month_snow_cm,"Snow depth of the snowiest month (monthly average), Nov-Mar",cm,ERA5-Land monthly means (Copernicus CDS),,L13
+soum_panel_with_weather_2012_2025.csv,w_snowfall_mm_we,Total snowfall Nov-Mar,mm water equivalent,ERA5-Land monthly means (Copernicus CDS),,Stored as m/day; x1000 x days in month (D12)
+soum_panel_with_weather_2012_2025.csv,w_snowfall_pct_normal,w_snowfall_mm_we as % of the unit's 1991-2020 average,percent,derived (D14),,
+soum_panel_with_weather_2012_2025.csv,s_prev_summer_rain_mm,Total precipitation Jun-Aug of year Y-1 (summer before the winter),mm,ERA5-Land monthly means (Copernicus CDS),,Stored as m/day; x1000 x days in month (D12)
+soum_panel_with_weather_2012_2025.csv,s_prev_summer_rain_pct_normal,s_prev_summer_rain_mm as % of the unit's 1991-2020 average (low = drought),percent,derived (D14),,
+soum_panel_with_weather_2012_2025.csv,weather_n_cells,Number of 0.1-degree grid cells averaged for this unit,cells,derived (D11),,
+soum_panel_with_weather_2012_2025.csv,weather_cell_method,"Cells inside the unit, or nearest cell for units smaller than one cell",,derived (D11),,
+soum_panel_with_weather_2012_2025.csv,weather_missing_months,Months in the winter/summer windows with a missing weather value,count,derived,,
+aimag_panel_with_weather_1971_2025.csv,code,NSO place code (soums: aimag 3 digits + soum 2 digits),,NSO,,
+aimag_panel_with_weather_1971_2025.csv,name_en,"Place name, NSO English label",,NSO DT_NSO_1001_029V1,,
+aimag_panel_with_weather_1971_2025.csv,name_mn,"Place name, NSO Mongolian label",,NSO DT_NSO_1001_021V1,,
+aimag_panel_with_weather_1971_2025.csv,year,Calendar year Y; deaths are for year Y; the row describes winter Y-1/Y,year,derived (D7),Он,
+aimag_panel_with_weather_1971_2025.csv,winter,"Winter label, e.g. 2023/24",,derived (D7),Өвөл,
+aimag_panel_with_weather_1971_2025.csv,total_head_start,Number of all five species at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Бүгд,NSO unit: Мянган толгой (thousand heads); converted to heads
+aimag_panel_with_weather_1971_2025.csv,total_head_end,Number of all five species at the end of year Y,head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Бүгд,NSO unit: Мянган толгой (thousand heads); converted to heads
+aimag_panel_with_weather_1971_2025.csv,total_adult_losses,"Adult all five species lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,ТОМ МАЛЫН ЗҮЙ БУС ХОРОГДОЛ: Бүгд,"NSO: adult animals (excluding young, төл) lost to natural hazards, disease, predators, theft and other causes"
+aimag_panel_with_weather_1971_2025.csv,total_disease_deaths,all five species died from diseases in year Y,head,NSO DT_NSO_1001_013V3,ӨВЧНӨӨР ХОРОГДСОН МАЛЫН ТОО: Бүгд,A part of the adult losses
+aimag_panel_with_weather_1971_2025.csv,total_mortality_pct,total_adult_losses / total_head_start x 100,percent,derived (D7),Оны эхний малд том малын зүй бус хорогдлын эзлэх хувь,Same formula as NSO's official indicator (D13)
+aimag_panel_with_weather_1971_2025.csv,horse_head_start,Number of horse at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Адуу,NSO unit: Мянган толгой (thousand heads); converted to heads
+aimag_panel_with_weather_1971_2025.csv,horse_head_end,Number of horse at the end of year Y,head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Адуу,NSO unit: Мянган толгой (thousand heads); converted to heads
+aimag_panel_with_weather_1971_2025.csv,horse_adult_losses,"Adult horse lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,ТОМ МАЛЫН ЗҮЙ БУС ХОРОГДОЛ: Адуу,"NSO: adult animals (excluding young, төл) lost to natural hazards, disease, predators, theft and other causes"
+aimag_panel_with_weather_1971_2025.csv,horse_disease_deaths,horse died from diseases in year Y,head,NSO DT_NSO_1001_013V3,ӨВЧНӨӨР ХОРОГДСОН МАЛЫН ТОО: Адуу,A part of the adult losses
+aimag_panel_with_weather_1971_2025.csv,horse_mortality_pct,horse_adult_losses / horse_head_start x 100,percent,derived (D7),Оны эхний малд том малын зүй бус хорогдлын эзлэх хувь,Same formula as NSO's official indicator (D13)
+aimag_panel_with_weather_1971_2025.csv,cattle_head_start,Number of cattle (incl. yak) at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Үхэр,NSO unit: Мянган толгой (thousand heads); converted to heads
+aimag_panel_with_weather_1971_2025.csv,cattle_head_end,Number of cattle (incl. yak) at the end of year Y,head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Үхэр,NSO unit: Мянган толгой (thousand heads); converted to heads
+aimag_panel_with_weather_1971_2025.csv,cattle_adult_losses,"Adult cattle (incl. yak) lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,ТОМ МАЛЫН ЗҮЙ БУС ХОРОГДОЛ: Үхэр,"NSO: adult animals (excluding young, төл) lost to natural hazards, disease, predators, theft and other causes"
+aimag_panel_with_weather_1971_2025.csv,cattle_disease_deaths,cattle (incl. yak) died from diseases in year Y,head,NSO DT_NSO_1001_013V3,ӨВЧНӨӨР ХОРОГДСОН МАЛЫН ТОО: Үхэр,A part of the adult losses
+aimag_panel_with_weather_1971_2025.csv,cattle_mortality_pct,cattle_adult_losses / cattle_head_start x 100,percent,derived (D7),Оны эхний малд том малын зүй бус хорогдлын эзлэх хувь,Same formula as NSO's official indicator (D13)
+aimag_panel_with_weather_1971_2025.csv,camel_head_start,Number of camel at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Тэмээ,NSO unit: Мянган толгой (thousand heads); converted to heads
+aimag_panel_with_weather_1971_2025.csv,camel_head_end,Number of camel at the end of year Y,head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Тэмээ,NSO unit: Мянган толгой (thousand heads); converted to heads
+aimag_panel_with_weather_1971_2025.csv,camel_adult_losses,"Adult camel lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,ТОМ МАЛЫН ЗҮЙ БУС ХОРОГДОЛ: Тэмээ,"NSO: adult animals (excluding young, төл) lost to natural hazards, disease, predators, theft and other causes"
+aimag_panel_with_weather_1971_2025.csv,camel_disease_deaths,camel died from diseases in year Y,head,NSO DT_NSO_1001_013V3,ӨВЧНӨӨР ХОРОГДСОН МАЛЫН ТОО: Тэмээ,A part of the adult losses
+aimag_panel_with_weather_1971_2025.csv,camel_mortality_pct,camel_adult_losses / camel_head_start x 100,percent,derived (D7),Оны эхний малд том малын зүй бус хорогдлын эзлэх хувь,Same formula as NSO's official indicator (D13)
+aimag_panel_with_weather_1971_2025.csv,sheep_head_start,Number of sheep at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Хонь,NSO unit: Мянган толгой (thousand heads); converted to heads
+aimag_panel_with_weather_1971_2025.csv,sheep_head_end,Number of sheep at the end of year Y,head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Хонь,NSO unit: Мянган толгой (thousand heads); converted to heads
+aimag_panel_with_weather_1971_2025.csv,sheep_adult_losses,"Adult sheep lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,ТОМ МАЛЫН ЗҮЙ БУС ХОРОГДОЛ: Хонь,"NSO: adult animals (excluding young, төл) lost to natural hazards, disease, predators, theft and other causes"
+aimag_panel_with_weather_1971_2025.csv,sheep_disease_deaths,sheep died from diseases in year Y,head,NSO DT_NSO_1001_013V3,ӨВЧНӨӨР ХОРОГДСОН МАЛЫН ТОО: Хонь,A part of the adult losses
+aimag_panel_with_weather_1971_2025.csv,sheep_mortality_pct,sheep_adult_losses / sheep_head_start x 100,percent,derived (D7),Оны эхний малд том малын зүй бус хорогдлын эзлэх хувь,Same formula as NSO's official indicator (D13)
+aimag_panel_with_weather_1971_2025.csv,goat_head_start,Number of goat at the end of year Y-1 (start of the winter),head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Ямаа,NSO unit: Мянган толгой (thousand heads); converted to heads
+aimag_panel_with_weather_1971_2025.csv,goat_head_end,Number of goat at the end of year Y,head,NSO DT_NSO_1001_021V1,МАЛЫН ТОО: Ямаа,NSO unit: Мянган толгой (thousand heads); converted to heads
+aimag_panel_with_weather_1971_2025.csv,goat_adult_losses,"Adult goat lost during year Y, all causes",head,NSO DT_NSO_1001_029V1,ТОМ МАЛЫН ЗҮЙ БУС ХОРОГДОЛ: Ямаа,"NSO: adult animals (excluding young, төл) lost to natural hazards, disease, predators, theft and other causes"
+aimag_panel_with_weather_1971_2025.csv,goat_disease_deaths,goat died from diseases in year Y,head,NSO DT_NSO_1001_013V3,ӨВЧНӨӨР ХОРОГДСОН МАЛЫН ТОО: Ямаа,A part of the adult losses
+aimag_panel_with_weather_1971_2025.csv,goat_mortality_pct,goat_adult_losses / goat_head_start x 100,percent,derived (D7),Оны эхний малд том малын зүй бус хорогдлын эзлэх хувь,Same formula as NSO's official indicator (D13)
+aimag_panel_with_weather_1971_2025.csv,w_mean_temp_c,"Average temperature Nov (Y-1) - Mar (Y), averaged over the unit's area",deg C,ERA5-Land monthly means (Copernicus CDS),,D14
+aimag_panel_with_weather_1971_2025.csv,w_temp_anom_c,w_mean_temp_c minus the unit's 1991-2020 average winter (negative = colder than normal),deg C,derived (D14),,
+aimag_panel_with_weather_1971_2025.csv,w_coldest_month_temp_c,"Average temperature of the coldest month, Nov-Mar",deg C,ERA5-Land monthly means (Copernicus CDS),,
+aimag_panel_with_weather_1971_2025.csv,w_mean_snow_cm,Average snow depth Nov-Mar,cm,ERA5-Land monthly means (Copernicus CDS),,ERA5-Land snow depth may be overestimated (L13)
+aimag_panel_with_weather_1971_2025.csv,w_snow_anom_cm,w_mean_snow_cm minus the unit's 1991-2020 average (positive = snowier than normal),cm,derived (D14),,
+aimag_panel_with_weather_1971_2025.csv,w_max_month_snow_cm,"Snow depth of the snowiest month (monthly average), Nov-Mar",cm,ERA5-Land monthly means (Copernicus CDS),,L13
+aimag_panel_with_weather_1971_2025.csv,w_snowfall_mm_we,Total snowfall Nov-Mar,mm water equivalent,ERA5-Land monthly means (Copernicus CDS),,Stored as m/day; x1000 x days in month (D12)
+aimag_panel_with_weather_1971_2025.csv,w_snowfall_pct_normal,w_snowfall_mm_we as % of the unit's 1991-2020 average,percent,derived (D14),,
+aimag_panel_with_weather_1971_2025.csv,s_prev_summer_rain_mm,Total precipitation Jun-Aug of year Y-1 (summer before the winter),mm,ERA5-Land monthly means (Copernicus CDS),,Stored as m/day; x1000 x days in month (D12)
+aimag_panel_with_weather_1971_2025.csv,s_prev_summer_rain_pct_normal,s_prev_summer_rain_mm as % of the unit's 1991-2020 average (low = drought),percent,derived (D14),,
+aimag_panel_with_weather_1971_2025.csv,weather_n_cells,Number of 0.1-degree grid cells averaged for this unit,cells,derived (D11),,
+aimag_panel_with_weather_1971_2025.csv,weather_cell_method,"Cells inside the unit, or nearest cell for units smaller than one cell",,derived (D11),,
+aimag_panel_with_weather_1971_2025.csv,weather_missing_months,Months in the winter/summer windows with a missing weather value,count,derived,,
