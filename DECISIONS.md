@@ -42,3 +42,30 @@ Map: OCHA COD-AB Mongolia v01 (source: National Statistical Office of Mongolia),
 - Tsagaannuur (checked 2026-11-22): a village (tosgon) inside Nogoonnuur soum. NSO lists '9-р баг, Цагааннуур' (code 1832567) inside Nogoonnuur (18325), so its livestock is counted in Nogoonnuur's totals (map MN8325). The separate soum-level entry (18340) is empty. Wikipedia describes Tsagaannuur as a tosgon within Nogoonnuur, and a 2005 parliament resolution placed the Tsagaannuur free zone on Nogoonnuur's territory (legalinfo.mn, lawId=6913).
 - Tsengel: the map's MN8340 shape is named Цэнгэл and its area (6,459 km2) matches Tsengel, so the map's code 40 is a coding difference, not a different place.
 - Both village notes are written into data/processed/places.csv (column 'note').
+
+## D9 (2026-11-22): Weather source = Open-Meteo, two ERA5 products per soum
+One point per soum: the centre of its map shape (crosswalk columns map_center_lat/lon). Period 2011-06-01 to 2025-05-31. Time zone Asia/Ulaanbaatar for all soums.
+- Temperature (daily min/max) and snow depth (hourly, reduced to daily max): ERA5-Land, ~9 km grid (models=era5_land). Finer detail, and Open-Meteo marks snow depth as available only in ERA5-Land.
+- Snowfall and precipitation (daily sums): ERA5, ~25 km grid (models=era5). The first test (2026-11-22) showed Open-Meteo's ERA5-Land returns no values for these two variables.
+- A fixed model is requested on purpose: the default "best match" can switch data sources over time, which would make winters less comparable.
+
+## D10 (2026-11-22): Missing data rules
+- Never fill in, estimate or copy missing values. A blank stays blank and is counted.
+- Every soum-winter gets in_analysis (1/0) and exclude_reason. Excluded (162 of 4,774): Ulaanbaatar districts (126), village entries counted inside another soum (Khatgal, Tsagaannuur; 28), no livestock count for the previous year (4: Bulgan-Khovd 2013-14 because NSO counts are blank for 2012-13; Ugtaaltsaidam-Tuv and Bor-Undur-Khentii 2012 because they first appear as units in 2012), deaths not published (4: Bayangol-Uvurkhangai 2012-13, Khuld and Erdenedalai-Dundgovi 2013).
+- Kept but flagged, to test whether results change: flag_rounded_2012_2013 (NSO rounding, L11) and flag_very_low_deaths (deaths below 0.05% of a herd of 20,000+; 264 rows, mostly in mild winters such as 2021/22 and 2024/25, so many are likely genuine).
+- Analysis results will be reported with and without flagged rows.
+
+## D11 (2026-11-22): Weather grids from Copernicus CDS instead of Open-Meteo point requests
+Open-Meteo counts long or multi-variable requests as many calls (free limit: under 10,000 per day, 5,000 per hour, 600 per minute). One soum with 14 years of data cost hundreds of calls, so 339 soums would take weeks. The run was stopped after 20 soums.
+New source: ERA5-Land from the Copernicus Climate Data Store (same underlying data, CC BY 4.0), downloaded as grids for all of Mongolia (scripts/06b_download_era5land_cds.py):
+- daily minimum 2 m temperature and daily maximum snow depth (derived-era5-land-daily-statistics), Jan-Mar and Nov-Dec, 2011-2025, time zone UTC+8;
+- monthly total precipitation and snowfall (reanalysis-era5-land-monthly-means), 2011-2025.
+Benefits: fast, and the grid lets us average weather over each soum's area instead of one centre point (addresses L12).
+The 20 Open-Meteo soums are kept in data/raw/openmeteo/ as an independent cross-check.
+Raw grids (large) are not stored on GitHub; the script rebuilds them.
+
+## D12 (2026-11-22): Verification of Copernicus weather data; units; area averaging
+- Cross-check: daily minimum temperature for Baruun-Urt, January 2024, Copernicus grid vs Open-Meteo: average difference -0.02 C over 31 days, largest daily difference 1.1 C (scripts/06c_check_era5land.py). Both read ERA5-Land, so this confirms we read the files correctly; it is not an independent check against weather stations (still to do).
+- Units: ERA5-Land monthly-averaged precipitation and snowfall are stored as metres per day. Monthly total (mm) = value x 1000 x days in month (ECMWF staff guidance on the ECMWF forum). Baruun-Urt 2024: about 360 mm.
+- Soum weather = average over the 0.1-degree cells whose centre lies inside the soum shape (median 43 cells; list in data/processed/grid_cells_to_soum.csv). Six aimag-centre soums smaller than one cell use the nearest cell; that cell may also lie inside the surrounding soum. Cells over lakes have no land data and are skipped.
+- Cold days and snow days count days when the soum AVERAGE crosses the threshold; parts of a soum can be colder or snowier.

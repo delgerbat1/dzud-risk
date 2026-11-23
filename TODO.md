@@ -20,11 +20,20 @@
 - [x] English + Mongolian names for all places (data/processed/places.csv)
 - [x] Build soum panel 2012-2025 and aimag panel 1971-2025 (scripts/03_build_panels.py)
 - [x] Crosswalk: NSO soum codes to boundary map (339/341; D8)
-- [ ] Codebook
+- [x] Codebook (docs/codebook.csv, scripts/08_make_codebook.py)
+- [ ] Delgerbat: check Mongolian terms marked UNVERIFIED in docs/codebook.csv against NSO's Mongolian tables
+- [x] Missing-data rules and analysis flags (D10)
 - [ ] Reproduce 2024 national total (57,647.9 thousand head)
 - [ ] Audit: units, joins, missing values
 
 ## Phase 2: Climate merge
+- [x] Weather download script (scripts/06_download_climate.py, D9)
+- [ ] Full weather download for 339 soums (running 2026-11-22)
+- [x] Winter weather summary + merge script (scripts/07_build_weather.py)
+- [ ] Climate check vs published source (Rule 1)
+- [ ] First look: deaths vs weather
 - [ ] Pull Open-Meteo data per soum
 - [ ] Aggregate to winters; merge
-- [ ] Codebook, README, publish repo, Zenodo DOI
+- [x] Codebook (docs/codebook.csv, scripts/08_make_codebook.py)
+- [ ] Delgerbat: check Mongolian terms marked UNVERIFIED in docs/codebook.csv against NSO's Mongolian tables
+- [x] Missing-data rules and analysis flags (D10), README, publish repo, Zenodo DOI

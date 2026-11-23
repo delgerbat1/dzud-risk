@@ -84,6 +84,32 @@ def build_places():
     return rows
 
 
+LOW_LOSS_PCT = 0.05      # deaths below 0.05% of the herd ...
+LOW_LOSS_HERD = 20000    # ... in a soum with at least 20,000 animals -> flagged
+
+
+def analysis_flags(p, row):
+    """Decide whether a soum-winter enters the analysis (DECISIONS.md D10).
+    Nothing is filled in or changed; rows are only marked."""
+    hs, lo = row["total_head_start"], row["total_adult_losses"]
+    if p["is_ulaanbaatar"]:
+        reason = "Ulaanbaatar district"
+    elif p["note"].startswith(("Khatgal is", "Tsagaannuur is")):
+        reason = "village counted inside another soum"
+    elif hs is None:
+        reason = "no livestock count for previous year"
+    elif lo is None:
+        reason = "deaths not published"
+    elif hs == 0:
+        reason = "no livestock at start of year"
+    else:
+        reason = ""
+    low = int(not reason and hs >= LOW_LOSS_HERD and lo / hs * 100 < LOW_LOSS_PCT)
+    return {"in_analysis": int(reason == ""), "exclude_reason": reason,
+            "flag_rounded_2012_2013": int(row["year"] in (2012, 2013)),
+            "flag_very_low_deaths": low}
+
+
 def panel(places, level, years, C, L, D):
     out = []
     for p in places:
@@ -107,6 +133,8 @@ def panel(places, level, years, C, L, D):
                 row[f"{k}_disease_deaths"] = di
                 row[f"{k}_mortality_pct"] = (round(lo / hs * 100, 2)
                                              if lo is not None and hs else None)
+            if level == "soum":
+                row.update(analysis_flags(p, row))
             out.append(row)
     return out
 
@@ -153,6 +181,10 @@ def main():
     save(aimag, "aimag_panel_1971_2025.csv")
     audit(soum, "soum panel 2012-2025")
     audit(aimag, "aimag panel 1971-2025")
+    from collections import Counter
+    print("\nSoum-winters in the analysis:", sum(r["in_analysis"] for r in soum), "of", len(soum))
+    print("Excluded, by reason:", dict(Counter(r["exclude_reason"] for r in soum if r["exclude_reason"])))
+    print("Flagged very low deaths (kept, check later):", sum(r["flag_very_low_deaths"] for r in soum))
     print("\nWorst soum-winters (total mortality %):")
     for r in sorted((r for r in soum if r["total_mortality_pct"] is not None),
                     key=lambda r: -r["total_mortality_pct"])[:10]:

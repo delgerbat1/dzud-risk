@@ -11,3 +11,5 @@
 - **L9:** Soum-level losses on the NSO portal start in 2012. Earlier dzuds (1999-2002, 2009/10) can be analysed at aimag level only, unless older soum data is found.
 - **L10:** Before 2014 the portal's soum list is today's 341 soums; soums that were merged, split or renamed are missing, so soum totals fall 1-4% short of aimag totals. The 2009 national total (44,023.9 thousand) is 42.7 thousand above the sum of aimags; reason unknown.
 - **L11:** For 2011-2013, NSO soum values are rounded to the nearest 100 head (0.1 thousand). Species may not add to the total by up to 200 head, and death rates for small losses in 2012-2013 are imprecise. From 2014, values are exact to the head.
+- **L12:** (Mostly resolved by D11/D12.) Weather is now averaged over each soum's area. Averages hide differences inside large soums, and six small aimag-centre soums use a single grid cell.
+- **L13:** Open-Meteo states that snow depth in ERA5-Land tends to be overestimated. Snow depth is only available hourly; we use each day's maximum. Triggers should not depend on exact snow depths.
