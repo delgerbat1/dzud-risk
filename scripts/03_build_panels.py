@@ -37,6 +37,16 @@ FILES = {"count": "nso_livestock_count_soum_long.csv",
 SPECIES = ["Total", "Horse", "Cattle", "Camel", "Sheep", "Goat"]
 LEVEL = {1: "region", 3: "aimag", 5: "soum"}
 
+# Places that need an explanation (checked 2026-11-22; see DECISIONS.md D8)
+NOTES = {
+    "26770": "Khatgal is a village (tosgon) inside Alag-Erdene soum. Its livestock is counted in "
+             "Alag-Erdene (26704) as unit 2670461 'Хатгал тосгон'; this separate entry is always zero.",
+    "26704": "Includes Khatgal village (NSO unit 2670461 'Хатгал тосгон').",
+    "18340": "Tsagaannuur is a village (tosgon) inside Nogoonnuur soum. NSO lists '9-р баг, Цагааннуур' "
+             "(1832567) inside Nogoonnuur (18325); this separate entry is always zero.",
+    "18325": "Includes Tsagaannuur (NSO unit 1832567 '9-р баг, Цагааннуур').",
+}
+
 
 def region_names(table):
     path = sorted(glob.glob(str(ROOT / "data/raw/nso" / table / "metadata_*.json")))[-1]
@@ -69,7 +79,8 @@ def build_places():
                      "aimag_code": aimag,
                      "aimag_name_en": en.get(aimag, ""), "aimag_name_mn": mn.get(aimag, ""),
                      "name_en": en[code], "name_mn": mn[code],
-                     "is_ulaanbaatar": int(code.startswith("511") or code == "5")})
+                     "is_ulaanbaatar": int(code.startswith("511") or code == "5"),
+                     "note": NOTES.get(code, "")})
     return rows
 
 

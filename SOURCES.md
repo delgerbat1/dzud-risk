@@ -7,3 +7,4 @@
 | NSO terms of use | https://www.nso.mn/en/terms_of_use | 2026-11-20 | — | Licence |
 | NSO year-end 2024 livestock bulletin | https://downloads.1212.mn/LIw4s_EFj0rbSK-PjdqG-Ml32-0z_2eJB-caGto_.pdf | 2026-11-20 | — | Verification target (57,647.9 thousand head, 2024) |
 | Open-Meteo Historical Weather API | https://open-meteo.com/en/docs/historical-weather-api | 2026-11-20 | CC BY 4.0 | Climate |
+| OCHA COD-AB Mongolia v01, admin boundaries (source: National Statistical Office of Mongolia) | https://data.humdata.org/dataset/cod-ab-mng | 2026-11-22 | CC BY-IGO (UNVERIFIED: confirm on dataset Metadata page) | Soum and aimag map shapes |

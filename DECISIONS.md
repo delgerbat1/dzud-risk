@@ -32,3 +32,13 @@ Open question (UNVERIFIED): soum-level losses before 2012 probably exist in olde
 - Units converted from thousand heads to heads (NSO values have 3 decimals).
 - English names = NSO's own English labels (table 029V1); Mongolian names = NSO labels (table 021V1). Same codes in both.
 - Ulaanbaatar districts are kept but flagged (is_ulaanbaatar = 1) so analysis can exclude them.
+
+## D8 (2026-11-22): Crosswalk from NSO soum codes to the OCHA/NSO boundary map
+Map: OCHA COD-AB Mongolia v01 (source: National Statistical Office of Mongolia), 339 soums, valid from 2020-10-19, downloaded from HDX 2026-11-22. Script: scripts/04_crosswalk.py.
+- 335 of 341 NSO soums match automatically: p-code = "MN" + NSO digits 2-5, confirmed by identical Mongolian names.
+- 4 matched by hand: Umnugovi (Uvs) and the Bayankhongor and Bulgan aimag-centre soums differ only in spelling; Tsengel's map shape uses code MN8340.
+- 2 NSO units have no map shape: Tsagaannuur (Bayan-Ulgii) and Khatgal (Khuvsgul). NSO's separate entries for both show zero livestock in every year, so leaving them off the map loses no data.
+- Khatgal (checked 2026-11-22 after Delgerbat questioned it): Khatgal does have livestock. NSO lists "Хатгал тосгон" (Khatgal village) as a unit inside Alag-Erdene soum (code 2670461), so its animals are counted in Alag-Erdene's totals (26704 -> map MN6704). The separate soum-level Khatgal entry (26770) is empty. Wikipedia also describes Khatgal as administratively part of Alag-Erdene. Nothing is lost or double-counted.
+- Tsagaannuur (checked 2026-11-22): a village (tosgon) inside Nogoonnuur soum. NSO lists '9-р баг, Цагааннуур' (code 1832567) inside Nogoonnuur (18325), so its livestock is counted in Nogoonnuur's totals (map MN8325). The separate soum-level entry (18340) is empty. Wikipedia describes Tsagaannuur as a tosgon within Nogoonnuur, and a 2005 parliament resolution placed the Tsagaannuur free zone on Nogoonnuur's territory (legalinfo.mn, lawId=6913).
+- Tsengel: the map's MN8340 shape is named Цэнгэл and its area (6,459 km2) matches Tsengel, so the map's code 40 is a coding difference, not a different place.
+- Both village notes are written into data/processed/places.csv (column 'note').

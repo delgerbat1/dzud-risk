@@ -19,7 +19,7 @@
 - [ ] Find herder household table
 - [x] English + Mongolian names for all places (data/processed/places.csv)
 - [x] Build soum panel 2012-2025 and aimag panel 1971-2025 (scripts/03_build_panels.py)
-- [ ] Crosswalk: NSO soum codes to boundary map (HDX / NSO 2021)
+- [x] Crosswalk: NSO soum codes to boundary map (339/341; D8)
 - [ ] Codebook
 - [ ] Reproduce 2024 national total (57,647.9 thousand head)
 - [ ] Audit: units, joins, missing values
