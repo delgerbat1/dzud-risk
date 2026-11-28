@@ -1,0 +1,6 @@
+# Python 3.10+ (developed on Python 3.15.2). Install with: pip install -r requirements.txt
+# Scripts 02, 03, 04, 05, 08, 09, 10 use only Python's built-in libraries.
+cdsapi>=0.7.7      # 06b, 06d, 06e: Copernicus downloads (needs a free CDS account and ~/.cdsapirc)
+xarray             # 06c, 07: read NetCDF weather files
+netCDF4            # 06c, 07: NetCDF engine for xarray
+openpyxl           # 02b: read NSO's Excel exports for the verification check

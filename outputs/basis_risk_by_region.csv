@@ -1,0 +1,17 @@
+region,trigger,loss_threshold_pct,soum_winters,loss_events,payouts,hits,missed_payouts,false_payouts,correct_no_pay,hit_rate_pct,false_payout_share_pct,deaths_covered_pct
+Western,EXAMPLE snow >= +5 cm,6,1272,155,135,32,123,103,1014,20.6,76.3,16.8
+Western,EXAMPLE winter <= -2 C,6,1272,155,29,1,154,28,1089,0.6,96.6,1.5
+Western,EXAMPLE snow >= +5 cm OR winter <= -2 C,6,1272,155,163,33,122,130,987,21.3,79.8,18.2
+Western,EXAMPLE summer rain < 70% AND snow >= +3 cm,6,1272,155,69,31,124,38,1079,20.0,55.1,14.7
+Khangai,EXAMPLE snow >= +5 cm,6,1384,206,142,54,152,88,1090,26.2,62.0,25.6
+Khangai,EXAMPLE winter <= -2 C,6,1384,206,94,22,184,72,1106,10.7,76.6,14.1
+Khangai,EXAMPLE snow >= +5 cm OR winter <= -2 C,6,1384,206,203,58,148,145,1033,28.2,71.4,28.6
+Khangai,EXAMPLE summer rain < 70% AND snow >= +3 cm,6,1384,206,47,33,173,14,1164,16.0,29.8,17.2
+Central,EXAMPLE snow >= +5 cm,6,1327,134,66,31,103,35,1158,23.1,53.0,29.3
+Central,EXAMPLE winter <= -2 C,6,1327,134,92,24,110,68,1125,17.9,73.9,26.1
+Central,EXAMPLE snow >= +5 cm OR winter <= -2 C,6,1327,134,120,33,101,87,1106,24.6,72.5,31.0
+Central,EXAMPLE summer rain < 70% AND snow >= +3 cm,6,1327,134,55,37,97,18,1175,27.6,32.7,32.0
+Eastern,EXAMPLE snow >= +5 cm,6,629,89,64,33,56,31,509,37.1,48.4,48.5
+Eastern,EXAMPLE winter <= -2 C,6,629,89,111,28,61,83,457,31.5,74.8,46.2
+Eastern,EXAMPLE snow >= +5 cm OR winter <= -2 C,6,629,89,136,35,54,101,439,39.3,74.3,50.8
+Eastern,EXAMPLE summer rain < 70% AND snow >= +3 cm,6,629,89,54,37,52,17,523,41.6,31.5,50.4

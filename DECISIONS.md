@@ -112,3 +112,25 @@ Running list of candidate explanations for 2022/23: cold spring (D16), dry autum
 ## D18 (2026-11-23): Daily data for key winters postponed
 scripts/06e_download_daily_key_winters.py (daily minimum temperature and snow depth, Nov-May of 2022/23 and 2023/24) waited about 8 hours in the Copernicus queue without starting and was stopped. Daily data was optional: the project uses monthly ERA5-Land (D14). Limitation L14 (monthly averages can hide short extremes) remains. Revisit in Phase 3 only if a specific question needs daily data; the script is kept and can be rerun as is.
 Evidence (CDS 'Your requests' page, 2026-11-23 09:40): the daily-statistics product allows 60 requests running at once and had 2,336 waiting; one one-month daily request submitted 2026-11-22 22:05 finished 9 h 22 min later. At that speed the 8 key-winter requests would take days.
+
+## D19 (2026-11-28): Licences and AI statement for publication
+- Data and documentation: CC BY 4.0, compatible with the NSO and Copernicus licences (CC BY 4.0) and with OCHA's CC BY-IGO boundaries, which require credit. Code: MIT. Details in LICENSE.md, including the credit lines each source requires.
+- AI_USE.md states what the AI did and what Delgerbat did. CITATION.cff lets GitHub and Zenodo show how to cite the dataset.
+- Confirmed by Delgerbat 2026-11-28. Publication (public repo + Zenodo DOI) deliberately waits until the December break (Delgerbat's choice).
+
+## D20 (2026-11-28): Basis-risk engine built (scripts/10_basis_risk.py); EXAMPLE results only
+Engine: for each of 4,612 soum-winters, a loss event = total death rate >= 6% (or 10%), the existing scheme's thresholds; a trigger = a weather rule. Outcomes: hit, missed payout, false payout, correct no-pay. Measures: hit rate, false-payout share, share of all deaths in soum-winters where the trigger paid. Also a region split and a fair train/test check (thresholds chosen on 2011/12-2017/18, judged on 2018/19-2024/25).
+The four triggers in the script are PLACEHOLDERS to test the engine. Final triggers are Delgerbat's Phase 3 decision.
+Example results (loss >= 6%, 584 loss events):
+- snow >= +5 cm: hit rate 25.7%, 434 missed, 63.1% of payouts false, 30.7% of deaths covered.
+- winter <= -2 C: hit rate 12.8%, 77.0% false.
+- snow OR cold: hit rate 27.2%, 74.4% false, 33.0% of deaths covered.
+- dry summer AND snow >= +3 cm: hit rate 23.6%, 38.7% false (fewest false payouts).
+- By region (snow OR cold): Eastern best (hit 39.3%, 50.8% of deaths covered), Western worst (21.3%, 18.2%).
+- Train/test: the simple selection rule (hit rate minus false-payout share) picked snow >= +1 cm; test hit rate 46.2%, false 57.5%. The rule itself needs a better design in Phase 3 (e.g., weighting misses and false payouts by their cost).
+Reading: simple monthly weather triggers would have missed roughly 3 of every 4 soum-winters with 6%+ deaths. This is preliminary and depends on trigger design, monthly data (L14) and soum averages (L2).
+
+## D21 (2026-11-28): Project website, first version (scripts/11_build_site.py -> site/index.html)
+One page, built by a script from the data files, so no number on it is typed by hand: the 1970/71-2024/25 national death-rate chart (national adult losses in year Y / national count at end of Y-1, NSO "Total"), the interactive soum map, the 2022/23 vs 2023/24 four-map picture, what is in the dataset, how it was checked, limits, sources, AI use.
+Deliberately left off: the basis-risk example results (D20), because the triggers are placeholders until Phase 3.
+Private until December; hosted free on GitHub Pages once the repo is public. Download links point to the repo and work only after it is public.

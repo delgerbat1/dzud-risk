@@ -1,0 +1,9 @@
+trigger,loss_threshold_pct,soum_winters,loss_events,payouts,hits,missed_payouts,false_payouts,correct_no_pay,hit_rate_pct,false_payout_share_pct,deaths_covered_pct
+EXAMPLE snow >= +5 cm,6,4612,584,407,150,434,257,3771,25.7,63.1,30.7
+EXAMPLE winter <= -2 C,6,4612,584,326,75,509,251,3777,12.8,77.0,22.5
+EXAMPLE snow >= +5 cm OR winter <= -2 C,6,4612,584,622,159,425,463,3565,27.2,74.4,33.0
+EXAMPLE summer rain < 70% AND snow >= +3 cm,6,4612,584,225,138,446,87,3941,23.6,38.7,28.2
+EXAMPLE snow >= +5 cm,10,4612,323,407,109,214,298,3991,33.7,73.2,30.7
+EXAMPLE winter <= -2 C,10,4612,323,326,64,259,262,4027,19.8,80.4,22.5
+EXAMPLE snow >= +5 cm OR winter <= -2 C,10,4612,323,622,112,211,510,3779,34.7,82.0,33.0
+EXAMPLE summer rain < 70% AND snow >= +3 cm,10,4612,323,225,109,214,116,4173,33.7,51.6,28.2

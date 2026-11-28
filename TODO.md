@@ -23,8 +23,8 @@
 - [x] Codebook (docs/codebook.csv, scripts/08_make_codebook.py)
 - [x] Mongolian terms checked against NSO's Mongolian exports; all three tables verified, 0 differences (D13)
 - [x] Missing-data rules and analysis flags (D10)
-- [ ] Reproduce 2024 national total (57,647.9 thousand head)
-- [ ] Audit: units, joins, missing values
+- [x] Reproduce official national totals (2021-2023 exact; 2024 revised since first release, D5)
+- [x] Audit: units, joins, missing values (D10, D15)
 
 ## Phase 2: Climate merge
 - [x] Weather download script (scripts/06_download_climate.py, D9)
@@ -34,9 +34,15 @@
 - [ ] Climate check vs published source (Rule 1)
 - [x] First look and Phase 2 audit (scripts/09_first_look.py, D15)
 - [x] Draft map with weather layers (outputs/draft_map.html)
-- [x] Codebook (docs/codebook.csv, scripts/08_make_codebook.py)
-- [x] Mongolian terms checked against NSO's Mongolian exports; all three tables verified, 0 differences (D13)
-- [x] Missing-data rules and analysis flags (D10), README, publish repo, Zenodo DOI
+- [x] README
+- [x] Licence, AI-use statement, citation file (D19); licences confirmed 2026-11-28
+- [ ] Make repo public; connect Zenodo; create a release -> DOI (December break)
+
+## Website
+- [x] First version built privately: `python3 scripts/11_build_site.py` (D21)
+- [ ] Delgerbat: check the Mongolian subtitle and the "About" wording (it speaks in your voice)
+- [ ] December: publish `site/` on GitHub Pages after the repo goes public (Pages only serves root or docs/ directly, so we will use a small Actions workflow; set up together)
+- [ ] Later: add basis-risk map and charts once Phase 3 triggers are final
 
 ## Practice (Delgerbat)
 - [ ] Write 3 sentences, no notes: what is basis risk, and what did 2022/23 vs 2023/24 show? Send to Claude for feedback
@@ -48,4 +54,7 @@
 - [ ] Phase 3: add pasture condition (MODIS NDVI) and herd size relative to pasture as candidate explanations
 - [x] Extra monthly ERA5-Land: soil moisture + snow density 1970-2025 (D17)
 - [ ] (Postponed, D18) Daily ERA5-Land for 2022/23 and 2023/24, Nov-May (scripts/06e): only if Phase 3 needs it
-- [ ] Design 3-4 transparent weather triggers; compare with the 6% / 10% mortality index
+- [x] Basis-risk engine with example triggers (scripts/10_basis_risk.py, D20)
+- [x] requirements.txt and scripts/run_all.py (one command rebuilds everything)
+- [ ] Delgerbat: design the final 3-4 weather triggers (Phase 3) and a fair rule for choosing thresholds
+- [ ] Species-level analysis (sheep/goats vs cattle/horses/camels)

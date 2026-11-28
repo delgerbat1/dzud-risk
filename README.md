@@ -17,6 +17,9 @@ An open, reproducible dataset of Mongolian livestock, livestock losses and winte
 - `LIMITATIONS.md`: what the data can and cannot show
 - `SOURCES.md`: every source, with access date and licence
 - `TODO.md`: progress checklist
+- `LICENSE.md`: data CC BY 4.0, code MIT, and the credit each source requires
+- `AI_USE.md`: what the AI did and what I did
+- `CITATION.cff`: how to cite this dataset
 
 ## Main files (data/processed/)
 - `soum_panel_with_weather_2012_2025.csv` - one row per soum per winter (341 soums x 14 winters): livestock by species, adult losses, disease deaths, death rates, winter weather, analysis flags
@@ -27,7 +30,8 @@ An open, reproducible dataset of Mongolian livestock, livestock losses and winte
 - `docs/codebook.csv` - every column explained, with units, sources and NSO's Mongolian terms
 
 ## Rebuilding everything
-Scripts run in number order: 02 (NSO download) -> 03 (panels) -> 04 (crosswalk) -> 06b (weather download; needs a free Copernicus account) -> 07 (weather summary; needs xarray, netCDF4) -> 08 (codebook) -> 09 (audit and first look). 02b and 06c are verification checks; 05 draws the draft map.
+Scripts run in number order: 02 (NSO download) -> 03 (panels) -> 04 (crosswalk) -> 06b (weather download; needs a free Copernicus account) -> 07 (weather summary; needs xarray, netCDF4) -> 08 (codebook) -> 09 (audit and first look). 02b and 06c are verification checks; 05 draws the draft map; 10 runs the basis-risk analysis.
+One command does it all: `pip install -r requirements.txt`, then `python scripts/run_all.py` (add `--download` to re-download the raw data).
 
 ## Verification so far
 - National livestock totals reproduce NSO's published figures for 2021-2023 exactly (D5).

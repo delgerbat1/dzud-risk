@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "Pricing Dzud Risk: an open soum-level dataset of Mongolian livestock losses and winter weather"
+type: dataset
+authors:
+  - family-names: Gantulga
+    given-names: Delgerbat
+license: CC-BY-4.0
+repository-code: "https://github.com/delgerbat1/dzud-risk"
+keywords:
+  - Mongolia
+  - dzud
+  - livestock mortality
+  - index insurance
+  - basis risk
+  - ERA5-Land
+abstract: >-
+  Soum-level (2012-2025) and aimag-level (1971-2025) panel of Mongolian livestock
+  counts, adult losses and disease deaths from the National Statistics Office of
+  Mongolia, merged with winter weather from ERA5-Land averaged over each unit's area.
+  Built to test whether weather-based insurance triggers would have paid herders when
+  livestock died. Code rebuilds everything from raw sources.
