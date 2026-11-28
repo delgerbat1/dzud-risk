@@ -171,3 +171,12 @@ Rule (D25): snow >= +4 cm vs normal OR previous summer rain < 70% of normal; dis
 - By region: Western 76% caught, Eastern 52%. By species: 61-69% (camel 97% of only 33 events, ignore).
 - Timing: 86% of hits involved a dry summer, which is known by the end of September; 56% of all disasters followed a dry summer.
 Reading: a simple weather trigger is NOT a good replacement for the current mortality-based insurance. Its possible value is as an EARLY FLAG (September-October) for fodder and cash, with many false alarms. D25's comparison with Kenya's IBLI (63%) is weaker than it first looked and must be stated with the 2023/24 caveat.
+
+## D27 (2026-11-28): Early triggers - rules fixed in advance, not searched
+Data: 07b exports month-by-month weather (data/processed/weather_monthly_1970_2025.csv, 242,592 rows). Check: the D25 rule rebuilt from it gives 67.4% caught on test years vs 67.1% from 07's output -> consistent.
+Step 1 (scripts/15_early_trigger.py): let the computer search 163-1,020 rules per date with the D24/D25 method. Result: it over-fitted. The training winters (2011/12-2017/18) hold only 155 disasters, 68% of them in two winters (2015/16, 2017/18); the search picked a "summer heat" rule that fit them and then collapsed (e.g. by 1 Jan: 10% caught on test years without 2023/24). Lesson: with few disaster winters, searching many rules finds noise.
+Decision: judge early triggers with rules WRITTEN DOWN IN ADVANCE from the UN definition and the herders' saying "зуд зунаас", using the D25 cut-offs, with no tuning (scripts/15b_fixed_early_rules.py):
+- A, known by 1 Oct (dry summer only): 57% of soum disasters caught (41% without 2023/24); 14% at aimag level 1970/71-2010/11.
+- B, known by 1 Jan (dry summer OR Oct-Dec snow >= +4 cm): 63% (49% without 2023/24); 25% aimag-era.
+- C, known by 1 Apr (D25): 66% (52%); 39% aimag-era.
+Reading: in the soum years, most of what a whole-winter weather rule can catch is already visible by 1 January (63 vs 66%) and more than half by 1 October. The current insurance pays in October of the FOLLOWING year. All rules work much worse before 2012 (L17).

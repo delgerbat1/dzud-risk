@@ -24,8 +24,8 @@ import sys
 HERE = pathlib.Path(__file__).resolve().parent
 DOWNLOAD = ["02_download_nso_livestock.py", "06b_download_era5land_cds.py", "06d_download_extra_monthly.py"]
 ORDER = ["02_download_nso_livestock.py", "03_build_panels.py", "04_crosswalk.py",
-         "06b_download_era5land_cds.py", "06d_download_extra_monthly.py", "07_build_weather.py",
-         "08_make_codebook.py", "09_first_look.py", "05_draft_map.py", "10_basis_risk.py", "12_species_basis_risk.py", "13_trigger_search.py", "14_chosen_trigger.py", "11_build_site.py"]
+         "06b_download_era5land_cds.py", "06d_download_extra_monthly.py", "07_build_weather.py", "07b_export_monthly_weather.py",
+         "08_make_codebook.py", "09_first_look.py", "05_draft_map.py", "10_basis_risk.py", "12_species_basis_risk.py", "13_trigger_search.py", "14_chosen_trigger.py", "15_early_trigger.py", "15b_fixed_early_rules.py", "11_build_site.py"]
 
 
 def main():

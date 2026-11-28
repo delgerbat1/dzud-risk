@@ -1,0 +1,6 @@
+date,chosen_rule,candidates,train_disasters,train_caught_pct,train_false_share_pct,train_pays_in_pct,train_deaths_covered_pct,test_disasters,test_caught_pct,test_false_share_pct,test_pays_in_pct,test_deaths_covered_pct,test_no_2023_24_disasters,test_no_2023_24_caught_pct,test_no_2023_24_false_share_pct,test_no_2023_24_pays_in_pct,test_no_2023_24_deaths_covered_pct,aimag_1971_2011_disasters,aimag_1971_2011_caught_pct,aimag_1971_2011_false_share_pct,aimag_1971_2011_pays_in_pct,aimag_1971_2011_deaths_covered_pct
+by 1 Oct,rain_JJA_pct < 60 OR heat_JJA_anom >= 1,163,155,60.0,85.4,27.7,48.9,429,51.5,73.4,36.0,47.0,261,35.2,84.1,29.2,28.4,186,17.2,63.6,10.1,16.9
+by 1 Dec,heat_JJA_anom >= 1 OR temp_ON_anom <= -3,564,155,63.2,85.1,28.6,52.3,429,20.7,85.7,27.0,15.7,261,11.1,93.8,23.6,12.0,186,30.1,67.8,20.0,23.4
+by 1 Jan,heat_JJA_anom >= 1.5 OR snow_OND_anom >= 2,776,155,61.3,84.1,25.9,47.0,429,38.7,69.8,23.8,45.4,261,10.3,91.5,16.0,11.8,186,36.6,67.1,23.7,32.2
+by 1 Jan + herd,heat_JJA_anom >= 1.5 OR snow_OND_anom >= 2,1020,155,61.3,84.1,25.9,47.0,429,38.7,69.8,23.8,45.4,261,10.3,91.5,16.0,11.8,186,36.6,67.1,23.7,32.2
+by 1 Apr (whole winter),heat_JJA_anom >= 1.5 OR snow_NM_anom >= 2,646,155,65.8,84.7,29.0,51.2,429,44.1,68.2,25.7,49.1,261,11.9,90.2,16.0,12.6,186,46.2,66.7,29.6,38.1
