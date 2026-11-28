@@ -1,0 +1,7 @@
+sample,loss_threshold_pct,soum_winters,loss_events,payouts,hits,missed_payouts,false_payouts,correct_no_pay,hit_rate_pct,false_payout_share_pct,deaths_covered_pct,pays_in_pct_of_soum_winters,disasters_in_pct_of_soum_winters
+all 2011/12-2024/25,6,4612,584,1334,383,201,951,3077,65.6,71.3,59.0,28.9,12.7
+all 2011/12-2024/25,10,4612,323,1334,239,84,1095,3194,74.0,82.1,59.0,28.9,7.0
+training 2011/12-2017/18,6,2302,155,657,95,60,562,1585,61.3,85.5,46.8,28.5,6.7
+training 2011/12-2017/18,10,2302,56,657,42,14,615,1631,75.0,93.6,46.8,28.5,2.4
+test 2018/19-2024/25,6,2310,429,677,288,141,389,1492,67.1,57.5,63.1,29.3,18.6
+test 2018/19-2024/25,10,2310,267,677,197,70,480,1563,73.8,70.9,63.1,29.3,11.6

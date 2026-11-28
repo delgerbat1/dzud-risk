@@ -1,0 +1,6 @@
+target_hit_rate_pct,chosen_rule,train_hit_rate_pct,train_false_payout_share_pct,train_payout_share_of_soum_winters_pct,test_hit_rate_pct,test_false_payout_share_pct,test_payout_share_of_soum_winters_pct,test_missed_payouts,test_deaths_covered_pct
+40,snow >= +0 cm vs normal AND summer rain < 90% of normal,45.2,82.4,17.3,44.5,57.4,19.4,238,48.2
+50,snow >= +5 cm vs normal OR summer rain < 70% of normal,58.1,85.1,26.2,66.2,56.5,28.3,145,62.1
+60,snow >= +4 cm vs normal OR summer rain < 70% of normal,61.3,85.5,28.5,67.1,57.5,29.3,141,63.1
+70,snow >= +2 cm vs normal OR summer rain < 70% of normal,74.2,86.2,36.2,69.7,59.4,31.9,130,65.4
+80,snow >= +1 cm vs normal OR summer rain < 70% of normal,80.0,87.4,42.9,70.2,61.6,33.9,128,66.5

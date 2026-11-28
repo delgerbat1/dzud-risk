@@ -134,3 +134,40 @@ Reading: simple monthly weather triggers would have missed roughly 3 of every 4 
 One page, built by a script from the data files, so no number on it is typed by hand: the 1970/71-2024/25 national death-rate chart (national adult losses in year Y / national count at end of Y-1, NSO "Total"), the interactive soum map, the 2022/23 vs 2023/24 four-map picture, what is in the dataset, how it was checked, limits, sources, AI use.
 Deliberately left off: the basis-risk example results (D20), because the triggers are placeholders until Phase 3.
 Private until December; hosted free on GitHub Pages once the repo is public. Download links point to the repo and work only after it is public.
+
+## D22 (2026-11-28): Basis risk by species (scripts/12_species_basis_risk.py)
+Why: the existing scheme pays per species, so losses must be judged per species too.
+Rule: a species is counted in a soum-winter only if the soum had at least 1,000 head of it at the start of the year (MIN_HERD). Reason: with tiny herds one or two deaths swing the rate wildly. Cost: camels drop from most soums (1,126 of 4,612 soum-winters kept), so camel results are thin (33 loss events) and should not be over-read. The 1,000 cut-off is a judgment call; a sensitivity check (500 / 2,000) is on the TODO list.
+EXAMPLE results (placeholder trigger "snow >= +5 cm OR winter <= -2 C", loss >= 6%):
+- hit rates: horse 27.5%, cattle 25.4%, sheep 28.8%, goat 24.2%, camel 3.0%.
+- Hidden losses: 192 of 686 cattle loss events (28%) and 70 of 477 horse events (15%) happened in soum-winters where the all-animal death rate stayed under 6%. Sheep only 27 of 552 (5%), because sheep dominate the total.
+- Every species' death rate is most strongly linked to a dry previous summer (rho -0.34 to -0.38), then deep snow.
+Reading: a trigger judged on all animals together would hide many cattle and horse disasters; per-species evaluation is necessary. Association, not causation.
+
+## D23 (2026-11-28): Missed payouts count as the worse mistake (Delgerbat's decision)
+Delgerbat: "losing animals and getting nothing is the worst." A missed payout hits a herder household when it is weakest; a false payout costs the insurer money, which shows up later as higher premiums.
+Consequence for trigger design: the rule that picks cut-offs will weigh a missed payout more heavily than a false payout. How much more (the weight) is still to be decided (see TODO); it cannot be "infinitely worse", because a trigger that always pays has zero misses and is unaffordable.
+
+## D24 (2026-11-28): Trigger selection rule = Option B (Delgerbat's choice)
+Rule: "catch at least Y% of disasters (death rate >= 6%), and among the rules that do, pick the one with the lowest false-payout share." Chosen on 2011/12-2017/18, judged on 2018/19-2024/25. Script: scripts/13_trigger_search.py (309 candidate rules: snow, winter temperature, previous summer rain, alone or paired with OR / AND).
+Why B over a weight: it is easy to say out loud ("it catches 6 in 10 disasters") and fits D23 (missed payouts are the worse mistake).
+First search results (test winters): Y = 50/60% -> snow >= +5/+4 cm OR summer rain < 70% of normal: catches 66-67%, false-payout share 57%, pays in about 29% of soum-winters. Y = 80% catches only 70% on test while paying more often.
+Cautions: many rules were tried, so some luck is possible; the train/test split guards against this. Training winters had few disasters, which is why training false-payout shares are higher (85%+) than test (57%). Y itself is still to be decided.
+
+## D25 (2026-11-28): Target Y = 60% (Delgerbat's decision)
+The trigger must catch at least 60% of disaster soum-winters (death rate >= 6%) on the training winters; among rules that do, the one with the lowest false-payout share wins.
+Chosen rule (scripts/13_trigger_search.py): snow >= +4 cm vs normal OR previous summer rain < 70% of normal.
+Test winters (2018/19-2024/25, unseen when choosing): caught 67.1% of disasters, false-payout share 57.5%, pays in 29.3% of soum-winters, 63.1% of deaths covered.
+Why 60%: (1) reachable on unseen years; (2) higher targets (80%) did not raise test catch much (70%) but paid more often and more falsely; (3) same range as published livestock index insurance evidence: Jensen, Barrett & Mude (2016, AJAE 98(5):1450-1469) find Kenya's IBLI reduces exposure to large covariate losses by 63% on average (a different measure, so "same range", not "same").
+Sensitivity: results for Y = 50% and 70% are reported alongside (outputs/trigger_search_targets.csv).
+Fits D23 (missed payouts are the worse mistake) and the herders' saying "зуд зунаас" (docs/dzud_causes_sources.md).
+
+## D26 (2026-11-28): Audit of the chosen trigger (scripts/14_chosen_trigger.py) - honest reading
+Rule (D25): snow >= +4 cm vs normal OR previous summer rain < 70% of normal; disaster = death rate >= 6%.
+- All soum-winters 2011/12-2024/25: caught 383 of 584 disasters (65.6%); 951 false payouts (71.3% of payouts); pays in 28.9% of soum-winters while disasters happen in 12.7% (pays 2.3x as often as disasters occur -> expensive).
+- One winter carries the result: 2023/24 caught 168 of 168. Test years WITHOUT 2023/24: 46.0% caught. All years without 2023/24: 51.7%.
+- 2022/23 fails: 79 of 139 disaster soums missed; missed soums had near-normal rain (median 92%) and snow (median -1.1 cm) but a colder spring (median -1.9 C).
+- Independent era, aimag level 1970/71-2010/11 (never used to choose the rule): caught 39.8%; 1999/2000 dzud: 0 of 12 disaster aimags caught; 2009/10: 12 of 20.
+- By region: Western 76% caught, Eastern 52%. By species: 61-69% (camel 97% of only 33 events, ignore).
+- Timing: 86% of hits involved a dry summer, which is known by the end of September; 56% of all disasters followed a dry summer.
+Reading: a simple weather trigger is NOT a good replacement for the current mortality-based insurance. Its possible value is as an EARLY FLAG (September-October) for fodder and cash, with many false alarms. D25's comparison with Kenya's IBLI (63%) is weaker than it first looked and must be stated with the 2023/24 caveat.

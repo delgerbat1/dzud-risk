@@ -1,0 +1,5 @@
+region,soum_winters,loss_events,payouts,hits,missed_payouts,false_payouts,correct_no_pay,hit_rate_pct,false_payout_share_pct,deaths_covered_pct
+Western,1272,155,484,118,37,366,751,76.1,75.6,65.7
+Khangai,1384,206,382,127,79,255,923,61.7,66.8,54.1
+Central,1327,134,349,92,42,257,936,68.7,73.6,63.3
+Eastern,629,89,119,46,43,73,467,51.7,61.3,58.1

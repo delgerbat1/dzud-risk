@@ -44,6 +44,14 @@
 - [ ] December: publish `site/` on GitHub Pages after the repo goes public (Pages only serves root or docs/ directly, so we will use a small Actions workflow; set up together)
 - [ ] Later: add basis-risk map and charts once Phase 3 triggers are final
 
+## Phase 3: species (D22)
+- [x] Species basis-risk script: `python3 scripts/12_species_basis_risk.py`
+- [ ] Sensitivity check: MIN_HERD 500 and 2,000
+- [x] Delgerbat: decide what matters most -> missed payouts are worse (D23), Option B (D24), Y = 60% (D25)
+- [ ] Run the chosen rule by region and species; make charts
+- [ ] Add basis-risk results to the website
+- [ ] Delgerbat: read the introduction of Jensen, Barrett & Mude (2016) and the gogo.mn "зуд зунаас" article
+
 ## Practice (Delgerbat)
 - [ ] Write 3 sentences, no notes: what is basis risk, and what did 2022/23 vs 2023/24 show? Send to Claude for feedback
 

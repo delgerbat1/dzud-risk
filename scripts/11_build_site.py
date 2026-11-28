@@ -11,7 +11,7 @@ What it does, in plain English:
      from 05_draft_map.py) from the soum panel with weather.
   4. Copies the four-map picture from outputs/ and writes site/index.html.
 
-Every number on the page is computed here from the repo's files; nothing is
+Every number on the page is computed here (the trigger results come from 14_chosen_trigger.py) from the repo's files; nothing is
 typed in by hand. Re-run after any data change:  python3 scripts/11_build_site.py
 Needs only standard Python (no extra packages). Output: site/ (open index.html).
 """
@@ -94,6 +94,40 @@ def history_svg(rows):
     return "".join(parts)
 
 
+def trigger_svg():
+    """Winter-by-winter: disaster soums above the line (caught / missed), false payouts below."""
+    path = ROOT / "outputs/chosen_trigger_by_winter.csv"
+    with open(path, encoding="utf-8") as fh:
+        rows = list(csv.DictReader(fh))
+    W, H, L, R, T = 1200, 420, 44, 8, 20
+    mid, scale = 250, 220 / 340
+    n = len(rows); step = (W - L - R) / n; bw = step * 0.62
+    P = [f'<svg viewBox="0 0 {W} {H}" class="trig" role="img" aria-labelledby="tr-t tr-d">'
+         f'<title id="tr-t">Disaster soums caught and missed, and false payouts, by winter</title>'
+         f'<desc id="tr-d">Bars above the line are soums where at least 6% of animals died, split into caught and missed. '
+         f'Bars below the line are soums paid without a disaster.</desc>']
+    for g in (100, 200, 300):
+        y = mid - g * scale
+        P.append(f'<line x1="{L}" x2="{W-R}" y1="{y:.1f}" y2="{y:.1f}" class="grid"/><text x="{L-8}" y="{y+4:.1f}" class="ax" text-anchor="end">{g}</text>')
+    for g in (100, 200):
+        y = mid + g * scale
+        P.append(f'<line x1="{L}" x2="{W-R}" y1="{y:.1f}" y2="{y:.1f}" class="grid"/><text x="{L-8}" y="{y+4:.1f}" class="ax" text-anchor="end">{g}</text>')
+    for i, r in enumerate(rows):
+        x = L + i * step + (step - bw) / 2
+        hit, miss, fal = int(r["hits"]), int(r["missed"]), int(r["false"])
+        yh = mid - hit * scale; ym = yh - miss * scale
+        P.append(f'<rect x="{x:.1f}" y="{yh:.1f}" width="{bw:.1f}" height="{hit*scale:.1f}" class="hit"><title>{r["winter"]}: {hit} disaster soums caught</title></rect>')
+        P.append(f'<rect x="{x:.1f}" y="{ym:.1f}" width="{bw:.1f}" height="{miss*scale:.1f}" class="miss"><title>{r["winter"]}: {miss} disaster soums missed</title></rect>')
+        P.append(f'<rect x="{x:.1f}" y="{mid:.1f}" width="{bw:.1f}" height="{fal*scale:.1f}" class="fal"><title>{r["winter"]}: {fal} soums paid without a disaster</title></rect>')
+        P.append(f'<text x="{x+bw/2:.1f}" y="{H-6}" class="ax" text-anchor="middle">{r["winter"]}</text>')
+    P.append(f'<line x1="{L}" x2="{W-R}" y1="{mid}" y2="{mid}" class="base"/>')
+    P.append(f'<text x="{L+6}" y="{T+4}" class="lab">Soums where 6% or more died</text>')
+    P.append(f'<text x="{W-R-6}" y="{mid+200*scale-8:.1f}" class="lab" text-anchor="end">Soums paid with no disaster</text>')
+    P.append("</svg>")
+    tot = lambda k: sum(int(r[k]) for r in rows)
+    return "".join(P), tot("hits"), tot("missed"), tot("false")
+
+
 def map_data():
     cw = {}
     with open(ROOT / "data/processed/crosswalk_nso_to_map.csv", encoding="utf-8") as fh:
@@ -109,6 +143,18 @@ def map_data():
             panel.setdefault(r["code"], {})[r["year"]] = [
                 f(r["total_mortality_pct"]), f(r["total_adult_losses"], int), f(r["total_head_start"], int),
                 f(r["w_snow_anom_cm"]), f(r["w_temp_anom_c"]), f(r["s_prev_summer_rain_pct_normal"])]
+    oc_path = ROOT / "outputs/chosen_trigger_soum_outcomes.csv"
+    if oc_path.exists():
+        code = {"hit": 0, "missed": 1, "false": 2, "correct_no_pay": 3}
+        with open(oc_path, encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                row = panel.get(r["code"], {}).get(r["year"])
+                if row is not None:
+                    row.append(code[r["outcome"]])
+    for yrs in panel.values():
+        for row in yrs.values():
+            if len(row) == 6:
+                row.append(None)
     soums = []
     with open(ROOT / "data/raw/boundaries/mng_admin2.geojson", encoding="utf-8") as fh:
         for ft in json.load(fh)["features"]:
@@ -144,6 +190,12 @@ def main():
         return f"{thousand/1000:.1f} million"
 
     y23, y24 = by_year.get(2023), by_year.get(2024)
+    trig, t_hit, t_miss, t_false = trigger_svg()
+    with open(ROOT / "outputs/chosen_trigger_summary.csv", encoding="utf-8") as fh:
+        ts = {(r["sample"], r["loss_threshold_pct"]): r for r in csv.DictReader(fh)}
+    test = ts[("test 2018/19-2024/25", "6")]
+    with open(ROOT / "outputs/chosen_trigger_aimag_history.csv", encoding="utf-8") as fh:
+        ah = next(csv.DictReader(fh))
     sub = {
         "__WORST_WINTER__": worst["winter"],
         "__WORST_PCT__": f'{worst["pct"]:.0f}',
@@ -160,6 +212,13 @@ def main():
         "__W0__": f"{years[0]-1}/{str(years[0])[2:]}", "__W1__": f"{years[-1]-1}/{str(years[-1])[2:]}",
         "__MW__": f"{w:.0f}", "__MH__": f"{h:.0f}",
         "__REPO__": REPO_URL,
+        "__TRIG_SVG__": trig,
+        "__T_HIT__": str(t_hit), "__T_DIS__": str(t_hit + t_miss), "__T_FALSE__": str(t_false),
+        "__T_RATE__": f"{100*t_hit/(t_hit+t_miss):.0f}",
+        "__TEST_RATE__": f'{float(test["hit_rate_pct"]):.0f}', "__TEST_FALSE__": f'{float(test["false_payout_share_pct"]):.0f}',
+        "__PAYS__": f'{float(ts[("all 2011/12-2024/25", "6")]["pays_in_pct_of_soum_winters"]):.0f}',
+        "__DISRATE__": f'{float(ts[("all 2011/12-2024/25", "6")]["disasters_in_pct_of_soum_winters"]):.0f}',
+        "__AH_RATE__": f'{float(ah["hit_rate_pct"]):.0f}',
         "__SOUMS__": json.dumps(soums, ensure_ascii=False, separators=(",", ":")),
         "__AIMAGS__": json.dumps(aimags, separators=(",", ":")),
         "__DEATH_STEPS__": json.dumps([[s, c] for s, c in DEATH_STEPS[:-1]] + [[1e9, DEATH_STEPS[-1][1]]]),
@@ -213,6 +272,12 @@ h1{font-weight:500;font-size:clamp(30px,4.6vw,56px);line-height:1.08;letter-spac
 .hist rect:hover{filter:brightness(.85)}
 @keyframes grow{from{transform:scaleY(0)}}
 @media (prefers-reduced-motion:reduce){.hist rect{animation:none}}
+.trig{width:100%;height:auto;display:block;margin:24px 0 6px}
+.trig .grid{stroke:var(--rule)}.trig .base{stroke:var(--ink);stroke-width:1.2}
+.trig .ax{font-size:13px;fill:var(--slate)}.trig .lab{font-size:14px;fill:var(--ink);font-weight:600}
+.trig .hit{fill:#1f4e8c}.trig .miss{fill:#c2412d}.trig .fal{fill:#e3bf74}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;list-style:none;padding:0;margin:8px 0 0;font-size:14px}
+.key li{display:flex;align-items:center;gap:8px}.key i{width:16px;height:12px;border-radius:2px;display:inline-block}
 .cap{font-size:14px;color:var(--slate);max-width:52em;margin:0}
 section.wrap{padding-top:88px}
 h2{font-weight:600;font-size:26px;line-height:1.2;letter-spacing:-.01em;margin:0 0 14px}
@@ -278,6 +343,7 @@ footer.wrap{margin-top:96px;padding-top:28px;padding-bottom:48px;border-top:1px 
           <option value="3">Snow depth vs normal (Nov–Mar)</option>
           <option value="4">Temperature vs normal (Nov–Mar)</option>
           <option value="5">Previous summer's rain vs normal</option>
+          <option value="6">Would the trigger have paid?</option>
         </select>
       </label>
       <label for="s">Winter
@@ -305,6 +371,25 @@ footer.wrap{margin-top:96px;padding-top:28px;padding-bottom:48px;border-top:1px 
     <img src="dzud_2022-23_vs_2023-24.png" alt="Four maps of Mongolia's soums. Top row: share of animals that died in winters 2022/23 and 2023/24. Bottom row: snow depth compared with normal in the same two winters." loading="lazy">
     <figcaption>Top: share of adult animals that died. Bottom: winter snow depth against each soum's normal. Grey soums have no data.</figcaption>
   </figure>
+</section>
+
+<section class="wrap" id="trigger">
+  <div class="col">
+    <h2>Would a weather trigger have paid?</h2>
+    <p>Mongolia's livestock insurance pays herders after the death counts are in, months after the winter. A weather trigger could pay sooner, but only if the weather tells you where animals will die. We tested one rule: pay a soum when winter snow is at least 4 cm deeper than normal, or when the summer before had less than 70% of its normal rain.</p>
+    <p>Across __T_DIS__ soum-winters where 6% or more of adult animals died, the rule would have paid in __T_HIT__, about __T_RATE__%. It also paid __T_FALSE__ times where no disaster happened, and it pays in about __PAYS__% of soum-winters while disasters happen in about __DISRATE__%.</p>
+  </div>
+  <div class="histwrap">__TRIG_SVG__</div>
+  <ul class="key"><li><i style="background:#1f4e8c"></i>disaster, trigger paid</li><li><i style="background:#c2412d"></i>disaster, trigger missed</li><li><i style="background:#e3bf74"></i>paid, no disaster</li></ul>
+  <div class="col">
+    <h3>What the chart shows</h3>
+    <ul>
+      <li>2023/24 was caught completely: deep snow after a dry summer. That one winter makes the rule look better than it is. On the winters not used to choose it, it caught __TEST_RATE__% of disasters; without 2023/24 that falls to under half.</li>
+      <li>2022/23 is where it fails: snow and rain were close to normal, yet 6% or more of animals died in many soums. A colder spring and a record herd are the likely suspects.</li>
+      <li>On 41 earlier winters at aimag level (1970/71 to 2010/11), which played no part in choosing the rule, it caught only __AH_RATE__% of disasters and none of the 1999/2000 dzud.</li>
+    </ul>
+    <p>These are preliminary results from one simple rule. Pick "Would the trigger have paid?" on the map above to see every soum.</p>
+  </div>
 </section>
 
 <section class="wrap" id="data">
@@ -363,6 +448,7 @@ const LAYERS={
  0:{b:DS,l:['under 2%','2 to 6%','6 to 15%','15 to 30%','30% or more']},
  3:{b:[[-2,'#c9d9ea'],[0,'#eef1f4'],[3,'#cfcbe8'],[8,'#9087c4'],[1e9,'#4b2f8f']],l:['less snow (below −2 cm)','−2 to 0 cm','0 to +3 cm','+3 to +8 cm','much more snow (above +8 cm)']},
  4:{b:[[-2,'#2166ac'],[-0.5,'#92c5de'],[0.5,'#eef1f4'],[2,'#f4a582'],[1e9,'#b2182b']],l:['much colder (below −2 °C)','colder','near normal','warmer','much warmer (above +2 °C)']},
+ 6:{b:[[0.5,'#1f4e8c'],[1.5,'#c2412d'],[2.5,'#e3bf74'],[1e9,'#eef1f4']],l:['disaster, trigger paid','disaster, trigger missed','paid, no disaster','no disaster, no payment']},
  5:{b:[[60,'#8c510a'],[85,'#d8b365'],[115,'#eef1f4'],[140,'#5ab4ac'],[1e9,'#01665e']],l:['very dry (below 60%)','dry','near normal','wet','very wet (above 140%)']}};
 const m=document.getElementById('m'),ns='http://www.w3.org/2000/svg';
 const ps=S.map(s=>{const p=document.createElementNS(ns,'path');p.setAttribute('d',s.d);p.setAttribute('class','s');m.appendChild(p);return p;});
@@ -377,7 +463,8 @@ function show(i){
   tip.innerHTML=`<b></b><dl><dt>Winter</dt><dd>${wl(y)}</dd><dt>Died</dt><dd>${d}</dd>`+
    `<dt>Snow</dt><dd>${v[3]==null?'no data':sgn(v[3])+' cm vs normal'}</dd>`+
    `<dt>Temperature</dt><dd>${v[4]==null?'no data':sgn(v[4])+' °C vs normal'}</dd>`+
-   `<dt>Summer rain</dt><dd>${v[5]==null?'no data':v[5]+'% of normal'}</dd></dl>`;
+   `<dt>Summer rain</dt><dd>${v[5]==null?'no data':v[5]+'% of normal'}</dd>`+
+   `<dt>Trigger</dt><dd>${v[6]==null?'not tested':['paid, disaster','missed a disaster','paid, no disaster','no disaster, no payment'][v[6]]}</dd></dl>`;
   tip.querySelector('b').textContent=S[i].n;
 }
 ps.forEach((p,i)=>{p.addEventListener('mouseenter',()=>show(i));p.addEventListener('click',()=>show(i));});

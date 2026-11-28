@@ -15,3 +15,12 @@
 - **L13:** Open-Meteo states that snow depth in ERA5-Land tends to be overestimated. Snow depth is only available hourly; we use each day's maximum. Triggers should not depend on exact snow depths.
 - **L14:** Weather is monthly (D14). Short extreme events (a week of -40 C, a single heavy snowstorm, ice crust after a thaw) can be hidden inside monthly averages. Triggers built on monthly data may miss dzuds driven by short events.
 - **L15:** The winter window is Nov-Mar, but NSO losses cover the whole calendar year and dzud deaths often peak in April-May (late snowstorms, weak animals before new grass). Several high-loss winters (2017/18, 2020/21, 2022/23) had below-normal Nov-Mar snow nationally. A first test (D16) found spring snow does not explain 2022/23; a cold spring and non-weather factors (record herd size, pasture) remain candidates.
+
+## L16: Trigger results depend heavily on one winter (2023/24)
+Headline catch rates fall from 67% to 46% on test years when 2023/24 is removed. Report results with and without it.
+
+## L17: The rule fails on the earlier era and the 1999/2000 dzud
+At aimag level 1970/71-2010/11 the rule caught 40% of disasters and none in 1999/2000. Possible reasons, not yet separated: weather data less reliable in early decades (fewer stations feeding ERA5-Land; UNVERIFIED), different causes of that dzud (cold, storms, timing within the month), and changes in how deaths were recorded (collective era, transition years).
+
+## L18: Reported deaths may respond to insurance and aid
+Since insurance (from 2012) and dzud aid depend on official mortality, reporting incentives could change recorded deaths. A hypothesis only; not tested.
