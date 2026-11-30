@@ -180,3 +180,15 @@ Decision: judge early triggers with rules WRITTEN DOWN IN ADVANCE from the UN de
 - B, known by 1 Jan (dry summer OR Oct-Dec snow >= +4 cm): 63% (49% without 2023/24); 25% aimag-era.
 - C, known by 1 Apr (D25): 66% (52%); 39% aimag-era.
 Reading: in the soum years, most of what a whole-winter weather rule can catch is already visible by 1 January (63 vs 66%) and more than half by 1 October. The current insurance pays in October of the FOLLOWING year. All rules work much worse before 2012 (L17).
+
+## D28 (2026-11-28): Why triggers work worse before 2012 (scripts/16_era_check.py) - findings, partly explained
+All checks at aimag level so eras are comparable.
+1. The link between deaths and SUMMER RAIN only appears after 2012 (Spearman: 1970s-80s +0.07, 1990-2011 -0.02, 2012-2025 -0.42). Snow (+0.31 to +0.37) and winter cold (-0.32 to -0.39) are linked in every era.
+2. Older big dzuds were mostly COLD winters: 1976/77 -4.2 C, 2000/01 -2.7 C, 2009/10 -3.1 C vs normal (disaster aimags). Recent ones are mostly DRY-summer winters (2015/16 62%, 2023/24 52% of normal rain). Our D25 rule has no cold part.
+3. Adding cold (the UN definition: drought + snow + cold) raises the share caught to 68% in 1970/71-1989/90 (from 32%) and 58% in 1990/91-2010/11 (from 45%), with almost no change after 2012.
+4. Warning: against the 1991-2020 normal, 1970s-80s winters were on average 1.5 C colder, so "2 C colder than normal" fires in 37% of those aimag-winters (5% since 2012). Part of the gain in (3) is the warming trend, not skill.
+Possible reasons for (1), NOT yet tested (UNVERIFIED): (a) more and larger herds since the 1990s (about 25 million in 1990 to 71 million in 2022), so summer pasture matters more; (b) state collectives (negdel) held hay and fodder reserves before 1990, which buffered dry summers; (c) rain data in ERA5-Land may be less reliable in early decades; (d) 1999/2000: weather in our data looks normal in every measure (rain 101%, snow -0.4 cm, temp -0.1 C), so that dzud's cause is not visible in monthly averages at all.
+Design lesson for real insurance: a trigger tied to a fixed "normal" will fire less and less often as winters warm, even if deadly cold spells still happen. Any weather-index scheme needs its baseline revisited.
+
+## D22 addendum (2026-11-28): MIN_HERD sensitivity (scripts/12b_min_herd_sensitivity.py)
+With 500 / 1,000 / 2,000 head: horse, cattle, sheep and goat results barely change (cattle hidden by the total 28.2% / 28.0% / 27.5%; trigger caught 60.6% / 60.6% / 59.7%). Only camels change (48 / 33 / 28 disasters), confirming camel results are too thin to interpret. Keep 1,000.

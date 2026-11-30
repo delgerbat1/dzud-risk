@@ -1,0 +1,16 @@
+rule,period,disasters,caught_pct,false_share_pct,pays_in_pct,deaths_covered_pct
+C D25: dry summer OR snow >= +4 cm,aimag 1970/71-1989/90,84,32.1,72.7,24.1,24.9
+C D25: dry summer OR snow >= +4 cm,aimag 1990/91-2010/11,102,45.1,53.5,21.5,49.3
+C D25: dry summer OR snow >= +4 cm,aimag 2011/12-2024/25,39,61.5,67.1,23.7,52.0
+C D25: dry summer OR snow >= +4 cm,soum 2011/12-2024/25,584,66.1,71.5,29.3,59.0
+C D25: dry summer OR snow >= +4 cm,soum without 2023/24,416,52.4,78.7,23.9,39.1
+D UN definition: C OR winter temp <= -2 C,aimag 1970/71-1989/90,84,67.9,70.3,46.7,53.2
+D UN definition: C OR winter temp <= -2 C,aimag 1990/91-2010/11,102,57.8,48.7,24.9,55.6
+D UN definition: C OR winter temp <= -2 C,aimag 2011/12-2024/25,39,61.5,70.4,26.3,52.8
+D UN definition: C OR winter temp <= -2 C,soum 2011/12-2024/25,584,66.8,74.2,32.8,60.2
+D UN definition: C OR winter temp <= -2 C,soum without 2023/24,416,53.4,81.2,27.6,40.9
+E UN definition known by 1 Jan,aimag 1970/71-1989/90,84,58.3,72.5,43.3,48.4
+E UN definition known by 1 Jan,aimag 1990/91-2010/11,102,51.0,52.3,23.6,51.4
+E UN definition known by 1 Jan,aimag 2011/12-2024/25,39,64.1,73.4,30.5,56.0
+E UN definition known by 1 Jan,soum 2011/12-2024/25,584,69.7,76.6,37.7,62.9
+E UN definition known by 1 Jan,soum without 2023/24,416,57.5,83.0,32.9,45.0

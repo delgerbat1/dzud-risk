@@ -46,12 +46,13 @@
 
 ## Phase 3: species (D22)
 - [x] Species basis-risk script: `python3 scripts/12_species_basis_risk.py`
-- [ ] Sensitivity check: MIN_HERD 500 and 2,000
+- [x] Sensitivity check: MIN_HERD 500 and 2,000 (robust except camels)
 - [x] Delgerbat: decide what matters most -> missed payouts are worse (D23), Option B (D24), Y = 60% (D25)
 - [x] Run the chosen rule by region and species; make charts (D26)
 - [x] Early-trigger test: what is known by 1 Oct / 1 Dec / 1 Jan (D27)
 - [ ] Put the early-trigger result on the website
-- [ ] Check why the rules work worse before 2012 (weather data quality vs aimag averaging vs different causes)
+- [x] Check why the rules work worse before 2012 (D28: summer-rain link only since 2012; older dzuds were cold winters)
+- [ ] Test the D28 explanations: herd size, pre-1990 fodder reserves, early rain data quality
 - [x] Add basis-risk results to the website
 - [ ] Delgerbat: read the introduction of Jensen, Barrett & Mude (2016) and the gogo.mn "зуд зунаас" article
 

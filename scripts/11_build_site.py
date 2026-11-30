@@ -196,6 +196,15 @@ def main():
     test = ts[("test 2018/19-2024/25", "6")]
     with open(ROOT / "outputs/chosen_trigger_aimag_history.csv", encoding="utf-8") as fh:
         ah = next(csv.DictReader(fh))
+    with open(ROOT / "outputs/early_trigger_fixed_rules.csv", encoding="utf-8") as fh:
+        er = {(r["rule"][:1], r["period"]): r for r in csv.DictReader(fh)}
+    labels = {"A": ("1 October", "Summer rain under 70% of normal"),
+              "B": ("1 January", "Dry summer, or October–December snow 4 cm above normal"),
+              "C": ("1 April", "Dry summer, or November–March snow 4 cm above normal")}
+    early_rows = "".join(
+        f'<tr><td class="n">{labels[k][0]}</td><td>{labels[k][1]}</td>'
+        f'<td class="n">{float(er[(k, "soum 2011/12-2024/25")]["caught_pct"]):.0f}%</td>'
+        f'<td class="n hide">{float(er[(k, "soum without 2023/24")]["caught_pct"]):.0f}%</td></tr>' for k in "ABC")
     sub = {
         "__WORST_WINTER__": worst["winter"],
         "__WORST_PCT__": f'{worst["pct"]:.0f}',
@@ -219,6 +228,7 @@ def main():
         "__PAYS__": f'{float(ts[("all 2011/12-2024/25", "6")]["pays_in_pct_of_soum_winters"]):.0f}',
         "__DISRATE__": f'{float(ts[("all 2011/12-2024/25", "6")]["disasters_in_pct_of_soum_winters"]):.0f}',
         "__AH_RATE__": f'{float(ah["hit_rate_pct"]):.0f}',
+        "__EARLY_ROWS__": early_rows,
         "__SOUMS__": json.dumps(soums, ensure_ascii=False, separators=(",", ":")),
         "__AIMAGS__": json.dumps(aimags, separators=(",", ":")),
         "__DEATH_STEPS__": json.dumps([[s, c] for s, c in DEATH_STEPS[:-1]] + [[1e9, DEATH_STEPS[-1][1]]]),
@@ -389,6 +399,17 @@ footer.wrap{margin-top:96px;padding-top:28px;padding-bottom:48px;border-top:1px 
       <li>On 41 earlier winters at aimag level (1970/71 to 2010/11), which played no part in choosing the rule, it caught only __AH_RATE__% of disasters and none of the 1999/2000 dzud.</li>
     </ul>
     <p>These are preliminary results from one simple rule. Pick "Would the trigger have paid?" on the map above to see every soum.</p>
+
+    <h3>How early can you know?</h3>
+    <p>A warning is worth most before the animals die. We wrote three rules down in advance, each using only the weather known by a given date, and checked how many disaster soum-winters each would have flagged.</p>
+  </div>
+  <table>
+    <thead><tr><th>Known by</th><th>Rule</th><th>Disasters flagged</th><th class="hide">Without 2023/24</th></tr></thead>
+    <tbody>__EARLY_ROWS__</tbody>
+  </table>
+  <div class="col">
+    <p>Most of what weather can tell you is already known on 1 January, three months before the worst losses in spring and many months before today's insurance pays. More than half is known by 1 October, from the summer alone. Mongolian herders have a saying for this: <span lang="mn">зуд зунаас</span>, "dzud comes from summer".</p>
+    <p>The pattern has changed over time. Before 2012, dry summers were barely linked to deaths, and the big dzuds were mostly bitterly cold winters. A rule built on recent years would have missed many of them.</p>
   </div>
 </section>
 

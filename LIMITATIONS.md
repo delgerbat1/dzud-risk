@@ -19,8 +19,11 @@
 ## L16: Trigger results depend heavily on one winter (2023/24)
 Headline catch rates fall from 67% to 46% on test years when 2023/24 is removed. Report results with and without it.
 
-## L17: The rule fails on the earlier era and the 1999/2000 dzud
+## L17: The rule fails on the earlier era and the 1999/2000 dzud (partly explained in D28)
 At aimag level 1970/71-2010/11 the rule caught 40% of disasters and none in 1999/2000. Possible reasons, not yet separated: weather data less reliable in early decades (fewer stations feeding ERA5-Land; UNVERIFIED), different causes of that dzud (cold, storms, timing within the month), and changes in how deaths were recorded (collective era, transition years).
 
 ## L18: Reported deaths may respond to insurance and aid
 Since insurance (from 2012) and dzud aid depend on official mortality, reporting incentives could change recorded deaths. A hypothesis only; not tested.
+
+## L19: Anomalies use one fixed normal (1991-2020) in a warming climate
+Older winters look "colder than normal" partly because the climate has warmed. Era comparisons of temperature-based rules must be read with this in mind (D28).
