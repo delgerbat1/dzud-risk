@@ -192,3 +192,9 @@ Design lesson for real insurance: a trigger tied to a fixed "normal" will fire l
 
 ## D22 addendum (2026-11-28): MIN_HERD sensitivity (scripts/12b_min_herd_sensitivity.py)
 With 500 / 1,000 / 2,000 head: horse, cattle, sheep and goat results barely change (cattle hidden by the total 28.2% / 28.0% / 27.5%; trigger caught 60.6% / 60.6% / 59.7%). Only camels change (48 / 33 / 28 disasters), confirming camel results are too thin to interpret. Keep 1,000.
+
+## D29 (2026-11-29): Audit and robustness (scripts/17_robustness.py, 18_audit.py)
+Bug found and fixed: the aimag panel has no is_ulaanbaatar column, so scripts 14, 15, 15b and 16 included Ulaanbaatar (code 511) in aimag-level tests (09 already excluded it). Now excluded by NSO region code 5. Effect: aimag results move by at most about 1 point (e.g. chosen rule 1970/71-2010/11: 39.8% -> 39.9%); no conclusion changes.
+New automatic audit (18_audit.py): 17 pass, 5 warn, 0 fail. All warnings are explained (NSO rounding and NSO-internal inconsistencies, L20; two soum-winters with mean snow above 80 cm in high mountains, plausible).
+Robustness of the chosen rule (caught / false-payout share): main 65.6% / 71.3%; without rounded years 2011/12-2013/14 67.1% / 68.1%; without very-low-death flags 65.6% / 70.8%; non-disease deaths only 66.7% / 71.7% (disease deaths are 2.7% of adult losses). Leave one winter out: 51.7% (without 2023/24) to 72.6% (without 2022/23).
+Reading: the result does not depend on our data-cleaning choices; it depends on WHICH winters happen. Report the leave-one-winter-out range alongside every headline number.

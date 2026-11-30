@@ -27,3 +27,9 @@ Since insurance (from 2012) and dzud aid depend on official mortality, reporting
 
 ## L19: Anomalies use one fixed normal (1991-2020) in a warming climate
 Older winters look "colder than normal" partly because the climate has warmed. Era comparisons of temperature-based rules must be read with this in mind (D28).
+
+## L20: Inconsistencies inside NSO's own tables (found by 18_audit.py)
+- Herd counts at the end of 2011-2013 (starting herds for 2011/12-2013/14): soum figures are rounded, and in a few aimags the soums do not add up to the aimag total (Khovd 7.6% and 6.7%, Tuv 3.6%, Khuvsgul 0.9-1.5%, Bayan-Ulgii 0.9%). From the end-2014 count on, soums and aimags match exactly. Death rates in those years use slightly uncertain herd sizes; dropping them changes the trigger result by about 1 point (D29).
+- 1993: NSO's 22 aimag totals add up to 1.9% less than NSO's national total. Our panel follows the aimag figures.
+- Species do not add up to the total beyond rounding in 8 aimag-years, notably Khuvsgul 1981 (6.4%) and code 343 in 2010 (2.8%). Left as published; flagged here.
+We report these rather than "fixing" NSO's numbers, because we cannot know which figure is correct.

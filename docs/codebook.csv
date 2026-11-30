@@ -1,6 +1,6 @@
 file,column,description,unit,source,mongolian_term,notes
 places.csv,code,NSO place code (soums: aimag 3 digits + soum 2 digits),,NSO,,
-places.csv,level,national / region / aimag / soum,,NSO,,
+places.csv,level,national / region / aimag / soum (weather_monthly: soum or aimag),,NSO,,
 places.csv,aimag_code,NSO code of the aimag (3 digits),,NSO,,
 places.csv,aimag_name_en,"Aimag (province) name, NSO English label",,NSO DT_NSO_1001_029V1,Аймаг,
 places.csv,aimag_name_mn,"Aimag name, NSO Mongolian label",,NSO DT_NSO_1001_021V1,Аймаг,
@@ -138,3 +138,11 @@ aimag_panel_with_weather_1971_2025.csv,w_snow_density_anom,"w_snow_density_kgm3 
 aimag_panel_with_weather_1971_2025.csv,weather_n_cells,Number of 0.1-degree grid cells averaged for this unit,cells,derived (D11),,
 aimag_panel_with_weather_1971_2025.csv,weather_cell_method,"Cells inside the unit, or nearest cell for units smaller than one cell",,derived (D11),,
 aimag_panel_with_weather_1971_2025.csv,weather_missing_months,Months in the winter/summer windows with a missing weather value,count,derived,,
+weather_monthly_1970_2025.csv,level,national / region / aimag / soum (weather_monthly: soum or aimag),,NSO,,
+weather_monthly_1970_2025.csv,code,NSO place code (soums: aimag 3 digits + soum 2 digits),,NSO,,
+weather_monthly_1970_2025.csv,month,calendar month of the weather values (YYYY-MM),,ERA5-Land,,weather_monthly file only
+weather_monthly_1970_2025.csv,temp_c,"monthly mean 2 m air temperature, averaged over the place's grid cells",degrees C,ERA5-Land monthly means (Copernicus C3S),,weather_monthly file only
+weather_monthly_1970_2025.csv,snow_depth_cm,"monthly mean snow depth, averaged over the place's grid cells",cm,ERA5-Land monthly means (Copernicus C3S),,weather_monthly file only
+weather_monthly_1970_2025.csv,precip_mm,"total precipitation in the month (rain and snow, water equivalent)",mm,ERA5-Land monthly means x days in month,,weather_monthly file only
+weather_monthly_1970_2025.csv,snowfall_mm_we,"total snowfall in the month, water equivalent",mm,ERA5-Land monthly means x days in month,,weather_monthly file only
+weather_monthly_1970_2025.csv,soil_moisture_m3m3,"monthly mean volumetric soil water, top layer 0-7 cm",m3/m3,ERA5-Land monthly means (Copernicus C3S),,weather_monthly file only

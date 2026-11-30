@@ -15,11 +15,18 @@ SP = {"total": ("all five species", "Бүгд"), "horse": ("horse", "Адуу"),
       "cattle": ("cattle (incl. yak)", "Үхэр"), "camel": ("camel", "Тэмээ"),
       "sheep": ("sheep", "Хонь"), "goat": ("goat", "Ямаа")}
 FILES = ["places.csv", "crosswalk_nso_to_map.csv", "grid_cells_to_soum.csv",
-         "soum_panel_with_weather_2012_2025.csv", "aimag_panel_with_weather_1971_2025.csv"]
+         "soum_panel_with_weather_2012_2025.csv", "aimag_panel_with_weather_1971_2025.csv",
+         "weather_monthly_1970_2025.csv"]
 # column: (description, unit, source, Mongolian term, notes)
 D = {
+    "month": ("calendar month of the weather values (YYYY-MM)", "", "ERA5-Land", "", "weather_monthly file only"),
+    "temp_c": ("monthly mean 2 m air temperature, averaged over the place's grid cells", "degrees C", "ERA5-Land monthly means (Copernicus C3S)", "", "weather_monthly file only"),
+    "snow_depth_cm": ("monthly mean snow depth, averaged over the place's grid cells", "cm", "ERA5-Land monthly means (Copernicus C3S)", "", "weather_monthly file only"),
+    "precip_mm": ("total precipitation in the month (rain and snow, water equivalent)", "mm", "ERA5-Land monthly means x days in month", "", "weather_monthly file only"),
+    "snowfall_mm_we": ("total snowfall in the month, water equivalent", "mm", "ERA5-Land monthly means x days in month", "", "weather_monthly file only"),
+    "soil_moisture_m3m3": ("monthly mean volumetric soil water, top layer 0-7 cm", "m3/m3", "ERA5-Land monthly means (Copernicus C3S)", "", "weather_monthly file only"),
     "code": ("NSO place code (soums: aimag 3 digits + soum 2 digits)", "", "NSO", "", ""),
-    "level": ("national / region / aimag / soum", "", "NSO", "", ""),
+    "level": ("national / region / aimag / soum (weather_monthly: soum or aimag)", "", "NSO", "", ""),
     "aimag_code": ("NSO code of the aimag (3 digits)", "", "NSO", "", ""),
     "aimag_name_en": ("Aimag (province) name, NSO English label", "", "NSO DT_NSO_1001_029V1", "Аймаг", ""),
     "aimag_name_mn": ("Aimag name, NSO Mongolian label", "", "NSO DT_NSO_1001_021V1", "Аймаг", ""),

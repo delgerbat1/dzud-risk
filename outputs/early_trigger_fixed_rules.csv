@@ -1,13 +1,13 @@
 rule,period,disasters,caught_pct,false_share_pct,pays_in_pct,deaths_covered_pct
 A by 1 Oct: dry summer,soum 2011/12-2024/25,584,57.2,67.6,22.4,51.9
 A by 1 Oct: dry summer,soum without 2023/24,416,40.9,76.0,16.5,29.7
-A by 1 Oct: dry summer,aimag 1970/71-2010/11,186,14.0,55.9,6.8,17.1
-A by 1 Oct: dry summer,aimag 1990/91-2010/11,102,20.6,56.2,10.4,25.6
+A by 1 Oct: dry summer,aimag 1970/71-2010/11,183,14.2,55.9,7.1,17.2
+A by 1 Oct: dry summer,aimag 1990/91-2010/11,99,21.2,56.2,10.9,25.7
 B by 1 Jan: dry summer OR Oct-Dec snow >= +4 cm,soum 2011/12-2024/25,584,63.0,70.9,27.4,57.1
 B by 1 Jan: dry summer OR Oct-Dec snow >= +4 cm,soum without 2023/24,416,48.8,78.4,21.9,37.1
-B by 1 Jan: dry summer OR Oct-Dec snow >= +4 cm,aimag 1970/71-2010/11,186,25.3,64.7,15.3,27.3
-B by 1 Jan: dry summer OR Oct-Dec snow >= +4 cm,aimag 1990/91-2010/11,102,29.4,57.1,15.2,34.0
+B by 1 Jan: dry summer OR Oct-Dec snow >= +4 cm,aimag 1970/71-2010/11,183,25.1,63.8,15.3,27.3
+B by 1 Jan: dry summer OR Oct-Dec snow >= +4 cm,aimag 1990/91-2010/11,99,29.3,57.4,15.5,34.1
 C by 1 Apr: dry summer OR Nov-Mar snow >= +4 cm (D25),soum 2011/12-2024/25,584,66.1,71.5,29.3,59.0
 C by 1 Apr: dry summer OR Nov-Mar snow >= +4 cm (D25),soum without 2023/24,416,52.4,78.7,23.9,39.1
-C by 1 Apr: dry summer OR Nov-Mar snow >= +4 cm (D25),aimag 1970/71-2010/11,186,39.2,63.1,22.7,40.2
-C by 1 Apr: dry summer OR Nov-Mar snow >= +4 cm (D25),aimag 1990/91-2010/11,102,45.1,53.5,21.5,49.3
+C by 1 Apr: dry summer OR Nov-Mar snow >= +4 cm (D25),aimag 1970/71-2010/11,183,39.3,61.5,22.5,40.2
+C by 1 Apr: dry summer OR Nov-Mar snow >= +4 cm (D25),aimag 1990/91-2010/11,99,45.5,52.6,21.6,49.5

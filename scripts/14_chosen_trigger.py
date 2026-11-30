@@ -146,7 +146,7 @@ def main():
 
     # E aimag history (unseen era)
     aim = read("data/processed/aimag_panel_with_weather_1971_2025.csv",
-               lambda r: r["total_mortality_pct"] != "" and r["w_snow_anom_cm"] != "" and r.get("is_ulaanbaatar", "0") not in ("1", "True"))
+               lambda r: r["total_mortality_pct"] != "" and r["w_snow_anom_cm"] != "" and not r["code"].startswith("5"))  # 5 = Ulaanbaatar (NSO region code)
     hist = []
     for label, lo, hi in [("1970/71-2010/11 (never seen)", 1971, 2011), ("2011/12-2024/25", 2012, 2025)]:
         rows = [r for r in aim if lo <= int(r["year"]) <= hi]

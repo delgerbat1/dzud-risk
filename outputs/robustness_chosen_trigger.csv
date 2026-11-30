@@ -1,0 +1,20 @@
+check,note,soum_winters,loss_events,payouts,hits,missed_payouts,false_payouts,correct_no_pay,hit_rate_pct,false_payout_share_pct,deaths_covered_pct
+main result,,4612,584,1334,383,201,951,3077,65.6,71.3,59.0
+without 2011/12 and 2012/13 (rounded),,3959,559,1194,373,186,821,2579,66.7,68.8,60.4
+without 2011/12-2013/14 (rounded herd counts),,3630,556,1170,373,183,797,2277,67.1,68.1,61.1
+without very-low-death flags,,4348,584,1310,383,201,927,2837,65.6,70.8,59.0
+non-disease deaths only,8 rows had disease > losses (set to 0),4612,565,1334,377,188,957,3090,66.7,71.7,59.9
+without winter ending 2012,,4285,580,1295,383,197,912,2793,66.0,70.4,59.7
+without winter ending 2013,,4286,563,1233,373,190,860,2863,66.3,69.7,59.6
+without winter ending 2014,,4283,581,1310,383,198,927,2775,65.9,70.8,59.7
+without winter ending 2015,,4282,580,1208,381,199,827,2875,65.7,68.5,59.5
+without winter ending 2016,,4282,543,1237,357,186,880,2859,65.7,71.1,59.7
+without winter ending 2017,,4282,567,1203,372,195,831,2884,65.6,69.1,59.0
+without winter ending 2018,,4282,519,1195,337,182,858,2905,64.9,71.8,59.0
+without winter ending 2019,,4282,569,1326,382,187,944,2769,67.1,71.2,61.2
+without winter ending 2020,,4282,553,1277,370,183,907,2822,66.9,71.0,61.2
+without winter ending 2021,,4282,513,1269,337,176,932,2837,65.7,73.4,59.4
+without winter ending 2022,,4282,579,1320,383,196,937,2766,66.1,71.0,60.3
+without winter ending 2023,,4282,445,1188,323,122,865,2972,72.6,72.8,63.8
+without winter ending 2024,,4282,416,1007,215,201,792,3074,51.7,78.6,39.2
+without winter ending 2025,,4282,584,1274,383,201,891,2807,65.6,69.9,59.5

@@ -169,7 +169,7 @@ def main():
     soum = build_rows("soum", "data/processed/soum_panel_with_weather_2012_2025.csv", weather,
                       lambda r: r["in_analysis"] == "1" and r["total_mortality_pct"] != "")
     aim = build_rows("aimag", "data/processed/aimag_panel_with_weather_1971_2025.csv", weather,
-                     lambda r: r["total_mortality_pct"] != "" and r.get("is_ulaanbaatar", "0") not in ("1", "True"))
+                     lambda r: r["total_mortality_pct"] != "" and not r["code"].startswith("5"))  # 5 = Ulaanbaatar (NSO region code)
     train = [r for r in soum if r["year"] in TRAIN]
     test = [r for r in soum if r["year"] in TEST]
     test_no24 = [r for r in test if r["year"] != 2024]

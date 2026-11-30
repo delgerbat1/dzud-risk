@@ -1,3 +1,3 @@
 sample,soum_winters,loss_events,payouts,hits,missed_payouts,false_payouts,correct_no_pay,hit_rate_pct,false_payout_share_pct,deaths_covered_pct,pays_in_pct_of_aimag_winters
-1970/71-2010/11 (never seen),872,186,199,74,112,125,561,39.8,62.8,40.4,22.8
-2011/12-2024/25,308,39,72,24,15,48,221,61.5,66.7,51.6,23.4
+1970/71-2010/11 (never seen),832,183,188,73,110,115,534,39.9,61.2,40.5,22.6
+2011/12-2024/25,294,37,70,23,14,47,210,62.2,67.1,51.8,23.8

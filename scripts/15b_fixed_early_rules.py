@@ -30,7 +30,7 @@ def main():
     soum = e.build_rows("soum", "data/processed/soum_panel_with_weather_2012_2025.csv", w,
                         lambda r: r["in_analysis"] == "1" and r["total_mortality_pct"] != "")
     aim = e.build_rows("aimag", "data/processed/aimag_panel_with_weather_1971_2025.csv", w,
-                       lambda r: r["total_mortality_pct"] != "" and r.get("is_ulaanbaatar", "0") not in ("1", "True"))
+                       lambda r: r["total_mortality_pct"] != "" and not r["code"].startswith("5"))  # 5 = Ulaanbaatar (NSO region code)
     periods = {"soum 2011/12-2024/25": soum,
                "soum without 2023/24": [r for r in soum if r["year"] != 2024],
                "aimag 1970/71-2010/11": [r for r in aim if r["year"] <= 2011],

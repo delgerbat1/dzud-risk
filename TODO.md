@@ -52,6 +52,8 @@
 - [x] Early-trigger test: what is known by 1 Oct / 1 Dec / 1 Jan (D27)
 - [ ] Put the early-trigger result on the website
 - [x] Check why the rules work worse before 2012 (D28: summer-rain link only since 2012; older dzuds were cold winters)
+- [x] Full audit + robustness (D29, 18_audit.py: 0 fail)
+- [ ] Delgerbat (optional): ask NSO about the 1993 and end-2011-2013 inconsistencies (L20)
 - [ ] Test the D28 explanations: herd size, pre-1990 fodder reserves, early rain data quality
 - [x] Add basis-risk results to the website
 - [ ] Delgerbat: read the introduction of Jensen, Barrett & Mude (2016) and the gogo.mn "зуд зунаас" article
