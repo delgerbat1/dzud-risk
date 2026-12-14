@@ -51,8 +51,8 @@ main{position:relative;z-index:4;margin-top:-40vh}
 #ger.ready{opacity:1}
 .shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(14,26,43,.74) 0%,rgba(14,26,43,.38) 38%,rgba(14,26,43,0) 62%),linear-gradient(0deg,rgba(14,26,43,.4) 0%,rgba(14,26,43,0) 38%)}
 .beats{position:absolute;left:0;right:0;bottom:11vh;max-width:1180px;margin:0 auto;height:0}
-.beat{position:absolute;left:40px;bottom:0;max-width:33em;color:#f4f6f9;opacity:0;transform:translateY(22px);filter:blur(6px);transition:opacity 1.3s var(--ease),transform 1.6s var(--ease),filter 1.3s var(--ease);pointer-events:none}
-.beat.on{opacity:1;transform:none;filter:none}
+.beat{position:absolute;left:40px;bottom:0;max-width:33em;color:#f4f6f9;opacity:0;transform:translate3d(0,18px,0);transition:opacity 1.1s var(--ease),transform 1.4s var(--ease);will-change:opacity,transform;pointer-events:none}
+.beat.on{opacity:1;transform:translate3d(0,0,0)}
 .kick{font-size:14px;color:#d3dbe5;margin:0 0 18px}
 .hero h1,.h1like{font-weight:500;font-size:clamp(34px,4.8vw,62px);line-height:1.04;letter-spacing:-.025em;margin:0 0 18px;max-width:13em;color:#f6f8fa}
 .h1like{font-size:clamp(28px,3.4vw,44px);max-width:15em}
@@ -274,8 +274,8 @@ body{line-height:1.62;font-feature-settings:"kern","liga"}
 .bar b{font-weight:600;font-size:16px}
 .bar nav a{font-size:14.5px}
 .bar.dark{background:rgba(14,26,43,.92);-webkit-backdrop-filter:none;backdrop-filter:none;border-color:rgba(255,255,255,.06)}
-.hero h1{font-weight:500;font-size:clamp(34px,4.8vw,62px);line-height:1.04;letter-spacing:-.025em}
-.panel{padding:160px 0 48px}
+.hero h1{font-weight:500;font-size:clamp(34px,4.3vw,58px);line-height:1.04;letter-spacing:-.025em;max-width:11.5em}
+.panel{padding:128px 0 24px}
 .ch{display:flex;align-items:center;gap:14px;font-size:13.5px;letter-spacing:.01em;margin:0 0 22px}
 .ch::before{content:"";flex:none;width:28px;height:1px;background:currentColor;opacity:.55}
 .statement{font-weight:500;font-size:clamp(32px,4.2vw,54px);line-height:1.07;letter-spacing:-.026em;max-width:15em}
@@ -285,7 +285,8 @@ body{line-height:1.62;font-feature-settings:"kern","liga"}
 .stat{border-top:1px solid var(--rule);padding:18px 0 0}
 .stat b{font-weight:500;font-size:clamp(42px,4.8vw,64px);letter-spacing:-.035em}
 .mapcard,.pair figure,.calc,.card{background:var(--paper);border:1px solid var(--rule);border-radius:6px;box-shadow:none}
-.card{transition:border-color .2s}
+.card{transition:border-color .2s;display:flex;flex-direction:column}
+.card small{margin-top:auto;padding-top:14px}
 .card:hover{transform:none;box-shadow:none;border-color:#9fb0c2}
 #tip{border-radius:6px;border:1px solid var(--rule);box-shadow:0 12px 32px rgba(20,33,58,.12)}
 /* map layers: quiet text tabs with an underline instead of pills */
@@ -297,10 +298,16 @@ body{line-height:1.62;font-feature-settings:"kern","liga"}
 summary{color:var(--ink)}
 summary::before{color:var(--blue)}
 .define{border-left-width:1px}
-footer.wrap{margin-top:160px}
+footer.wrap{margin-top:128px;border-top:0;position:relative}
+footer.wrap::before{content:"";position:absolute;top:0;left:40px;right:40px;height:1px;background:var(--rule)}
 .statement+.cards{margin-top:36px}
+.check .stats{margin:18px 0 20px}
+.check .stat b{font-size:clamp(34px,3.6vw,48px)}
+.check .stat span{max-width:16em}
+.check>p{max-width:40em;color:var(--slate)}
 @media (max-width:900px){
-  .panel{padding:96px 0 28px}
+  footer.wrap::before{left:20px;right:20px}
+  .panel{padding:80px 0 16px}
   .stats{grid-template-columns:1fr;gap:0}
   .stat{display:grid;grid-template-columns:146px 1fr;align-items:baseline;gap:16px;padding:14px 0 12px}
   .stat b{font-size:clamp(32px,8.5vw,40px)}
@@ -488,11 +495,21 @@ footer.wrap{margin-top:160px}
   </div>
   <div class="check">
     <h3 class="subhead" data-mn="Хэн даатгуулдаг, хэн болидог вэ">Who insures, and who stops</h3>
-    <p data-mn="Олон малтай өрхүүд илүү даатгуулдаг. Нэг өрхөд ногдох мал хамгийн олон сумдын дөрөвний нэгд малчин өрхийн ердийн __UPQ4__% даатгуулдаг бол хамгийн цөөн малтай дөрөвний нэгд __UPQ1__% байна. Ихэвчлэн их хорогдол гардаг сумд илүү биш, харин арай бага даатгуулдаг. Малынхаа 30%-иас дээшийг алдсан сумдад дараа жил нь даатгалтай өрхийн тоо __UP30__% орчмоор буурсан ч малчин өрхийн тоо бараг өөрчлөгдөөгүй (__UPHH30__%). Харин 6–15%-ийн дунд зэргийн хорогдлын дараа, даатгал бага хэмжээний нөхөн төлбөр олгодог үед, даатгуулагч __UPMOD__% орчмоор нэмэгдсэн.">Families with bigger herds insure more. In the quarter of soums with the most animals per family, a typical __UPQ4__% of herder households insured; in the quarter with the fewest, __UPQ1__%. Soums that usually lose more animals insure slightly less, not more. After a winter in which a soum lost 30% or more of its animals, insured households there fell by about __UP30__% the next year, although the number of herder families hardly changed (__UPHH30__%). After moderate losses of 6–15%, when the scheme pays small amounts, insurance rose by about __UPMOD__%.</p>
+    <div class="stats">
+      <div class="stat blue"><b>__UPQ4__%</b><span data-mn="хамгийн олон малтай сумдад даатгуулсан өрх (хамгийн цөөн малтай сумдад __UPQ1__%)">insured where families have the biggest herds (__UPQ1__% where they have the smallest)</span></div>
+      <div class="stat rust"><b>−__UP30__%</b><span data-mn="30%-иас дээш хорогдсон сумдад дараа жил нь даатгалтай өрх">insured households the year after a soum lost 30% or more</span></div>
+      <div class="stat"><b>+__UPMOD__%</b><span data-mn="6–15%-ийн дунд зэргийн хорогдлын дараа, нөхөн төлбөр бага үед">the year after moderate losses (6–15%), when payouts are small</span></div>
+    </div>
+    <p data-mn="Ихэвчлэн их хорогдол гардаг сумд илүү биш, харин арай бага даатгуулдаг. Хамгийн хүнд өвлийн дараа малчин өрхийн тоо бараг өөрчлөгдөөгүй (__UPHH30__%) ч олон өрх даатгалаас татгалзсан.">Soums that usually lose more animals insure slightly less, not more. After the worst winters, many families dropped insurance even though hardly any stopped herding (__UPHH30__%).</p>
   </div>
   <div class="check">
     <h3 class="subhead" data-mn="2026 оны өөрчлөлт: 5%-иас эхлэн төлөх">The 2026 change: paying from 5%</h3>
-    <p data-mn="2026 оноос эхлэн сумын хорогдол тухайн малын төрлөөр 6% биш 5% хүрмэгц нөхөн төлбөр олгоно. Бид __T5_W0_MN__ оноос хойшх өвөл бүрийг ижил гэрээ, ижил хураамжтайгаар дахин тооцоолов. Ядаж нэг төрлийн малаар босго давсан сум-өвлийн тоо __T5_S6__ биш __T5_S5__ болж, нийт нөхөн төлбөр __T5_P6__ биш __T5_P5__ тэрбум төгрөг болох байсан нь __T5_UP__%-иар, хэт хүнд 2023-2024 оны өвлийг хасвал __T5_UPNO24__%-иар их. Хураамжийн 100 төгрөг тутамд малчид __T5_LR6__ биш __T5_LR5__ төгрөг буцаан авах байсан. Хураамжийг өмнөхөөр нь тооцсон; өөрчлөлттэй хамт өсвөл энэ ашиг багасна.">From 2026 the scheme pays once a soum loses 5% of a species, instead of 6%. We replayed every winter from __T5_W0__ with the same policies and premiums. A soum would have passed the threshold for at least one species in __T5_S5__ soum-winters instead of __T5_S6__, and payouts would have totalled ₮__T5_P5__bn instead of ₮__T5_P6__bn: __T5_UP__% more, or __T5_UPNO24__% more if the extreme 2023/24 winter is left out. For every ₮100 of premiums, herders would have got back ₮__T5_LR5__ instead of ₮__T5_LR6__. Premiums are kept as they were; if they rise with the change, the gain is smaller.</p>
+    <div class="stats">
+      <div class="stat blue"><b>__T5_S5__</b><span data-mn="__T5_W0_MN__ оноос хойш босго давсан сум-өвөл (6%-д __T5_S6__)">soum-winters over the threshold since __T5_W0__ (__T5_S6__ at 6%)</span></div>
+      <div class="stat"><b>+__T5_UP__%</b><span data-mn="нөхөн төлбөр: __T5_P6__ тэрбум ₮ нь __T5_P5__ тэрбум ₮ болно (2023-2024-ийг хасвал +__T5_UPNO24__%)">in payouts: ₮__T5_P6__bn becomes ₮__T5_P5__bn (+__T5_UPNO24__% without 2023/24)</span></div>
+      <div class="stat"><b>₮__T5_LR5__</b><span data-mn="100 төгрөгийн хураамж тутамд буцаан олгох (6%-д __T5_LR6__ ₮)">paid back for every ₮100 of premiums (₮__T5_LR6__ at 6%)</span></div>
+    </div>
+    <p data-mn="2026 оноос сумын хорогдол тухайн малын төрлөөр 6% биш 5% хүрмэгц нөхөн төлбөр олгоно. Бид өнгөрсөн өвөл бүрийг ижил гэрээ, ижил хураамжтайгаар дахин тооцоолов; хураамж өсвөл энэ ашиг багасна.">From 2026 the scheme pays once a soum loses 5% of a species, not 6%. We replayed every past winter with the same policies and premiums; if premiums rise with the change, the gain is smaller.</p>
   </div>
   <details><summary data-mn="Эх сурвалж, хязгаарлалт">Sources and limits</summary><div class="more"><ul>
     <li data-mn="Даатгуулсан өрх, мал, хураамж: ҮСХ-ны DT_NSO_0700_007V2 хүснэгт. Малчин өрхийн тоо: DT_NSO_1001_027V1. Эдгээр нь өөр эх сурвалжийн тоотой (2012, 2015, 2020, 2023) таарч байгааг шалгасан.">Insured households, animals and premiums: statistics office table DT_NSO_0700_007V2. Herder households: table DT_NSO_1001_027V1. Checked against published figures for 2012, 2015, 2020 and 2023.</li>
@@ -516,7 +533,12 @@ footer.wrap{margin-top:160px}
   <ul class="key"><li><i style="background:var(--blue)"></i><span data-mn="зуд, төлсөн">disaster, paid</span></li><li><i style="background:var(--red)"></i><span data-mn="зуд, алгассан">disaster, missed</span></li><li><i style="background:var(--sand)"></i><span data-mn="зудгүй, төлсөн">no disaster, paid</span></li></ul>
   <div class="check">
     <h3 class="subhead" data-mn="Бүх зуд зунаас эхэлдэггүй">Not every dzud starts in summer</h3>
-    <p data-mn="Хиймэл дагуулын зураг зун бүр бэлчээр хэр ногоон байсныг харуулдаг. 2017-2018 оны зудын өмнө ердийн суманд бэлчээрийн ногоо дунджийн __N1718__% байсан нь гангаас үүдсэн зуд. 2023-2024 оны зудын өмнө __N2324__% буюу ихэнх суманд ердийн хэмжээнд байсан тул энэ зуд голдуу цаснаас үүдсэн. Дүрэмд “бэлчээрийн ногоо дунджийн 90%-иас бага” гэсэн нөхцөл нэмбэл илрүүлсэн зудын хувь __CH__%-иас __CHN__% болж өсөх ч нэмэгдсэн төлбөрийн зөвхөн __EXTRA__% нь зөв байсан нь аль ч сум-өвөлд зуд тохиолдох __BASE__%-ийн магадлалаас ч бага. Ногооны мэдээ зудыг тайлбарлахад тусалдаг ч илүү сайн дүрэм болохгүй.">Satellite images show how green the pasture was each summer. Before the 2017/18 dzud it was __N1718__% of normal in a typical soum: a drought dzud. Before 2023/24 it was __N2324__%, close to normal in most soums: that dzud was driven mainly by snow. Adding “pasture below 90% of normal” to the rule raises the share of disasters caught from __CH__% to __CHN__%, but the extra payouts were right only __EXTRA__% of the time, less than the __BASE__% chance of a disaster in any soum-winter. Greenness helps explain dzuds; it does not make a better trigger.</p>
+    <div class="stats">
+      <div class="stat rust"><b>__N1718__%</b><span data-mn="2017-2018 оны зудын өмнөх бэлчээрийн ногоо: гангийн зуд">pasture greenness before 2017/18: a drought dzud</span></div>
+      <div class="stat blue"><b>__N2324__%</b><span data-mn="2023-2024 оны өмнө, ердийн хэмжээнд: голдуу цасан зуд">before 2023/24, close to normal: mainly a snow dzud</span></div>
+      <div class="stat"><b>__EXTRA__%</b><span data-mn="ногооны нөхцөл нэмэхэд нэмэгдсэн төлбөрийн зөв хувь (аль ч сум-өвөлд зуд тохиолдох магадлал __BASE__%)">of the extra payouts were right when greenness was added to the rule (any soum-winter: __BASE__%)</span></div>
+    </div>
+    <p data-mn="Хиймэл дагуулын зураг зун бүрийн бэлчээрийн ногоог дундажтай нь харьцуулан харуулдаг. Ногооны мэдээ зудууд яагаад ялгаатайг тайлбарлахад тусалдаг ч дүрэмд нэмэхэд (илрүүлэлт __CH__% → __CHN__%) илүү сайн дүрэм болохгүй.">Satellite images show how green the pasture was each summer, compared with normal. Greenness helps explain why dzuds differ, but adding it to the rule (__CH__% → __CHN__% of disasters caught) does not make a better trigger.</p>
   </div>
   <details><summary data-mn="Туршсан дүрэм">The rule we tested</summary><div class="more">
     <p data-mn="Өвлийн цас олон жилийн дунджаас 4 см-ээс их зузаан, эсвэл өмнөх зуны хур тунадас дунджийн 70%-иас бага бол тухайн суманд төлнө. Зуд = малын 6 ба түүнээс дээш хувь хорогдсон сум. Дүрэм нийт сум-өвлийн __PAYS__%-д төлөх боловч зуд __DISRATE__%-д л тохиолддог. 1970-1971 оноос хойшх өмнөх өвлүүдэд зудын __AH_RATE__%-ийг л илрүүлсэн.">Pay a soum when winter snow is more than 4 cm deeper than usual, or the summer before had less than 70% of its usual rain. A disaster means 6% or more of a soum's adult animals died. The rule pays in __PAYS__% of soum-winters while disasters happen in __DISRATE__%. On older winters back to 1970/71 it caught only __AH_RATE__%.</p>
@@ -732,7 +754,8 @@ addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onS
 (()=>{
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   const cv=document.getElementById('snow'),c=cv.getContext('2d'),edge=document.querySelector('#winters .ch');
-  let W=0,H=0,D=1,fl=[],run=false,last=0,lastY=scrollY,wind=0;
+  let W=0,H=0,D=1,fl=[],run=false,last=0,lastY=scrollY,wind=0,edgeY=0;
+  const measure=()=>{edgeY=edge.getBoundingClientRect().top+scrollY-36;};   // page position of the line where snow stops
   const sprite=rgb=>{const s=document.createElement('canvas');s.width=s.height=32;const g=s.getContext('2d'),gr=g.createRadialGradient(16,16,0,16,16,16);
     gr.addColorStop(0,`rgba(${rgb},1)`);gr.addColorStop(.45,`rgba(${rgb},.75)`);gr.addColorStop(1,`rgba(${rgb},0)`);g.fillStyle=gr;g.fillRect(0,0,32,32);return s;};
   const sW=sprite('255,255,255'),sB=sprite('110,130,158');   // soft flakes: white over the scene, blue-grey over the mist
@@ -741,7 +764,7 @@ addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onS
     const n=Math.round(Math.max(45,Math.min(150,W*H/13000)));fl=Array.from({length:n},()=>mk(Math.random()*H));}
   function frame(t){
     const dt=Math.min(.05,(t-last)/1000);last=t;
-    const lim=edge.getBoundingClientRect().top-36;           // snow ends here, just above "01"
+    const lim=edgeY-scrollY;                                 // snow ends here, just above "01"
     c.setTransform(D,0,0,D,0,0);c.globalAlpha=1;c.clearRect(0,0,W,H);
     if(lim<=0||document.hidden){run=false;return;}
     const bottom=Math.min(H,lim),dy=scrollY-lastY;lastY=scrollY;
@@ -762,9 +785,10 @@ addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onS
     }
     requestAnimationFrame(frame);
   }
-  function wake(){if(run||document.hidden)return;if(edge.getBoundingClientRect().top-36<=0){c.clearRect(0,0,cv.width,cv.height);return;}
+  function wake(){if(run||document.hidden)return;if(edgeY-scrollY<=0){c.clearRect(0,0,cv.width,cv.height);return;}
     run=true;last=performance.now();lastY=scrollY;requestAnimationFrame(frame);}
-  size();addEventListener('resize',()=>{size();wake();});addEventListener('scroll',wake,{passive:true});
+  size();measure();addEventListener('resize',()=>{size();measure();wake();});addEventListener('scroll',wake,{passive:true});
+  addEventListener('load',measure);if(document.fonts)document.fonts.ready.then(measure);
   document.addEventListener('visibilitychange',wake);wake();
 })();
 

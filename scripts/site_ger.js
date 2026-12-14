@@ -9,7 +9,8 @@ export function startGer(canvas, opts) {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let renderer;
   try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true }); } catch (e) { return null; }
-  renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
+  let PR = Math.min(devicePixelRatio || 1, 1.5);   // flat illustrated scene: 1.5x looks the same as 2x and costs about half
+  renderer.setPixelRatio(PR);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
 
   const C = {                       // one palette for the whole scene
@@ -163,7 +164,7 @@ export function startGer(canvas, opts) {
     const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return;
     renderer.setSize(w, h, false); camera.aspect = w / h;
     camera.fov = w / h < 0.8 ? 44 : 28;
-    if (w > 900) camera.setViewOffset(w, h, -w * 0.16, 0, w, h); else camera.clearViewOffset();
+    if (w > 900) camera.setViewOffset(w, h, -w * 0.23, 0, w, h); else camera.clearViewOffset();   // laptops: camp sits right of the headline
     camera.updateProjectionMatrix();
     if (reduce && started) frame(0);   // no animation loop: redraw after a resize
   }
@@ -213,7 +214,14 @@ export function startGer(canvas, opts) {
   }
   function loop() {
     if (running || reduce) return; running = true; last = performance.now();
-    const step = now => { if (!visible) { running = false; return; } frame(Math.min(0.05, (now - last) / 1000)); last = now; requestAnimationFrame(step); };
+    let slow = 0, seen = 0;
+    const step = now => {
+      if (!visible) { running = false; return; }
+      const dt = (now - last) / 1000;
+      // if this computer struggles (frames slower than ~45 per second), draw at 1x: smooth beats sharp
+      if (PR > 1 && ++seen > 30) { slow = slow * 0.95 + (dt > 0.022 ? 0.05 : 0); if (slow > 0.6) { PR = 1; renderer.setPixelRatio(1); resize(); } }
+      frame(Math.min(0.05, dt)); last = now; requestAnimationFrame(step);
+    };
     requestAnimationFrame(step);
   }
   function setProgress(p) { progress = Math.min(1, Math.max(0, p)); if (reduce) frame(0); }

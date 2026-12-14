@@ -352,3 +352,15 @@ Findings:
 - Fair comparison: POWER dry line re-set to 84%, which flags the same share of soum-winters (16.0%) as ERA5-Land's 70% outside 2023/24. Caught: 59.1% all winters (ERA5-Land 65.6%); 49.0% without 2023/24 (ERA5-Land 51.7%); false-payout share 72.2% (71.3%).
 - Deaths line up better with ERA5-Land rain (Spearman -0.35) than with POWER rain (-0.24).
 Decision: ERA5-Land stays the main source (consistent 1970-2025, finer grid, stronger link with deaths). Report the weather-rule result as a RANGE: catches about 50-66% of disasters depending on rain source and on 2023/24, with about 7 in 10 payouts false. The conclusion (a weather rule cannot replace the mortality index; useful as an early flag) is unchanged. Website rain-check note now shows the POWER numbers.
+
+## D52 (2026-12-14): Website quality pass (smoothness and layout)
+Smoothness:
+- 3D opening drawn at up to 1.5x screen resolution instead of 2x (the flat illustrated scene looks the same; about half the pixels). If frames still come slower than about 45 per second, it drops to 1x automatically.
+- Headline fades in the opening use only opacity and movement (no blur filter, which is slow on large text).
+- The foreground snow measures where chapter 01 starts once (and on resize / font load), not on every frame.
+Layout:
+- Laptops: the 3D camp sits further right and the opening headline is slightly smaller, so the headline no longer runs into the corral.
+- Less empty space between chapters (128 px instead of 160 px above each).
+- The three new findings blocks (who insures; the 2026 change; not every dzud starts in summer) lead with three numbers each and one short sentence; full detail stays in D42, D44, D46-D49. Mongolian rewritten to match (reuses approved wording).
+- Data cards: download links aligned at the bottom. Footer line now matches the text width.
+Checked: laptop 1440 and 1280 px, phone 390 px; no script errors; no sideways scrolling. Previous versions in outputs/_unused/*_before_polish_2026-12-14.
