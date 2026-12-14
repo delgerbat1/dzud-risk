@@ -9,7 +9,9 @@ What it does, in plain English:
      this script, so every bar comes straight from the numbers).
   3. Builds the interactive soum map (same shapes and colours as the draft map
      from 05_draft_map.py) from the soum panel with weather.
-  4. Copies the four-map picture from outputs/ and writes site/index.html.
+  4. Adds the insurance chapter: households insured each year, what was paid in 2024, and our
+     check of the payout formula (data from 20_insurance_uptake.py).
+  5. Writes site/index.html.
 
 Every number on the page is computed here (the trigger results come from 14_chosen_trigger.py) from the repo's files; nothing is
 typed in by hand. Re-run after any data change:  python3 scripts/11_build_site.py
@@ -24,7 +26,6 @@ import shutil
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
-REPO_URL = "https://github.com/delgerbat1/dzud-risk"
 
 # Same death-rate colour steps as the map (upper limit in %, colour).
 DEATH_STEPS = [(2, "#f3e3cf"), (6, "#e9b67f"), (15, "#d4772f"), (30, "#a8461a"), (1e9, "#5e2410")]
@@ -33,6 +34,11 @@ DEATH_STEPS = [(2, "#f3e3cf"), (6, "#e9b67f"), (15, "#d4772f"), (30, "#a8461a"),
 _spec = importlib.util.spec_from_file_location("draftmap", ROOT / "scripts/05_draft_map.py")
 draftmap = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(draftmap)
+
+
+def wmn_(winter):          # "2009/10" -> "2009-2010" (Mongolian style)
+    a = int(winter[:4])
+    return f"{a}-{a+1}"
 
 
 def death_colour(v):
@@ -68,9 +74,9 @@ def history_svg(rows):
     sy = lambda v: T + (H - T - B) * (1 - v / top)
     parts = [f'<svg viewBox="0 0 {W} {H}" class="hist" role="img" '
              f'aria-labelledby="hist-title hist-desc">'
-             f'<title id="hist-title">Share of adult livestock that died each winter in Mongolia, '
+             f'<title id="hist-title" data-mn="Монгол оронд өвөл бүр хорогдсон том малын хувь, {wmn_(rows[0]["winter"])} – {wmn_(rows[-1]["winter"])}">Share of adult livestock that died each winter in Mongolia, '
              f'{rows[0]["winter"]} to {rows[-1]["winter"]}</title>'
-             f'<desc id="hist-desc">One bar per winter. The tallest bars are the dzud winters.</desc>']
+             f'<desc id="hist-desc" data-mn="Нэг багана = нэг өвөл. Хамгийн өндөр баганууд нь зудын өвлүүд.">One bar per winter. The tallest bars are the dzud winters.</desc>']
     for g in (5, 10, 15, 20, 25):
         y = sy(g)
         parts.append(f'<line x1="{L}" x2="{W-R}" y1="{y:.1f}" y2="{y:.1f}" class="grid"/>'
@@ -82,8 +88,10 @@ def history_svg(rows):
         deaths = r["losses"] * 1000
         parts.append(
             f'<rect x="{x:.1f}" y="{y:.1f}" width="{bw:.1f}" height="{sy(0)-y:.1f}" '
-            f'fill="{death_colour(r["pct"])}" style="--i:{i}">'
-            f'<title>Winter {r["winter"]}: {r["pct"]}% died ({deaths:,.0f} adult animals)</title></rect>')
+            f'fill="{death_colour(r["pct"])}" style="--i:{i}" tabindex="-1" '
+            f'data-tip="Winter {r["winter"]}|{r["pct"]}% of adult animals died|{deaths:,.0f} animals" '
+            f'data-tip-mn="{r["year"]-1}-{r["year"]} оны өвөл|Том малын {r["pct"]}% хорогдсон|{deaths:,.0f} толгой" '
+            f'aria-label="Winter {r["winter"]}: {r["pct"]}% died, {deaths:,.0f} animals"/>')
         if r["year"] % 10 == 0 or i == 0 or i == n - 1:
             parts.append(f'<text x="{x+bw/2:.1f}" y="{H-12}" class="ax" text-anchor="middle">{r["year"]}</text>')
         near = [q["pct"] for q in rows[max(0, i - 2):i + 3]]
@@ -103,8 +111,8 @@ def trigger_svg():
     mid, scale = 250, 220 / 340
     n = len(rows); step = (W - L - R) / n; bw = step * 0.62
     P = [f'<svg viewBox="0 0 {W} {H}" class="trig" role="img" aria-labelledby="tr-t tr-d">'
-         f'<title id="tr-t">Disaster soums caught and missed, and false payouts, by winter</title>'
-         f'<desc id="tr-d">Bars above the line are soums where at least 6% of animals died, split into caught and missed. '
+         f'<title id="tr-t" data-mn="Өвөл бүрээр: илрүүлсэн ба алгассан зудтай сум, дэмий төлбөр">Disaster soums caught and missed, and false payouts, by winter</title>'
+         f'<desc id="tr-d" data-mn="Шугамын дээрх багана: мал 6-аас дээш хувиар хорогдсон сум (илрүүлсэн, алгассан). Шугамын доорх: хорогдол бага байхад төлсөн сум.">Bars above the line are soums where at least 6% of animals died, split into caught and missed. '
          f'Bars below the line are soums paid without a disaster.</desc>']
     for g in (100, 200, 300):
         y = mid - g * scale
@@ -116,16 +124,139 @@ def trigger_svg():
         x = L + i * step + (step - bw) / 2
         hit, miss, fal = int(r["hits"]), int(r["missed"]), int(r["false"])
         yh = mid - hit * scale; ym = yh - miss * scale
-        P.append(f'<rect x="{x:.1f}" y="{yh:.1f}" width="{bw:.1f}" height="{hit*scale:.1f}" class="hit"><title>{r["winter"]}: {hit} disaster soums caught</title></rect>')
-        P.append(f'<rect x="{x:.1f}" y="{ym:.1f}" width="{bw:.1f}" height="{miss*scale:.1f}" class="miss"><title>{r["winter"]}: {miss} disaster soums missed</title></rect>')
-        P.append(f'<rect x="{x:.1f}" y="{mid:.1f}" width="{bw:.1f}" height="{fal*scale:.1f}" class="fal"><title>{r["winter"]}: {fal} soums paid without a disaster</title></rect>')
+        P.append(f'<rect x="{x:.1f}" y="{yh:.1f}" width="{bw:.1f}" height="{hit*scale:.1f}" class="hit" data-tip-mn="{int(r["year"])-1}-{r["year"]} оны өвөл|Хорогдол их, дүрэм төлбөр олгосон: {hit} сум" data-tip="Winter {r["winter"]}|{hit} disaster soums: the rule paid" aria-label="{r["winter"]}: {hit} disaster soums caught"/>')
+        P.append(f'<rect x="{x:.1f}" y="{ym:.1f}" width="{bw:.1f}" height="{miss*scale:.1f}" class="miss" data-tip-mn="{int(r["year"])-1}-{r["year"]} оны өвөл|Хорогдол их, дүрэм төлбөр олгоогүй: {miss} сум" data-tip="Winter {r["winter"]}|{miss} disaster soums: the rule missed them" aria-label="{r["winter"]}: {miss} disaster soums missed"/>')
+        P.append(f'<rect x="{x:.1f}" y="{mid:.1f}" width="{bw:.1f}" height="{fal*scale:.1f}" class="fal" data-tip-mn="{int(r["year"])-1}-{r["year"]} оны өвөл|Хорогдол бага байхад төлбөр олгосон: {fal} сум" data-tip="Winter {r["winter"]}|{fal} soums paid with no disaster" aria-label="{r["winter"]}: {fal} soums paid without a disaster"/>')
         P.append(f'<text x="{x+bw/2:.1f}" y="{H-6}" class="ax" text-anchor="middle">{r["winter"]}</text>')
     P.append(f'<line x1="{L}" x2="{W-R}" y1="{mid}" y2="{mid}" class="base"/>')
-    P.append(f'<text x="{L+6}" y="{T+4}" class="lab">Soums where 6% or more died</text>')
-    P.append(f'<text x="{W-R-6}" y="{mid+200*scale-8:.1f}" class="lab" text-anchor="end">Soums paid with no disaster</text>')
+    P.append(f'<text x="{L+6}" y="{T+4}" class="lab" data-mn="Мал 6 ба түүнээс дээш хувиар хорогдсон сум">Soums where 6% or more died</text>')
+    P.append(f'<text x="{W-R-6}" y="{mid+200*scale-8:.1f}" class="lab" text-anchor="end" data-mn="Хорогдол бага байхад төлбөр олгосон сум">Soums paid with no disaster</text>')
     P.append("</svg>")
     tot = lambda k: sum(int(r[k]) for r in rows)
     return "".join(P), tot("hits"), tot("missed"), tot("false")
+
+
+# ---------------------------------------------------------------------------------------------
+# Insurance as it has actually worked (data from 20_insurance_uptake.py, see D36)
+# A policy bought in year Y covers winter Y/Y+1 (panel year Y+1).
+# Figures that exist only in published reports (not in a data table) are kept here, each with its source:
+PAYOUT_2024 = {   # households paid for the 2023/24 dzud, by payout size (Mongolian Re via mass.mn/n/96793 and
+                  # itoim.mn/a/2024/10/10/economy/rot, both accessed 2026-12-09). Total paid: 16.8 billion MNT.
+    "up to ₮500,000": 13017, "₮0.5–1 million": 3983, "₮1–5 million": 4805,
+    "₮5 million +": 203 + 15 + 10}
+PAYOUT_2024_MN = ["500,000 төгрөг хүртэл", "0.5–1 сая төгрөг", "1–5 сая төгрөг", "5 сая төгрөгөөс дээш"]
+PAID_2024_BN = 16.8
+PAID_CUM_BN, PAID_CUM_HH = 26.1, 65000   # paid since the 2014 law, as of Jan 2025 (ikon.mn/n/3bsi, 2025-01-17)
+
+
+def insurance_data():
+    nat, soum = [], {}
+    with open(ROOT / "data/processed/insurance_uptake_2010_2025.csv", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            y = int(r["policy_year"])
+            ih = int(float(r["insured_households"])) if r["insured_households"] else None
+            hh = int(float(r["herder_households"])) if r["herder_households"] else None
+            if r["level"] == "national":
+                nat.append({"year": y, "winter": r["covers_winter"], "ins": ih, "hh": hh,
+                            "up": float(r["uptake_pct"]), "prem_m": float(r["premium_million_mnt"]),
+                            "pph": int(float(r["premium_per_household_mnt"]))})
+            elif r["level"] == "soum":
+                soum[(r["code"], y)] = (float(r["uptake_pct"]) if r["uptake_pct"] else None, ih, hh)
+    nat.sort(key=lambda r: r["year"])
+    with open(ROOT / "outputs/insurance_reality_check.csv", encoding="utf-8") as fh:
+        rc = {int(r["panel_year"]): r for r in csv.DictReader(fh)}
+    return nat, soum, rc
+
+
+def uptake_svg(nat):
+    """Bars: herder households insured, by the winter the policy covered."""
+    W, H, L, R, T, B = 1200, 330, 56, 8, 40, 34
+    top = 40000
+    n = len(nat); step = (W - L - R) / n; bw = step * 0.62
+    sy = lambda v: T + (H - T - B) * (1 - v / top)
+    peak = max(nat, key=lambda r: r["ins"])
+    P = [f'<svg viewBox="0 0 {W} {H}" class="hist upt" role="img" aria-labelledby="up-t up-d">'
+         f'<title id="up-t" data-mn="Малын индексжүүлсэн даатгалтай малчин өрх, {wmn_(nat[0]["winter"])} – {wmn_(nat[-1]["winter"])} оны өвөл">Herder households with index-based livestock insurance, winters {nat[0]["winter"]} to {nat[-1]["winter"]}</title>'
+         f'<desc id="up-d" data-mn="Нэг багана = нэг өвөл. Хамгийн олон өрх {wmn_(peak["winter"])} оны зудын өвөл даатгуулсан бөгөөд дараа жил нь эрс цөөрсөн.">One bar per winter. The most households were insured for the dzud winter {peak["winter"]}; '
+         f'the number fell sharply the year after.</desc>']
+    for g in (10000, 20000, 30000, 40000):
+        y = sy(g)
+        P.append(f'<line x1="{L}" x2="{W-R}" y1="{y:.1f}" y2="{y:.1f}" class="grid"/>'
+                 f'<text x="{L-8}" y="{y+4:.1f}" class="ax" text-anchor="end">{g//1000}k</text>')
+    P.append(f'<line x1="{L}" x2="{W-R}" y1="{sy(0):.1f}" y2="{sy(0):.1f}" class="base"/>')
+    for i, r in enumerate(nat):
+        x = L + i * step + (step - bw) / 2; y = sy(r["ins"])
+        a, b = int(r["winter"][:4]), int(r["winter"][:4]) + 1
+        cls = "u peak" if r is peak else "u"
+        P.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{bw:.1f}" height="{sy(0)-y:.1f}" class="{cls}" '
+                 f'data-tip="Winter {r["winter"]}|{r["ins"]:,} households insured|{r["up"]:.1f}% of {r["hh"]:,} herder households|Premiums: ₮{r["prem_m"]:,.0f} million" '
+                 f'data-tip-mn="{a}-{b} оны өвөл|{r["ins"]:,} өрх даатгуулсан|Нийт {r["hh"]:,} малчин өрхийн {r["up"]:.1f}%|Хураамж: {r["prem_m"]:,.0f} сая төгрөг" '
+                 f'aria-label="Winter {r["winter"]}: {r["ins"]:,} households insured, {r["up"]:.1f}%"/>')
+        if i % 3 == 0 or i == n - 1:
+            P.append(f'<text x="{x+bw/2:.1f}" y="{H-12}" class="ax" text-anchor="middle">{r["winter"]}</text>')
+    # notes on the dzud winter and the year after
+    i = nat.index(peak); x = L + i * step + step / 2
+    P.append(f'<text x="{x:.1f}" y="{sy(peak["ins"])-22:.1f}" class="lab" text-anchor="middle" data-mn="Зудын өвөл">The dzud winter</text>'
+             f'<text x="{x:.1f}" y="{sy(peak["ins"])-7:.1f}" class="lab strong" text-anchor="middle">{peak["ins"]:,}</text>')
+    if i + 1 < n:
+        nx = nat[i + 1]; x2 = L + (i + 1) * step + step / 2
+        P.append(f'<text x="{x2:.1f}" y="{sy(nx["ins"])-22:.1f}" class="lab" text-anchor="middle" data-mn="Дараа жил">A year later</text>'
+                 f'<text x="{x2:.1f}" y="{sy(nx["ins"])-7:.1f}" class="lab strong" text-anchor="middle">{nx["ins"]:,}</text>')
+    P.append("</svg>")
+    return "".join(P)
+
+
+def waffle(insured):
+    """100 squares: what happened to the households insured for the 2023/24 winter."""
+    paid = sum(PAYOUT_2024.values())
+    groups = [("none", insured - paid, "got nothing (the soum stayed under the threshold)", "юу ч аваагүй (сум босго даваагүй)")]
+    keys = list(PAYOUT_2024)
+    for k, mn, cls in zip(keys, PAYOUT_2024_MN, ("p1", "p2", "p3", "p4")):
+        groups.append((cls, PAYOUT_2024[k], k, mn))
+    # largest-remainder rounding so the squares add up to exactly 100
+    raw = [g[1] / insured * 100 for g in groups]
+    base = [int(v) for v in raw]
+    for j in sorted(range(len(raw)), key=lambda j: -(raw[j] - base[j]))[:100 - sum(base)]:
+        base[j] += 1
+    cells = "".join(f'<i class="{g[0]}"></i>' * n for g, n in zip(groups, base))
+    key = "".join(f'<li><i class="{g[0]}"></i><span><b>{g[1]:,}</b> <span data-mn="{g[3]}">{g[2]}</span></span></li>' for g in groups)
+    return cells, key, paid
+
+
+def new_findings():
+    """Numbers for the 5% threshold, uptake and NDVI paragraphs (scripts 21, 22, 24, 25; D42, D44, D46, D48, D49)."""
+    rd = lambda rel: list(csv.DictReader(open(ROOT / rel, encoding="utf-8")))
+    t = rd("outputs/threshold_5pct_vs_6pct.csv")
+    tt = {r["measure"]: float(r["value"]) for r in rd("outputs/threshold_5pct_vs_6pct_totals.csv")}
+    q = {r["su_per_household"]: r for r in rd("outputs/uptake_by_herd_quarter.csv")}   # first column = herd-size quarter
+    u = {r["group"]: r for r in rd("outputs/uptake_after_bad_winters.csv")}
+    n = {r[""]: float(r["value"]) for r in rd("outputs/ndvi_summary.csv")}
+    rc = rd("outputs/rain_crosscheck_2023.csv")
+    pr = {}
+    for r in rd("outputs/power_rule_comparison.csv"):                      # scripts/26, D51
+        kind = "era5" if r["rule"].startswith("ERA5-Land") else "fair" if "re-set" in r["rule"] else None
+        if kind:
+            pr[(r["sample"], kind)] = float(r["caught_pct"])
+    from statistics import median
+    pw = median(float(r["power_2023_pct_normal"]) for r in rc)
+    return {
+        "__T5_S6__": f'{tt["soum_winters_paid_6pct"]:,.0f}', "__T5_S5__": f'{tt["soum_winters_paid_5pct"]:,.0f}',
+        "__T5_P6__": f'{tt["payout_bn_mnt_6pct_all"]:.1f}', "__T5_P5__": f'{tt["payout_bn_mnt_5pct_all"]:.1f}',
+        "__T5_UP__": f'{tt["payout_increase_pct_all"]:.0f}', "__T5_UPNO24__": f'{tt["payout_increase_pct_without_2023_24"]:.0f}',
+        "__T5_LR6__": f'{100 * tt["loss_ratio_6pct_all"]:.0f}', "__T5_LR5__": f'{100 * tt["loss_ratio_5pct_all"]:.0f}',
+        "__T5_W0__": t[0]["winter"], "__T5_W0_MN__": f'{t[0]["winter"][:4]}-{int(t[0]["winter"][:4]) + 1}',
+        "__UPQ1__": f'{float(q["smallest"]["median_uptake_pct"]):.0f}', "__UPQ4__": f'{float(q["largest"]["median_uptake_pct"]):.0f}',
+        "__UP30__": f'{-float(u["30%+"]["median_change_pct"]):.0f}', "__UPMOD__": f'{float(u["6-15%"]["median_change_pct"]):.0f}',
+        "__UPHH30__": f'{float(u["30%+"]["median_herder_hh_change_pct"]):+.1f}'.replace("-", "−"),
+        "__N1718__": f'{n["median_ndvi_pct_2017_18"]:.0f}', "__N2324__": f'{n["median_ndvi_pct_2023_24"]:.0f}',
+        "__CH__": f'{n["caught_pct_chosen"]:.0f}', "__CHN__": f'{n["caught_pct_chosen_or_ndvi"]:.0f}',
+        "__EXTRA__": f'{n["extra_payouts_ndvi_disaster_pct"]:.0f}', "__BASE__": f'{n["disaster_rate_pct"]:.0f}',
+        "__R2324__": f'{n["median_rain_pct_2023_24"]:.0f}', "__PW2324__": f"{pw:.0f}", "__PWN__": str(len(rc)),
+        "__SNOW24__": f'{n["caught_2023_24_by_snow"]:.0f}', "__DIS24__": f'{n["disasters_2023_24"]:.0f}',
+        "__SENS__": f'{n["caught_pct_if_2023_rain_unknown"]:.0f}',
+        "__PWR_ALL__": f'{pr[("all winters", "fair")]:.0f}', "__PWR_NO24__": f'{pr[("without 2023/24", "fair")]:.0f}',
+        "__ERA_NO24__": f'{pr[("without 2023/24", "era5")]:.0f}',
+    }
 
 
 def map_data():
@@ -135,11 +266,12 @@ def map_data():
             if r["map_pcode"]:
                 cw[r["map_pcode"]] = r
     f = lambda x, t=float: t(x) if x not in ("", None) else None
-    panel, n_rows, n_in = {}, 0, 0
+    panel, n_rows, n_in, ndvi = {}, 0, 0, {}
     with open(ROOT / "data/processed/soum_panel_with_weather_2012_2025.csv", encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
             n_rows += 1
             n_in += r.get("in_analysis") in ("1", "True", "true")
+            ndvi[(r["code"], r["year"])] = f(r.get("s_prev_summer_ndvi_pct_normal"))
             panel.setdefault(r["code"], {})[r["year"]] = [
                 f(r["total_mortality_pct"]), f(r["total_adult_losses"], int), f(r["total_head_start"], int),
                 f(r["w_snow_anom_cm"]), f(r["w_temp_anom_c"]), f(r["s_prev_summer_rain_pct_normal"])]
@@ -155,6 +287,21 @@ def map_data():
         for row in yrs.values():
             if len(row) == 6:
                 row.append(None)
+    # [7] share of herder households insured for this winter, [8] insured households, [9] herder households
+    _, ins_soum, _ = insurance_data()
+    for code, yrs in panel.items():
+        for y, row in yrs.items():
+            u = ins_soum.get((code, int(y) - 1), (None, None, None))
+            row.extend(u)
+    # [10] pasture greenness the summer before, % of the soum's 2000-2024 normal (scripts/07c, D48)
+    for code, yrs in panel.items():
+        for y, row in yrs.items():
+            row.append(ndvi.get((code, y)))
+    aimag_mn = {}
+    with open(ROOT / "data/processed/places.csv", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            if r["level"] == "aimag":
+                aimag_mn[r["code"]] = r["aimag_name_mn"].strip() or r["name_mn"].strip()
     soums = []
     with open(ROOT / "data/raw/boundaries/mng_admin2.geojson", encoding="utf-8") as fh:
         for ft in json.load(fh)["features"]:
@@ -162,6 +309,8 @@ def map_data():
             soums.append({"d": draftmap.path(ft["geometry"], 0.6),
                           "n": f"{c['nso_name_en']} ({c['nso_name_mn']}), {c['aimag_name_en']}" if c
                           else ft["properties"]["adm2_name"],
+                          "m": f"{c['nso_name_mn']} сум, {aimag_mn.get(c['nso_code'][:3], '')} аймаг" if c
+                          else ft["properties"].get("adm2_name1", ""),
                           "v": panel.get(c["nso_code"], {}) if c else {}})
     with open(ROOT / "data/raw/boundaries/mng_admin1.geojson", encoding="utf-8") as fh:
         aimags = [draftmap.path(ft["geometry"], 0.8) for ft in json.load(fh)["features"]]
@@ -183,11 +332,32 @@ def main():
     soums, aimags, w, h, years, n_soum_rows, n_in = map_data()
     n_aimag_rows = count_rows("data/processed/aimag_panel_with_weather_1971_2025.csv")
     n_codebook = count_rows("docs/codebook.csv")
-    img = "dzud_2022-23_vs_2023-24.png"
-    shutil.copy(ROOT / "outputs" / img, SITE / img)
+    ubx, uby = draftmap.xy(106.92, 47.92)   # Ulaanbaatar, for orientation on the map
+    # files the page needs next to it: 3D library, the ger scene, downloadable tables
+    (SITE / "vendor/three").mkdir(parents=True, exist_ok=True)
+    (SITE / "data").mkdir(exist_ok=True)
+    for f in ("three.module.js", "three.core.js", "LICENSE"):
+        shutil.copy(ROOT / "scripts/vendor/three" / f, SITE / "vendor/three" / f)
+    shutil.copy(ROOT / "scripts/site_ger.js", SITE / "ger.js")
+    (SITE / "fonts").mkdir(exist_ok=True)
+    for f in (ROOT / "scripts/vendor/fonts").glob("*"):
+        if f.suffix in (".woff2", ".txt"):
+            shutil.copy(f, SITE / "fonts" / f.name)
+    for f in ("data/processed/soum_panel_with_weather_2012_2025.csv",
+              "data/processed/aimag_panel_with_weather_1971_2025.csv", "docs/codebook.csv",
+              "data/processed/insurance_uptake_2010_2025.csv"):
+        shutil.copy(ROOT / f, SITE / "data" / pathlib.Path(f).name)
+    sheep_n = 24
 
     def fmt_m(thousand):
         return f"{thousand/1000:.1f} million"
+
+    def fmt_m_mn(thousand):
+        return f"{thousand/1000:.1f} сая"
+
+    def wmn(winter):          # "2009/10" -> "2009-2010"
+        a = int(winter[:4])
+        return f"{a}-{a+1}"
 
     y23, y24 = by_year.get(2023), by_year.get(2024)
     trig, t_hit, t_miss, t_false = trigger_svg()
@@ -198,11 +368,13 @@ def main():
         ah = next(csv.DictReader(fh))
     with open(ROOT / "outputs/early_trigger_fixed_rules.csv", encoding="utf-8") as fh:
         er = {(r["rule"][:1], r["period"]): r for r in csv.DictReader(fh)}
-    labels = {"A": ("1 October", "Summer rain under 70% of normal"),
-              "B": ("1 January", "Dry summer, or October–December snow 4 cm above normal"),
-              "C": ("1 April", "Dry summer, or November–March snow 4 cm above normal")}
+    labels = {"A": ("1 October", "Summer rain under 70% of usual", "10 дугаар сарын 1", "Зуны хур тунадас олон жилийн дунджийн 70%-иас бага"),
+              "B": ("1 January", "Dry summer, or October–December snow 4 cm deeper than usual", "1 дүгээр сарын 1", "Зун гантай, эсвэл 10–12 дугаар сарын цас дунджаас 4 см-ээр зузаан"),
+              "C": ("1 April", "Dry summer, or November–March snow 4 cm deeper than usual", "4 дүгээр сарын 1", "Зун гантай, эсвэл 11–3 дугаар сарын цас дунджаас 4 см-ээр зузаан")}
+    top = sorted(hist, key=lambda r: -r["pct"])[:3]
+    ev = lambda k, period: f'{float(er[(k, period)]["caught_pct"]):.0f}'
     early_rows = "".join(
-        f'<tr><td class="n">{labels[k][0]}</td><td>{labels[k][1]}</td>'
+        f'<tr><td class="n" data-mn="{labels[k][2]}">{labels[k][0]}</td><td data-mn="{labels[k][3]}">{labels[k][1]}</td>'
         f'<td class="n">{float(er[(k, "soum 2011/12-2024/25")]["caught_pct"]):.0f}%</td>'
         f'<td class="n hide">{float(er[(k, "soum without 2023/24")]["caught_pct"]):.0f}%</td></tr>' for k in "ABC")
     sub = {
@@ -219,8 +391,19 @@ def main():
         "__N_AIMAG_ROWS__": f"{n_aimag_rows:,}", "__N_COLS__": str(n_codebook),
         "__Y0__": str(years[0]), "__Y1__": str(years[-1]),
         "__W0__": f"{years[0]-1}/{str(years[0])[2:]}", "__W1__": f"{years[-1]-1}/{str(years[-1])[2:]}",
-        "__MW__": f"{w:.0f}", "__MH__": f"{h:.0f}",
-        "__REPO__": REPO_URL,
+        "__MW__": f"{w:.0f}", "__MH__": f"{h:.0f}", "__UBX__": f"{ubx:.1f}", "__UBY__": f"{uby:.1f}",
+        "__NAT__": json.dumps({str(r["year"]): r["pct"] for r in hist}),
+        "__TOP2_PCT__": f'{top[1]["pct"]}', "__TOP2_W__": top[1]["winter"], "__TOP2_W_MN__": wmn(top[1]["winter"]),
+        "__TOP3_PCT__": f'{top[2]["pct"]}', "__TOP3_W__": top[2]["winter"], "__TOP3_W_MN__": wmn(top[2]["winter"]),
+        "__WORST_PCT1__": f'{worst["pct"]}',
+        "__E_A__": ev("A", "soum 2011/12-2024/25"), "__E_B__": ev("B", "soum 2011/12-2024/25"), "__E_C__": ev("C", "soum 2011/12-2024/25"),
+        "__E_A2__": ev("A", "soum without 2023/24"), "__E_B2__": ev("B", "soum without 2023/24"), "__E_C2__": ev("C", "soum without 2023/24"),
+        "__SHEEP__": str(sheep_n), "__LOST__": str(round(sheep_n * worst["pct"] / 100)),
+        "__LOST_SHARE__": f'{worst["pct"] / 100:.4f}',
+        "__WORST_WINTER_MN__": wmn(worst["winter"]), "__WORST_DEATHS_MN__": fmt_m_mn(worst["losses"]),
+        "__FIRST_WINTER_MN__": wmn(hist[0]["winter"]), "__LAST_WINTER_MN__": wmn(hist[-1]["winter"]),
+        "__D23_MN__": fmt_m_mn(y23["losses"]), "__D24_MN__": fmt_m_mn(y24["losses"]), "__H22_MN__": fmt_m_mn(y23["start"]),
+        "__W0_MN__": f"{years[0]-1}-{years[0]}", "__W1_MN__": f"{years[-1]-1}-{years[-1]}",
         "__TRIG_SVG__": trig,
         "__T_HIT__": str(t_hit), "__T_DIS__": str(t_hit + t_miss), "__T_FALSE__": str(t_false),
         "__T_RATE__": f"{100*t_hit/(t_hit+t_miss):.0f}",
@@ -233,6 +416,44 @@ def main():
         "__AIMAGS__": json.dumps(aimags, separators=(",", ":")),
         "__DEATH_STEPS__": json.dumps([[s, c] for s, c in DEATH_STEPS[:-1]] + [[1e9, DEATH_STEPS[-1][1]]]),
     }
+    # insurance as it has worked
+    nat_ins, _, rc = insurance_data()
+    by_w = {r["winter"]: r for r in nat_ins}
+    dz = by_w["2023/24"]; after = by_w["2024/25"]
+    ups = [r["up"] for r in nat_ins]
+    r24 = rc[2024]
+    est_cum = sum(float(rc[y]["est_payout_bn_mnt_total_rate"]) for y in range(2015, 2025))   # winters 2014/15-2023/24
+    cells, wkey, paid_hh = waffle(dz["ins"])
+    prem_rate = 4965484303 / 149082650669.64 * 100   # national premiums / insured value, 2023 (lawforum 4624, Table 1)
+    with open(ROOT / "outputs/chosen_trigger_by_winter.csv", encoding="utf-8") as fh:
+        bw = [r for r in csv.DictReader(fh) if r["winter"] != "2023/24"]
+    h_ = sum(int(r["hits"]) for r in bw); m_ = sum(int(r["missed"]) for r in bw)
+    sub.update({
+        "__NO2324_RATE__": f"{100 * h_ / (h_ + m_):.0f}", "__NO2324_N__": str(len(bw)),
+        "__EST24_SP__": f'{float(r24["est_payout_bn_mnt_by_species"]):.1f}',
+        "__UPTAKE_SVG__": uptake_svg(nat_ins),
+        "__UPT_MIN__": f"{min(ups):.0f}", "__UPT_MAX__": f"{max(ups):.0f}",
+        "__INS_W0__": nat_ins[0]["winter"], "__INS_W1__": nat_ins[-1]["winter"],
+        "__INS_W0_MN__": wmn(nat_ins[0]["winter"]), "__INS_W1_MN__": wmn(nat_ins[-1]["winter"]),
+        "__DZ_INS__": f'{dz["ins"]:,}', "__DZ_UP__": f'{dz["up"]:.0f}', "__AFTER_INS__": f'{after["ins"]:,}',
+        "__DROP__": f'{100 * (dz["ins"] - after["ins"]) / dz["ins"]:.0f}',
+        "__HIT_N__": r24["soums_30pct_deaths"], "__HIT_PCT__": f'{float(r24["pct_insured_in_those_soums"]):.0f}',
+        "__HIT_NONE__": f'{100 - float(r24["pct_insured_in_those_soums"]):.0f}',
+        "__HIT_INS__": f'{int(r24["insured_hh_in_those_soums"]):,}', "__HIT_HH__": f'{int(r24["herder_hh_in_those_soums"]):,}',
+        "__EST24__": f'{float(r24["est_payout_bn_mnt_total_rate"]):.1f}', "__PAID24__": f"{PAID_2024_BN:.1f}",
+        "__EST_CUM__": f"{est_cum:.1f}", "__PAID_CUM__": f"{PAID_CUM_BN:.1f}",
+        "__EST24_W__": f'{float(r24["est_payout_bn_mnt_total_rate"]) / PAID_2024_BN * 100:.1f}',
+        "__EST_CUM_W__": f"{min(100, est_cum / max(est_cum, PAID_CUM_BN) * 100):.1f}",
+        "__PAID_CUM_W__": f"{PAID_CUM_BN / max(est_cum, PAID_CUM_BN) * 100:.1f}",
+        "__WAFFLE__": cells, "__WAFFLE_KEY__": wkey,
+        "__PAID_HH__": f"{paid_hh:,}", "__PAID_SHARE__": f'{100 * paid_hh / dz["ins"]:.0f}',
+        "__SMALL_SHARE__": f'{100 * PAYOUT_2024["up to ₮500,000"] / paid_hh:.0f}',
+        "__AVG_PAY__": f"{round(PAID_2024_BN * 1e9 / paid_hh, -3):,.0f}", "__AVG_PREM__": f'{round(dz["pph"], -3):,}',
+        "__N_INS_ROWS__": f'{count_rows("data/processed/insurance_uptake_2010_2025.csv"):,}',
+        "__PREM_RATE__": f"{prem_rate:.1f}", "__PREM_RATE_JS__": f"{prem_rate / 100:.5f}",
+    })
+    sub.update(new_findings())
+    sub["__FONT_FACES__"] = (ROOT / "scripts/vendor/fonts/fonts.css").read_text(encoding="utf-8")
     page = TEMPLATE
     for k, v in sub.items():
         page = page.replace(k, v)
@@ -244,262 +465,7 @@ def main():
     print(f"map: {len(soums)} soum shapes, winters {sub['__W0__']} to {sub['__W1__']}")
 
 
-TEMPLATE = """<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pricing Dzud Risk: open livestock and winter weather data for Mongolia</title>
-<meta name="description" content="An open, verified dataset of livestock deaths and winter weather for every soum and aimag in Mongolia, built to test whether weather-based insurance pays herders when animals die.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --frost:#e8eef1; --snow:#f7f9fa; --ink:#1c2733; --slate:#56677a; --rule:#c9d4db; --blue:#1f4e8c;
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--frost);color:var(--ink);font:400 17px/1.6 "Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
-a{color:var(--blue);text-underline-offset:2px}
-a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:2px}
-.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
-.col{max-width:40em}
-.preview{background:var(--ink);color:var(--snow);font-size:14px;padding:8px 0}
-.preview p{margin:0}
-header.wrap{padding-top:64px;padding-bottom:8px}
-.histwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
-.mn{color:var(--slate);font-size:15px;margin:0 0 28px}
-h1{font-weight:500;font-size:clamp(30px,4.6vw,56px);line-height:1.08;letter-spacing:-.02em;margin:0 0 20px;max-width:17em}
-.lede{font-size:19px;max-width:36em;margin:0}
-.hist{width:100%;height:auto;display:block;margin:40px 0 6px}
-.hist .grid{stroke:var(--rule);stroke-width:1}
-.hist .base{stroke:var(--ink);stroke-width:1.2}
-.hist .ax{font-size:13px;fill:var(--slate)}
-.hist .lab{font-size:13px;fill:var(--slate)}
-.hist .lab.strong{fill:var(--ink);font-weight:600}
-.hist rect{transform-box:fill-box;transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*14ms)}
-.hist rect:hover{filter:brightness(.85)}
-@keyframes grow{from{transform:scaleY(0)}}
-@media (prefers-reduced-motion:reduce){.hist rect{animation:none}}
-.trig{width:100%;height:auto;display:block;margin:24px 0 6px}
-.trig .grid{stroke:var(--rule)}.trig .base{stroke:var(--ink);stroke-width:1.2}
-.trig .ax{font-size:13px;fill:var(--slate)}.trig .lab{font-size:14px;fill:var(--ink);font-weight:600}
-.trig .hit{fill:#1f4e8c}.trig .miss{fill:#c2412d}.trig .fal{fill:#e3bf74}
-.key{display:flex;flex-wrap:wrap;gap:6px 20px;list-style:none;padding:0;margin:8px 0 0;font-size:14px}
-.key li{display:flex;align-items:center;gap:8px}.key i{width:16px;height:12px;border-radius:2px;display:inline-block}
-.cap{font-size:14px;color:var(--slate);max-width:52em;margin:0}
-section.wrap{padding-top:88px}
-h2{font-weight:600;font-size:26px;line-height:1.2;letter-spacing:-.01em;margin:0 0 14px}
-h3{font-weight:600;font-size:18px;margin:28px 0 6px}
-p{margin:0 0 14px}
-.mapbox{background:var(--snow);border:1px solid var(--rule);border-radius:6px;padding:20px;margin-top:24px}
-.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-bottom:12px}
-.ctl label{font-size:14px;color:var(--slate);display:flex;align-items:center;gap:10px}
-select{font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1px solid var(--rule);border-radius:4px;padding:6px 8px}
-input[type=range]{width:min(360px,60vw);accent-color:var(--blue)}
-#yr{font-size:22px;font-weight:600;min-width:4.2em;color:var(--ink)}
-.maprow{display:grid;grid-template-columns:1fr 260px;gap:20px;align-items:start}
-#m{width:100%;height:auto;display:block}
-#m path.s{stroke:var(--snow);stroke-width:.4;cursor:pointer}
-#m path.s:hover,#m path.s.on{stroke:var(--ink);stroke-width:1.4}
-#m path.a{fill:none;stroke:var(--ink);stroke-width:.8;pointer-events:none;opacity:.7}
-.lg{list-style:none;margin:0 0 18px;padding:0;font-size:14px}
-.lg li{display:flex;align-items:center;gap:8px;margin:3px 0}
-.lg i{width:16px;height:12px;display:inline-block;border-radius:2px}
-#tip{font-size:15px;border-top:1px solid var(--rule);padding-top:12px}
-#tip b{display:block;font-weight:600;margin-bottom:4px}
-#tip dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:2px 10px}
-#tip dt{color:var(--slate)}#tip dd{margin:0}
-figure{margin:24px 0 0}
-figure img{width:100%;height:auto;display:block;border:1px solid var(--rule);border-radius:6px;background:#fff}
-figcaption{font-size:14px;color:var(--slate);margin-top:8px;max-width:52em}
-table{border-collapse:collapse;width:100%;font-size:15px;margin:18px 0 10px}
-th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top}
-th{font-weight:600}
-td.n{white-space:nowrap}
-ul{padding-left:1.2em;margin:0 0 14px}li{margin:4px 0}
-footer.wrap{margin-top:96px;padding-top:28px;padding-bottom:48px;border-top:1px solid var(--rule);font-size:14px;color:var(--slate)}
-@media (max-width:820px){
-  .wrap{padding-left:18px;padding-right:18px} header.wrap{padding-top:40px} section.wrap{padding-top:64px}
-  .maprow{grid-template-columns:1fr}
-  .hist{min-width:760px}
-  td.hide,th.hide{display:none}
-}
-</style>
-</head>
-<body>
-<div class="preview"><div class="wrap"><p>Private preview. Not yet published or peer reviewed; numbers may still change.</p></div></div>
-
-<header class="wrap">
-  <p class="mn" lang="mn">Зудын эрсдэлийг үнэлэх: малчдад зориулсан нээлттэй өгөгдөл</p>
-  <h1>In the winter of __WORST_WINTER__, __WORST_PCT__% of Mongolia's adult livestock died.</h1>
-  <p class="lede">That was __WORST_DEATHS__ animals in one dzud. This project puts the official death counts for every soum next to the weather of every winter, so anyone can test a simple question: would weather-based insurance have paid herders when their animals actually died?</p>
-  <div class="histwrap">__HIST_SVG__</div>
-  <p class="cap">Adult animals that died during each winter, as a share of the herd counted at the start of the year, __FIRST_WINTER__ to __LAST_WINTER__ (__N_WINTERS__ winters). Source: National Statistics Office of Mongolia livestock census. Hover over a bar for the number of animals; on a phone, swipe the chart sideways.</p>
-</header>
-
-<main>
-<section class="wrap" id="map">
-  <div class="col">
-    <h2>Every soum, every winter since __W0__</h2>
-    <p>Each shape is a soum, Mongolia's district. Move the slider to change the winter and switch the layer to compare deaths with snow, cold and the summer before. Weather is shown against each soum's own 1991–2020 normal, so "more snow" means more than that place usually gets.</p>
-  </div>
-  <div class="mapbox">
-    <div class="ctl">
-      <label for="layer">Show
-        <select id="layer">
-          <option value="0">Share of animals that died</option>
-          <option value="3">Snow depth vs normal (Nov–Mar)</option>
-          <option value="4">Temperature vs normal (Nov–Mar)</option>
-          <option value="5">Previous summer's rain vs normal</option>
-          <option value="6">Would the trigger have paid?</option>
-        </select>
-      </label>
-      <label for="s">Winter
-        <input id="s" type="range" min="__Y0__" max="__Y1__" step="1" value="2024">
-      </label>
-      <output id="yr" for="s"></output>
-    </div>
-    <div class="maprow">
-      <svg viewBox="0 0 __MW__ __MH__" id="m" role="img" aria-label="Map of Mongolia's soums coloured by the selected layer"></svg>
-      <div>
-        <ul class="lg" id="lg"></ul>
-        <div id="tip" aria-live="polite">Hover over or tap a soum to see its numbers.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="wrap" id="two-winters">
-  <div class="col">
-    <h2>Two dzud winters, two different stories</h2>
-    <p>In 2023/24, deep snow covered much of the country and __P24__% of adult animals died (__D24__). The winter before, __P23__% died (__D23__), even though snow was close to or below normal in most soums. That winter followed a record herd of __H22__ animals, and the spring was colder than usual.</p>
-    <p>A weather trigger based on snow would likely have paid in the first winter and stayed silent in the second. That gap, between what the weather index says and what herders actually lost, is called basis risk, and measuring it is the second half of this project.</p>
-  </div>
-  <figure>
-    <img src="dzud_2022-23_vs_2023-24.png" alt="Four maps of Mongolia's soums. Top row: share of animals that died in winters 2022/23 and 2023/24. Bottom row: snow depth compared with normal in the same two winters." loading="lazy">
-    <figcaption>Top: share of adult animals that died. Bottom: winter snow depth against each soum's normal. Grey soums have no data.</figcaption>
-  </figure>
-</section>
-
-<section class="wrap" id="trigger">
-  <div class="col">
-    <h2>Would a weather trigger have paid?</h2>
-    <p>Mongolia's livestock insurance pays herders after the death counts are in, months after the winter. A weather trigger could pay sooner, but only if the weather tells you where animals will die. We tested one rule: pay a soum when winter snow is at least 4 cm deeper than normal, or when the summer before had less than 70% of its normal rain.</p>
-    <p>Across __T_DIS__ soum-winters where 6% or more of adult animals died, the rule would have paid in __T_HIT__, about __T_RATE__%. It also paid __T_FALSE__ times where no disaster happened, and it pays in about __PAYS__% of soum-winters while disasters happen in about __DISRATE__%.</p>
-  </div>
-  <div class="histwrap">__TRIG_SVG__</div>
-  <ul class="key"><li><i style="background:#1f4e8c"></i>disaster, trigger paid</li><li><i style="background:#c2412d"></i>disaster, trigger missed</li><li><i style="background:#e3bf74"></i>paid, no disaster</li></ul>
-  <div class="col">
-    <h3>What the chart shows</h3>
-    <ul>
-      <li>2023/24 was caught completely: deep snow after a dry summer. That one winter makes the rule look better than it is. On the winters not used to choose it, it caught __TEST_RATE__% of disasters; without 2023/24 that falls to under half.</li>
-      <li>2022/23 is where it fails: snow and rain were close to normal, yet 6% or more of animals died in many soums. A colder spring and a record herd are the likely suspects.</li>
-      <li>On 41 earlier winters at aimag level (1970/71 to 2010/11), which played no part in choosing the rule, it caught only __AH_RATE__% of disasters and none of the 1999/2000 dzud.</li>
-    </ul>
-    <p>These are preliminary results from one simple rule. Pick "Would the trigger have paid?" on the map above to see every soum.</p>
-
-    <h3>How early can you know?</h3>
-    <p>A warning is worth most before the animals die. We wrote three rules down in advance, each using only the weather known by a given date, and checked how many disaster soum-winters each would have flagged.</p>
-  </div>
-  <table>
-    <thead><tr><th>Known by</th><th>Rule</th><th>Disasters flagged</th><th class="hide">Without 2023/24</th></tr></thead>
-    <tbody>__EARLY_ROWS__</tbody>
-  </table>
-  <div class="col">
-    <p>Most of what weather can tell you is already known on 1 January, three months before the worst losses in spring and many months before today's insurance pays. More than half is known by 1 October, from the summer alone. Mongolian herders have a saying for this: <span lang="mn">зуд зунаас</span>, "dzud comes from summer".</p>
-    <p>The pattern has changed over time. Before 2012, dry summers were barely linked to deaths, and the big dzuds were mostly bitterly cold winters. A rule built on recent years would have missed many of them.</p>
-  </div>
-</section>
-
-<section class="wrap" id="data">
-  <div class="col">
-    <h2>What's in the dataset</h2>
-    <p>Two tables, one row per place per winter, with __N_COLS__ documented columns. Every column, unit and original Mongolian term is in the codebook.</p>
-  </div>
-  <table>
-    <thead><tr><th>File</th><th>One row is</th><th>Winters</th><th class="hide">Rows</th></tr></thead>
-    <tbody>
-      <tr><td><a href="__REPO__/blob/main/data/processed/soum_panel_with_weather_2012_2025.csv">Soum panel</a></td><td>a soum in one winter</td><td class="n">__W0__ to __W1__</td><td class="hide n">__N_SOUM_ROWS__</td></tr>
-      <tr><td><a href="__REPO__/blob/main/data/processed/aimag_panel_with_weather_1971_2025.csv">Aimag panel</a></td><td>an aimag (province) in one winter</td><td class="n">__FIRST_WINTER__ to __LAST_WINTER__</td><td class="hide n">__N_AIMAG_ROWS__</td></tr>
-      <tr><td><a href="__REPO__/blob/main/docs/codebook.csv">Codebook</a></td><td>a column, with unit, source and Mongolian term</td><td></td><td class="hide n">__N_COLS__</td></tr>
-    </tbody>
-  </table>
-  <div class="col">
-    <p>Each row has head counts, adult losses and disease deaths for horses, cattle, camels, sheep and goats, the death rate for each, and the winter's weather: temperature, snow depth, snowfall, spring conditions, the previous summer's rain, autumn soil moisture and snow density.</p>
-    <p>Download it, rebuild it or read the code on <a href="__REPO__">GitHub</a>. Data and documentation are free to reuse with credit (CC BY 4.0); code is MIT.</p>
-
-    <h3>How it was checked</h3>
-    <ul>
-      <li>National livestock totals rebuilt from the downloaded tables match the figures NSO publishes for 2021–2023.</li>
-      <li>All 218,124 values match the Mongolian-language exports downloaded separately from NSO's website.</li>
-      <li>Soum weather from the Copernicus ERA5-Land grid was compared against an independent download of the same source for 20 soums.</li>
-      <li>Each step is a saved script, so every number can be traced back to a raw file.</li>
-    </ul>
-
-    <h3>What it can't tell you</h3>
-    <ul>
-      <li>Deaths are adult animals only; young animals lost in spring are not in these tables.</li>
-      <li>Soum-level death counts exist only from 2012. Before that, the panel is by aimag.</li>
-      <li>Weather is monthly and averaged over each soum, so short cold snaps and local ice crusts are smoothed out.</li>
-      <li>The patterns here are associations. Herd size, pasture, prices and policy also shape how many animals die.</li>
-    </ul>
-    <p><a href="__REPO__/blob/main/LIMITATIONS.md">Full list of limitations</a> and <a href="__REPO__/blob/main/DECISIONS.md">every choice we made, with reasons</a>.</p>
-  </div>
-</section>
-
-<section class="wrap" id="about">
-  <div class="col">
-    <h2>About this project</h2>
-    <p>Built by Delgerbat Gantulga, a student at North Seattle College, as an independent research project. It uses only public data. The next step is the insurance audit: designing simple weather triggers and measuring how often they would have missed real losses, by region and by species.</p>
-    <p>The code was written with an AI assistant (Claude, by Anthropic); the research decisions, Mongolian-source checks and interpretation are my own. <a href="__REPO__/blob/main/AI_USE.md">How AI was used</a>.</p>
-  </div>
-</section>
-</main>
-
-<footer class="wrap">
-  <p>Sources: livestock census, National Statistics Office of Mongolia (1212.mn). Weather: ERA5-Land monthly means, Copernicus Climate Change Service, contains modified Copernicus information. Boundaries: OCHA, from NSO data, via the Humanitarian Data Exchange (CC BY-IGO). This page is generated by scripts/11_build_site.py.</p>
-</footer>
-
-<script>
-const S=__SOUMS__, A=__AIMAGS__, DS=__DEATH_STEPS__;
-const sgn=v=>(v>0?'+':'')+v;
-const LAYERS={
- 0:{b:DS,l:['under 2%','2 to 6%','6 to 15%','15 to 30%','30% or more']},
- 3:{b:[[-2,'#c9d9ea'],[0,'#eef1f4'],[3,'#cfcbe8'],[8,'#9087c4'],[1e9,'#4b2f8f']],l:['less snow (below −2 cm)','−2 to 0 cm','0 to +3 cm','+3 to +8 cm','much more snow (above +8 cm)']},
- 4:{b:[[-2,'#2166ac'],[-0.5,'#92c5de'],[0.5,'#eef1f4'],[2,'#f4a582'],[1e9,'#b2182b']],l:['much colder (below −2 °C)','colder','near normal','warmer','much warmer (above +2 °C)']},
- 6:{b:[[0.5,'#1f4e8c'],[1.5,'#c2412d'],[2.5,'#e3bf74'],[1e9,'#eef1f4']],l:['disaster, trigger paid','disaster, trigger missed','paid, no disaster','no disaster, no payment']},
- 5:{b:[[60,'#8c510a'],[85,'#d8b365'],[115,'#eef1f4'],[140,'#5ab4ac'],[1e9,'#01665e']],l:['very dry (below 60%)','dry','near normal','wet','very wet (above 140%)']}};
-const m=document.getElementById('m'),ns='http://www.w3.org/2000/svg';
-const ps=S.map(s=>{const p=document.createElementNS(ns,'path');p.setAttribute('d',s.d);p.setAttribute('class','s');m.appendChild(p);return p;});
-A.forEach(d=>{const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('class','a');m.appendChild(p);});
-const tip=document.getElementById('tip'),sl=document.getElementById('s'),ly=document.getElementById('layer');
-let sel=null;
-const wl=y=>(y-1)+'/'+String(y).slice(2);
-function show(i){
-  const y=sl.value,v=S[i].v[y];ps.forEach(p=>p.classList.remove('on'));ps[i].classList.add('on');sel=i;
-  if(!v){tip.innerHTML='<b></b>No data for this winter.';tip.querySelector('b').textContent=S[i].n;return;}
-  const d=v[0]!=null?`${v[0]}% (${v[1].toLocaleString()} of ${v[2].toLocaleString()})`:'no data';
-  tip.innerHTML=`<b></b><dl><dt>Winter</dt><dd>${wl(y)}</dd><dt>Died</dt><dd>${d}</dd>`+
-   `<dt>Snow</dt><dd>${v[3]==null?'no data':sgn(v[3])+' cm vs normal'}</dd>`+
-   `<dt>Temperature</dt><dd>${v[4]==null?'no data':sgn(v[4])+' °C vs normal'}</dd>`+
-   `<dt>Summer rain</dt><dd>${v[5]==null?'no data':v[5]+'% of normal'}</dd>`+
-   `<dt>Trigger</dt><dd>${v[6]==null?'not tested':['paid, disaster','missed a disaster','paid, no disaster','no disaster, no payment'][v[6]]}</dd></dl>`;
-  tip.querySelector('b').textContent=S[i].n;
-}
-ps.forEach((p,i)=>{p.addEventListener('mouseenter',()=>show(i));p.addEventListener('click',()=>show(i));});
-function draw(){
-  const y=sl.value,k=+ly.value,L=LAYERS[k];document.getElementById('yr').textContent=wl(y);
-  document.getElementById('lg').innerHTML=L.b.map((b,i)=>`<li><i style="background:${b[1]}"></i>${L.l[i]}</li>`).join('')+'<li><i style="background:#cfd6db"></i>no data</li>';
-  ps.forEach((p,i)=>{const v=S[i].v[y];const x=v?v[k]:null;p.style.fill=x==null?'#cfd6db':L.b.find(b=>x<b[0])[1];});
-  if(sel!=null)show(sel);
-}
-ly.onchange=draw;sl.oninput=draw;draw();
-</script>
-</body>
-</html>
-"""
+TEMPLATE = (ROOT / "scripts/site_template.html").read_text(encoding="utf-8")
 
 if __name__ == "__main__":
     main()

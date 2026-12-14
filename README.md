@@ -22,17 +22,19 @@ An open, reproducible dataset of Mongolian livestock, livestock losses and winte
 - `CITATION.cff`: how to cite this dataset
 
 ## Main files (data/processed/)
-- `soum_panel_with_weather_2012_2025.csv` - one row per soum per winter (341 soums x 14 winters): livestock by species, adult losses, disease deaths, death rates, winter weather, analysis flags
-- `aimag_panel_with_weather_1971_2025.csv` - one row per aimag per year (22 x 55), same columns
+- `soum_panel_with_weather_2012_2025.csv` - one row per soum per winter (341 soums x 14 winters): livestock by species, adult losses, disease deaths, death rates, winter weather, previous-summer pasture greenness (NDVI), analysis flags
+- `aimag_panel_with_weather_1971_2025.csv` - one row per aimag per year (22 x 55), same columns (NDVI from winter 2000/01)
 - `places.csv` - every place with NSO code, English and Mongolian names, notes
 - `crosswalk_nso_to_map.csv` - NSO soum codes linked to the OCHA/NSO map shapes
 - `grid_cells_to_soum.csv` - which weather grid cells were averaged for each soum
 - `weather_monthly_1970_2025.csv` - month-by-month weather for every soum and aimag (temperature, snow depth, rain, snowfall, soil moisture), used for the early-trigger tests
+- `ndvi_soum_summer_2000_2025.csv` - summer pasture greenness (MODIS NDVI) for every soum and summer, 2000-2025 (D45, D48)
+- `insurance_uptake_2010_2025.csv` - insured households, animals and premiums by soum and year (D36)
 - `docs/codebook.csv` - every column explained, with units, sources and NSO's Mongolian terms
 
 ## Rebuilding everything
-Data: 02 (NSO download) -> 03 (panels) -> 04 (crosswalk) -> 06b, 06d (weather download; needs a free Copernicus account) -> 07, 07b (weather summaries; need xarray, netCDF4, run on the Mac) -> 08 (codebook) -> 09 (first look). 02b and 06c are verification checks; 05 draws the draft map.
-Insurance analysis (Phase 3): 10 (basis-risk engine, example triggers) -> 12, 12b (by species; herd-size check) -> 13 (trigger search, D24) -> 14 (audit of the chosen trigger, D25-D26) -> 15, 15b (early triggers, D27) -> 16 (why older years differ, D28) -> 17 (robustness, D29).
+Data: 02 (NSO download) -> 03 (panels) -> 04 (crosswalk) -> 06b, 06d (weather download; needs a free Copernicus account) -> 07, 07b (weather summaries; need xarray, netCDF4, run on the Mac) -> 23 (NDVI download, hours; D45) -> 07c (adds NDVI to the panels, D48) -> 08 (codebook) -> 09 (first look). 02b and 06c are verification checks; 05 draws the draft map.
+Insurance analysis (Phase 3): 10 (basis-risk engine, example triggers) -> 12, 12b (by species; herd-size check) -> 13 (trigger search, D24) -> 14 (audit of the chosen trigger, D25-D26) -> 15, 15b (early triggers, D27) -> 16 (why older years differ, D28) -> 17 (robustness, D29) -> 19 (herd pressure) -> 20 (real insurance record, D36) -> 21 (5% threshold replay, D42) -> 22 (who insures, D44) -> 24 (NDVI as cause and trigger, D46) -> 25 (second rain source for summer 2023, D49) -> 26 (NASA POWER rain for every soum, rule re-run, D51).
 Website: 11 builds `site/index.html` from the results. Checks: `python3 scripts/18_audit.py` prints PASS / WARN / FAIL for the whole dataset.
 One command does it all: `pip install -r requirements.txt`, then `python scripts/run_all.py` (add `--download` to re-download the raw data).
 
@@ -46,6 +48,8 @@ One command does it all: `pip install -r requirements.txt`, then `python scripts
 - Livestock: National Statistics Office of Mongolia (Source: National Statistics Office of Mongolia), CC BY 4.0
 - Weather: ERA5-Land monthly means, Copernicus Climate Data Store, CC BY 4.0
 - Boundaries: OCHA COD-AB Mongolia v01 (source: NSO), CC BY-IGO
+- Pasture greenness: NASA MODIS MOD13Q1 v061 via the ORNL DAAC web service (doi:10.3334/ORNLDAAC/1600)
+- Rain cross-check: NASA Langley Research Center POWER Project (PRECTOTCORR)
 
 ## Place notes
 - **Khatgal** (Khuvsgul) is a village inside **Alag-Erdene** soum. Its livestock is counted in Alag-Erdene's numbers. NSO's separate Khatgal entry is always zero and is not mapped.

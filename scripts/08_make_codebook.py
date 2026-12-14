@@ -16,7 +16,8 @@ SP = {"total": ("all five species", "Бүгд"), "horse": ("horse", "Адуу"),
       "sheep": ("sheep", "Хонь"), "goat": ("goat", "Ямаа")}
 FILES = ["places.csv", "crosswalk_nso_to_map.csv", "grid_cells_to_soum.csv",
          "soum_panel_with_weather_2012_2025.csv", "aimag_panel_with_weather_1971_2025.csv",
-         "weather_monthly_1970_2025.csv"]
+         "weather_monthly_1970_2025.csv", "insurance_uptake_2010_2025.csv",
+         "ndvi_soum_summer_2000_2025.csv"]
 # column: (description, unit, source, Mongolian term, notes)
 D = {
     "month": ("calendar month of the weather values (YYYY-MM)", "", "ERA5-Land", "", "weather_monthly file only"),
@@ -72,6 +73,25 @@ D = {
     "latitude": ("Latitude of the grid cell centre", "degrees", "ERA5-Land grid", "", ""),
     "longitude": ("Longitude of the grid cell centre", "degrees", "ERA5-Land grid", "", ""),
     "method": ("Inside the soum, or nearest cell for a soum smaller than one cell", "", "derived (D11)", "", ""),
+    # insurance_uptake_2010_2025.csv (scripts/20_insurance_uptake.py, D36)
+    "policy_year": ("Year the insurance was bought (January-June)", "year", "NSO DT_NSO_0700_007V2", "Он", "insurance file only"),
+    "covers_winter": ("Winter the policy covers: policy year Y covers winter Y/Y+1", "", "derived (D36)", "", "insurance file only"),
+    "panel_year": ("Row year in the livestock panels that this policy year matches (policy_year + 1)", "year", "derived (D36)", "", "insurance file only"),
+    "insured_households": ("Households with index-based livestock insurance", "households", "NSO DT_NSO_0700_007V2", "Даатгалд хамрагдсан өрх", "Can include livestock-owning households that are not herder households (L21)"),
+    "insured_animals": ("Livestock insured", "head", "NSO DT_NSO_0700_007V2", "Даатгуулсан малын тоо", ""),
+    "premium_thousand_mnt": ("Premiums paid", "thousand MNT", "NSO DT_NSO_0700_007V2", "Хураамжийн орлого", "NSO unit as published"),
+    "premium_million_mnt": ("premium_thousand_mnt / 1000", "million MNT", "derived", "", ""),
+    "herder_households": ("Herder households", "households", "NSO DT_NSO_1001_027V1", "Малчин өрхийн тоо", "NSO unit: thousand households; converted to households"),
+    "uptake_pct": ("insured_households / herder_households x 100", "percent", "derived (D36)", "", "Above 100 in 14 soum-years (L21)"),
+    "premium_per_household_mnt": ("premium_thousand_mnt x 1000 / insured_households", "MNT", "derived (D36)", "", ""),
+    # NDVI (scripts/23_download_ndvi.py, 07c_merge_ndvi.py; D45, D46, D48)
+    "s_prev_summer_ndvi": ("Pasture greenness (NDVI) in the summer before the winter: mean of four 16-day images, mid-July to end of August of year Y-1, over a 10 x 10 km box at one point per soum (aimag panel: mean of its soums). 0 = bare, about 0.5+ = lush", "NDVI (unitless, -1 to 1)", "NASA MODIS MOD13Q1 v061 via ORNL DAAC web service (doi:10.3334/ORNLDAAC/1600)", "", "From summer 2000 only; one box per soum (L24)"),
+    "s_prev_summer_ndvi_pct_normal": ("s_prev_summer_ndvi as % of the unit's 2000-2024 average (low = brown summer)", "percent", "derived (D48)", "", "Normal is 2000-2024, not 1991-2020 like the weather columns (MODIS starts in 2000)"),
+    "summer_year": ("Year of the summer (July-August)", "year", "", "", "NDVI file only"),
+    "ndvi_summer_mean": ("Mean NDVI of the summer's 16-day images (mid-July to end of August)", "NDVI (unitless)", "NASA MODIS MOD13Q1 v061 via ORNL DAAC", "", "NDVI file only"),
+    "ndvi_images": ("Number of 16-day images averaged (4 expected; at least 3 required)", "count", "derived", "", "NDVI file only"),
+    "ndvi_normal_2000_2024": ("The soum's average ndvi_summer_mean over summers 2000-2024", "NDVI (unitless)", "derived", "", "NDVI file only"),
+    "ndvi_pct_normal": ("ndvi_summer_mean / ndvi_normal_2000_2024 x 100", "percent", "derived", "", "NDVI file only"),
 }
 for k, (en, mn) in SP.items():
     D[f"{k}_head_start"] = (f"Number of {en} at the end of year Y-1 (start of the winter)", "head",

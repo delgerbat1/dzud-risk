@@ -15,7 +15,7 @@
 ## Phase 1: Livestock panel (Dec 2026 break)
 - [x] Test whether the NSO PxWeb API works (yes, 2026-11-20; scripts/01_test_download.py)
 - [x] Download counts (021V1), losses (029V1), disease deaths (013V3) - soum/aimag, all years (2026-11-20)
-- [ ] Search for soum-level losses before 2012 (old NSO database, aimag yearbooks)
+- [x] Search for soum-level losses before 2012 - not public (D43); leads: aimag NSO sites, NSO data request, National Reinsurance
 - [ ] Find herder household table
 - [x] English + Mongolian names for all places (data/processed/places.csv)
 - [x] Build soum panel 2012-2025 and aimag panel 1971-2025 (scripts/03_build_panels.py)
@@ -40,8 +40,13 @@
 
 ## Website
 - [x] First version built privately: `python3 scripts/11_build_site.py` (D21)
+- [x] Redesign for a general audience: tilted map, play button, plain wording (D31)
+- [x] English / Mongolian toggle (D32)
+- [x] 3D ger opening, chapters, dots map, personal details removed (D33)
+- [ ] Delgerbat: decide whether CITATION.cff / .zenodo.json keep your name (needed for a DOI)
 - [ ] Delgerbat: check the Mongolian subtitle and the "About" wording (it speaks in your voice)
-- [ ] December: publish `site/` on GitHub Pages after the repo goes public (Pages only serves root or docs/ directly, so we will use a small Actions workflow; set up together)
+- [x] Publishing files ready: .github/workflows/pages.yml (manual), .zenodo.json, docs/PUBLISH_CHECKLIST.md
+- [ ] December: follow docs/PUBLISH_CHECKLIST.md
 - [ ] Later: add basis-risk map and charts once Phase 3 triggers are final
 
 ## Phase 3: species (D22)
@@ -54,7 +59,8 @@
 - [x] Check why the rules work worse before 2012 (D28: summer-rain link only since 2012; older dzuds were cold winters)
 - [x] Full audit + robustness (D29, 18_audit.py: 0 fail)
 - [ ] Delgerbat (optional): ask NSO about the 1993 and end-2011-2013 inconsistencies (L20)
-- [ ] Test the D28 explanations: herd size, pre-1990 fodder reserves, early rain data quality
+- [x] Test D28 explanation (a) herd size (D30: supportive, not conclusive)
+- [ ] Test D28 explanations (b) pre-1990 fodder reserves and (c) early rain data quality
 - [x] Add basis-risk results to the website
 - [ ] Delgerbat: read the introduction of Jensen, Barrett & Mude (2016) and the gogo.mn "зуд зунаас" article
 
@@ -65,10 +71,33 @@
 - [x] First pass on insurance scheme sources (docs/insurance_scheme_notes.md)
 - [ ] Delgerbat: check the Mongolian sources in docs/insurance_scheme_notes.md (translations, numbers, UNVERIFIED items)
 - [x] First test of April-May (D16): little effect at soum level; cold spring may matter
-- [ ] Phase 3: add pasture condition (MODIS NDVI) and herd size relative to pasture as candidate explanations
+- [x] Phase 3: add pasture condition (MODIS NDVI, D46) and herd size relative to pasture (D30) as candidate explanations
 - [x] Extra monthly ERA5-Land: soil moisture + snow density 1970-2025 (D17)
 - [ ] (Postponed, D18) Daily ERA5-Land for 2022/23 and 2023/24, Nov-May (scripts/06e): only if Phase 3 needs it
 - [x] Basis-risk engine with example triggers (scripts/10_basis_risk.py, D20)
 - [x] requirements.txt and scripts/run_all.py (one command rebuilds everything)
 - [ ] Delgerbat: design the final 3-4 weather triggers (Phase 3) and a fair rule for choosing thresholds
 - [ ] Species-level analysis (sheep/goats vs cattle/horses/camels)
+
+## Insurance record (2026-12-10)
+- [x] Official insurance uptake by soum, 2010-2025 (NSO API), with checks against published figures (D36)
+- [x] Payout reality check: law's formula on our data vs ₮16.8bn paid in 2024 (D36)
+- [x] Website chapter "How it has worked", map tab "Families insured", premium in calculator (D37)
+- [ ] Delgerbat: read the new Mongolian text in chapter 06 and the map tab
+- [ ] Later: ask National Reinsurance whether payouts by soum and year can be shared (would allow a soum-by-soum check)
+
+## Extra analyses (Dec 2026)
+- [x] 5% vs 6% threshold replay (scripts/21_threshold_5pct.py, D42)
+- [x] Uptake patterns (scripts/22_uptake_patterns.py, D44)
+- [x] NDVI download + test scripts, pilot on 2 soums (scripts/23, 24; D45)
+- [x] Full NDVI download (2026-12-12; 339 soums x 26 summers)
+- [x] NDVI test: adds little as a trigger; useful as context (D46)
+- [x] NDVI columns in both panels + codebook (07c, D48)
+- [ ] Optional: ask NSO / National Reinsurance for soum mortality 2006-2011 (D43)
+- [x] 5% result, uptake and NDVI findings on the website (D50)
+- [ ] Delgerbat: read the new Mongolian text (chapters 04, 06, 07, map tab, footer) - D50
+- [ ] When NASA MODIS answers again: move Davst and Khankh NDVI points off the lakes and re-download (D48)
+- [ ] Ask NAMEM/IRIMHE for summer 2023 station rainfall to settle the ERA5-Land conflict (D49)
+- [ ] Research note: report the 58% vs 66% sensitivity whenever the 2023/24 result is used (D49)
+- [x] Rain robustness: NASA POWER for every soum; rule re-run (scripts/26, D51)
+- [ ] Station rain data (NOAA GHCN-Daily Mongolian stations or NAMEM) to settle ERA5-Land vs POWER drift (D49, D51)

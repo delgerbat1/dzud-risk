@@ -198,3 +198,157 @@ Bug found and fixed: the aimag panel has no is_ulaanbaatar column, so scripts 14
 New automatic audit (18_audit.py): 17 pass, 5 warn, 0 fail. All warnings are explained (NSO rounding and NSO-internal inconsistencies, L20; two soum-winters with mean snow above 80 cm in high mountains, plausible).
 Robustness of the chosen rule (caught / false-payout share): main 65.6% / 71.3%; without rounded years 2011/12-2013/14 67.1% / 68.1%; without very-low-death flags 65.6% / 70.8%; non-disease deaths only 66.7% / 71.7% (disease deaths are 2.7% of adult losses). Leave one winter out: 51.7% (without 2023/24) to 72.6% (without 2022/23).
 Reading: the result does not depend on our data-cleaning choices; it depends on WHICH winters happen. Report the leave-one-winter-out range alongside every headline number.
+
+## D30 (2026-11-29): Herd pressure - do bigger herds make dry summers deadlier? (scripts/19_herd_pressure.py)
+Measure: herd at the start of winter in sheep units (UNVERIFIED factors: horse 7, cattle 6, camel 5, sheep 1, goat 0.9) divided by the place's own average (1991-2020 for aimags; 2012-2025 for soums). Results are the same with cattle = 5 and with plain head counts.
+- National herd: about 50 million sheep units in the 1970s-80s, 82 million in the 2010s, 117 million in the 2020s.
+- Soum level 2012-2025: the death-rate link with summer rain is -0.49 where herds were above their usual size, -0.21 where below. Median deaths after a dry summer (< 70% rain): 5.1% vs 1.2%. Without 2023/24: 3.5% vs 1.0%; without both 2022/23 and 2023/24: 2.8% vs 1.0%.
+- Aimag level: same direction in 1990/91-2010/11 (14.1% vs 2.7% after dry summers, few cases) and 2011/12-2024/25 (7.6% vs 3.9%); not in the collective era (herd sizes then were planned and smaller than the 1991-2020 reference, so the measure means something different).
+- Caveat: within single winters, soums with bigger-than-usual herds died more after a dry summer in only 6 of 10 winters (yes in 2022/23: 6.0% vs 2.2%; 2023/24: 8.0% vs 5.2%). Part of the pooled link is that herds and dzud losses both grew over the same years.
+Reading: supports D28 explanation (a), herd pressure makes dry summers matter more, but does not prove it. It also offers a candidate for the 2022/23 failure of weather-only triggers: a record herd. Suggests testing a trigger that adds "herd above usual" (known from the December census) as a non-weather input, while noting it would reward herd growth (moral hazard).
+
+## D31 (2026-12-08): Website redesign for a general audience (scripts/site_template.html)
+Layout moved out of 11_build_site.py into scripts/site_template.html; numbers still come only from the script.
+Changes: plain-language wording; "What is a dzud" three-step explanation (dry summer, hard winter, spring losses; ACAPS notes most losses come in March-May); top navigation; bigger map tilted back slightly (CSS perspective, with a "Flat view" button), "Play winters" button, pointer tooltip, Ulaanbaatar marker; the old orange four-map picture replaced by four small maps drawn from the same data and colours; basis risk defined in plain words. Checked in a headless browser at desktop and phone widths: no script errors; buttons, map clicks and tilt work.
+D31 update (same day, Delgerbat's feedback): tilt removed ("doesn't feel good"); "district" replaced by "soum" everywhere (21 aimags, 330 soums, as in Mongolian government releases). Added: smooth colour transitions between winters, hover and selection outlines drawn as a separate layer, custom tooltips on both charts, styled slider and Play/Pause button, solid sticky top bar, favicon. Mongolian text revised after reading Mongolian news and official releases (ikon.mn, gogo.mn): subtitle "Зудын эрсдэл ба малын даатгал: сумын түвшний нээлттэй мэдээллийн сан"; step terms "ган, зуншлага муу", "цас зузаан, хүйтэн", "хаваржилт хүндрэх"; dzud types цагаан, хар, төмөр зуд; the saying «зуд зунаас». Delgerbat to confirm the Mongolian reads naturally.
+
+## D32 (2026-12-08): English / Mongolian toggle on the website (Delgerbat's choice)
+Every text on the page has a Mongolian version stored next to the English in scripts/site_template.html (data-mn attributes), so both can be edited side by side. Map tooltips and the details box use Mongolian soum and aimag names (from places.csv), Mongolian winter format ("2023-2024 оны өвөл"), and Mongolian legends. The choice is remembered per visitor (browser storage, used only for this setting); a link ending in #mn opens the Mongolian version.
+Register follows Mongolian news and official releases: "том малын зүй бус хорогдол" style terms, "олон жилийн дундаж" for "usual", "малын индексжүүлсэн даатгал" for the existing scheme. "Суурь эрсдэл" for basis risk is UNVERIFIED as the standard Mongolian term; Delgerbat to check.
+
+## D33 (2026-12-08): Story-style website with a 3D opening; personal details removed (Delgerbat's request)
+- Personal details removed from the website: no name, college or GitHub username. The About section is gone; the footer keeps a neutral AI-use note. Download links now point to copies of the tables inside site/data/, not to the GitHub repository. (CITATION.cff, .zenodo.json, LICENSE.md, AI_USE.md and DECISIONS.md still carry the author's name, which a DOI record needs; Delgerbat to decide before publishing.)
+- Inspired by the chapter structure of neverjustabuilding.org (techniques only, no copied design): numbered chapters 01-06; a full-screen opening that turns night into day as you scroll.
+- 3D opening (scripts/site_ger.js, three.js 0.187 stored in scripts/vendor/three, MIT licence): a ger with a warm door light and chimney smoke, a wooden corral with 24 sheep, falling snow, rounded ridges and a dusk sky. Data link: as the reader scrolls, 6 of 24 sheep fade (round(24 x 23.4%)), the share of adult livestock that died in 2009/10. Pauses when off screen; respects reduced motion.
+- Map "Dots" view: one dot per 5,000 adult animals that died, placed at random inside the soum (fixed random seed so dots do not jump between visits).
+- Preview needs a local web server because browsers block 3D modules from a double-clicked file: `cd site && python3 -m http.server 8000`, then open http://localhost:8000.
+
+## D34 (2026-12-08): Insurance explained on the site; clearer opening (Delgerbat's feedback)
+- Chapter 05 now explains today's index-based livestock insurance in five steps (insure by species; June census; threshold per soum and species; payout = (death rate - threshold) x insured value, with a worked example; paid September-October), plus key facts (started 2006, all aimags from 2010; threshold long 6%, 5% proposed; 11-18% of herder households covered; largest payout 16.8 billion MNT in 2024). Sources in docs/insurance_scheme_notes.md.
+- Opening made easier to follow: three steps (title; "A herder family's winter camp" with on-scene labels for the ger and the corral; then the losses). Sheep that die now lie down and turn grey instead of disappearing, and the corral label counts them ("6 of 24 sheep died").
+
+## D35 (2026-12-09): Second website redesign (replaces the D31 layout)
+**What:** Rebuilt the public page around one idea per screen: a stylized 3D night-to-day opening (a ger and a corral of 24 sheep, where the share that die matches the real 2009/10 national death rate, 23.4%), short chapters with "Read more" folds, a map with simple tabs and winter chips, a payout calculator for today's index insurance, and a timeline for early triggers. English/Mongolian toggle. No personal information on the page.
+**Why:** User feedback said the earlier version had too much text, looked like a report, had confusing charts and map, and a 3D scene that looked cheap. A general reader needs one number and one picture at a time; the full method stays in the repo and the research note.
+**Defend it:** Every number on the page is still generated from the data by scripts/11_build_site.py, never typed by hand. The 24-sheep corral is an illustration of a percentage, not data about a real family.
+**Debug pass:** Tested in a real browser (3D, labels, map Play, calculator, language switch). Fixed one swapped English/Mongolian label above the headline.
+**Second pass (same day):** (1) The camera now rises from a low view of the camp to a higher view looking down into the corral, so the reader can see the sheep lie down; phones get their own framing with the corral centred. (2) Sheep now have legs, so "standing" vs "lying dead" reads at a glance; dead sheep fold their legs, drop their heads and turn grey, turned side-on to the viewer. (3) Each sheep falls exactly when the on-page counter ticks up, so picture and number agree (6 of 24 = 23.4%, rounded). (4) On phones, the two wide charts now open at the most recent winters, so 2000/01, 2009/10 and 2023/24 are visible without swiping, with a hint to slide for earlier years. (5) Labels in the scene hide instead of being cut off at the screen edge. (6) Fixed the corral label drawing in the wrong place for visitors who turn off animations.
+
+## D36 (2026-12-10): Real insurance uptake data, and a check that our data reproduces real payouts
+**What:** Added scripts/20_insurance_uptake.py. It downloads two official NSO tables (insured households, insured animals and premiums by soum, 2010-2025: DT_NSO_0700_007V2; herder households by soum: DT_NSO_1001_027V1), keeps the raw downloads in data/raw/nso/, and builds data/processed/insurance_uptake_2010_2025.csv.
+**Timing choice:** a policy bought in year Y covers winter Y/Y+1 and is paid in autumn Y+1, so policy year Y is joined to panel year Y+1. Evidence: 22,033 households paid in 2024 = 62% of the 35,703 insured in policy year 2023, exactly the share reported (mass.mn).
+**Verification:** the NSO table matches every independent figure found: 2012 (about 16,000 policies, CDKN), 2015 (10,317, Mongolian Re), 2020 (28,526 households and ₮3,478m, NSO report), 2023 premiums (₮4,965m, parliament study), 2024 premium per household (₮174,023, parliament study). Herder households are published in thousands; converted.
+**Reality check:** applying the law's formula (insured value × (soum death rate − 6%)) to our soum death rates gives ₮16.0bn for 2023/24 vs ₮16.8bn actually paid (−5%), and about ₮27.3bn summed over 2014/15-2023/24 vs ₮26.1bn reported paid since 2014 (+5%). This supports both our mortality panel and our reading of how the scheme pays.
+**Findings to use (association, not cause):** uptake 4-20% of herder households a year (2010-2025). In the 36 soums where 30%+ of animals died in 2023/24, only 25.9% of herder households were insured. Insured households fell 39-54% from policy year 2023 to 2024 in every group of soums, most in the hardest-hit ones; since soums with few deaths also fell sharply, something nationwide must also have changed (not explained by our data).
+**Defend it:** every number comes from the saved script and raw files; published figures are used only as checks.
+
+## D37 (2026-12-10): Website chapter "How it has worked" (real insurance record)
+**What:** New chapter 06 between today's insurance and weather insurance (later chapters renumbered 07-09):
+- Headline and stats generated from the data: share of herder households without insurance in soums where 30%+ died in 2023/24 (74%); uptake range across 2010-2025 (4-20%); insured households for the dzud winter (35,703) and the drop the next winter (−40%).
+- Bar chart of insured households by the winter the policy covered (policy year Y = winter Y/Y+1, D36).
+- 100-square chart of what the 35,703 insured households got in 2024 (largest-remainder rounding so it adds to exactly 100).
+- "Our check": the law's formula on our data vs what was paid (2023/24 and all winters since the 2014 law).
+- New map tab "Families insured" (share of herder households insured for each winter, by soum), and insured counts in every soum tooltip.
+- Calculator now shows the premium for the example (3.3% of ₮10 million, the 2023 national average rate: national premiums / national insured value, parliament study lawforum 4624 Table 1). "Weather rule" replaces the tab name "Would insurance pay?", which was ambiguous now that real insurance is on the page.
+- Insurance uptake table added to the downloads.
+**Why:** Delgerbat asked for the insurance to be explained more, with real data on how it has worked. The most useful facts for a general reader are who is covered and what people actually received.
+**Defend it:** All numbers come from 11_build_site.py reading the outputs of 20_insurance_uptake.py; the only hand-entered figures are the published payout totals and payout-size groups, each with its source in the script. 18_audit.py now checks the insurance data (5 checks).
+
+## D38 (2026-12-10): Smooth ending to the opening scene
+**What:** Replaced the "dawn" band (pale scene, hard edge, dark navy, then light) with one scroll-driven move. In the last part of the opening (scroll progress 0.84-0.99) a wash of snow-light rises from the bottom and dissolves the scene into the page colour; chapter 01 slides up into the opening (main overlaps the last 40vh, 34vh on phones) so its text rises in with the mist; the top bar turns light as the page colour takes over; once fully covered the 3D scene stops drawing and its layers are hidden (removes a 1-pixel seam). The opening is a little longer (360vh, 320vh on phones) so the deaths and the ending each get room. The soft glow under the ger is now computed pixel by pixel instead of drawn on a canvas, which showed coloured speckles in Safari.
+**Why:** Delgerbat asked for this transition to be a smooth, high-quality animation. One continuous, reader-controlled move reads as more polished than a separate colour band, and it never leaves a blank screen.
+**Checked:** frame-by-frame at 2560×1290 and 390×844; no seam at any scroll position after the opening; scrolling back up restores the scene and the dark bar; no page errors.
+
+## D39 (2026-12-10): Foreground snow that continues past the 3D scene
+**What:** A light canvas layer of soft snowflakes (45-150 depending on screen size) falls over the opening, keeps falling through the mist, and fades out over the last 140 px above the chapter 01 label. Flakes are white over the dark scene and turn blue-grey over the pale mist so they stay visible; nearer flakes move more with scrolling (depth); slow gusts move them sideways. The layer stops drawing once chapter 01 reaches the top of the screen, when the tab is hidden, and is off entirely for visitors who turn off animations.
+**Why:** Delgerbat asked for snow to carry the dark 3D section down to just above chapter 01, tying the opening to the rest of the page.
+
+## D40 (2026-12-10): Slower, heavier opening
+**What:** The opening is longer (520vh, 440vh on phones; about 3,600 px of scrolling on a laptop), so each moment needs about 40% more scrolling. The story (headlines, labels, camera, falling sheep, counter) now follows the scroll with a gentle lag (time constant about 0.4 s) instead of jumping, so a fast flick glides; the mist and top bar still follow the real scroll so chapter 01 always rises with the mist. Headlines fade in more slowly (1.3-1.6 s) with a slight soft-focus blur. Native scrolling is not taken over. Reduced-motion visitors get no lag and no blur.
+**Why:** Delgerbat felt the opening was too fast and easy to scroll past.
+
+## D41 (2026-12-10): Full review and fixes (docs/REVIEW_2026-12-10.md)
+Fixed: a wrong hand-typed number ("<50%" -> 52% across the other 13 winters, now generated); the weather headline no longer overclaims; causal wording replaced ("lines up with"); the death-rate definition now says "lost during the year, any cause"; basis risk explained as soum-level; "our check" shows the species estimate (₮14.9bn) and is worded as supportive, not proof; text contrast meets WCAG AA (grey #647382); Golos Text served locally (no Google request); map tabs keyboard-accessible; noscript note; codebook covers the insurance table (160 columns) and runs after it in run_all.py; unused image moved out of site/; unused GitHub constant removed. Open items and study weaknesses are listed in the review file.
+
+## D42 (2026-12-12): What the 2026 threshold cut (6% -> 5%) would have meant in past winters (scripts/21_threshold_5pct.py)
+Method: replay winters 2011/12-2024/25 with the law's formula (payout = insured value x (death rate - threshold), by species), holding who was insured and their premiums exactly as they were. Same method as the D36 reality check; the 6% results match script 20 exactly (2023/24: ₮14.89bn by species).
+- All 14 winters: estimated payouts ₮26.2bn at 6% vs ₮28.7bn at 5% (+9%); premiums collected ₮38.1bn; payouts/premiums 0.69 -> 0.75.
+- Without 2023/24: ₮11.3bn -> ₮12.9bn (+14%). The cut matters relatively more in ordinary bad winters than in a catastrophe.
+- Soum-winters with any species above the threshold (all soums): 943 at 6% vs 1,120 at 5% (+177). Counting only species with 1,000+ head (to avoid rounding noise in tiny herds): 878 vs 1,046.
+- 2023/24: ₮14.9bn -> ₮15.8bn; payouts already exceeded premiums 3x.
+Reading: the cut pays more soums small amounts; over these years it would have cost about ₮2.5bn more in total (about ₮180m a year), and it pushes the average loss ratio from 0.69 to 0.75. Whether premiums were raised to match is not public (L22).
+
+## D43 (2026-12-12): Soum panel stays 2012-2025; pre-2012 soum deaths not found
+D6 already explains the 2012 start: NSO table DT_NSO_1001_029V1 has soum-level adult losses only from 2012 (cells ".." before), not a crosswalk problem. A new search (English and Mongolian, 2026-12-12) found no public soum-level loss table for 2000-2011. Losses cannot be rebuilt from head counts (births, slaughter and sales are unknown).
+Leads for later (UNVERIFIED): aimag NSO branch websites post older files (e.g. tuv.nso.mn has livestock counts 1960-2013 by soum in PDF); a direct data request to NSO; the IBLI pilot (2006-) used soum mortality, so National Reinsurance or World Bank project files may hold 2006-2011 soum rates.
+Decision: do not extend now. 2009/10 stays at aimag level.
+
+## D44 (2026-12-12): Who insures, and what happens after a bad winter (scripts/22_uptake_patterns.py) - association only
+A. Across 329 soums (mean share of herder households insured, policy years 2012-2023; median 14.1%):
+- bigger herds per household -> more insurance (rho +0.30); median uptake 10.6% in the smallest-herd quarter vs 16.3% in the largest.
+- soums that usually lose more animals insure slightly LESS (rho -0.13), the opposite of what risk-based demand would predict.
+- more goats -> more insurance (rho +0.24) (goats and herd size overlap; not separated).
+- Distance to the aimag centre was in the plan but is not in our data; not tested.
+B. Next policy year after a winter, by soum death rate (median change in insured households, and vs the national change that year):
+- under 6%: -2.7% (-4.3 vs national); 6-15%: +8.7% (+2.2); 15-30%: -10.6% (-1.4); 30%+: -52.8% (-19.6).
+- After 30%+ winters herder households barely changed (median -0.5%) while the insured share fell 14.2 points, so the drop is not just families leaving herding.
+- 30%+ winters are few outside 2023/24 (8 soum-winters, -40.7% vs national) - small sample.
+Reading: moderate losses (which bring small payouts) go with slightly MORE insurance next year; catastrophic losses go with much less. Possible reasons (not tested): no money left for premiums, fewer animals to insure, payouts that felt too small or too late (October of the next year), distrust. Confounders: aid programmes, prices, herd loss.
+
+## D45 (2026-12-12): Pasture greenness (MODIS NDVI) - source and method (scripts/23_download_ndvi.py, 24_ndvi_trigger.py)
+Source: NASA ORNL DAAC MODIS/VIIRS Land Product Subsets web service (no account; doi:10.3334/ORNLDAAC/1600), product MOD13Q1 v061, 250 m, 16-day composites. Reachable from the Mac (tested 2026-12-12).
+Method: one point per soum (the weather grid cell nearest the middle of the soum's cells), a 10 x 10 km box, the four composites from mid-July to end of August each year 2000-2025; box average; % of the soum's own 2000-2024 average. Summer Y-1 linked to winter (Y-1)/Y.
+Quality: the separate pixel-reliability band is NOT downloaded (it doubles the time); MOD13Q1 already keeps each pixel's best-quality day in each 16-day window, and fill values are dropped. A pilot with the reliability band (outputs/_unused/ndvi_pilot_with_qa_2026-12-12.csv) had every pixel usable in summer.
+Pre-set test (fixed before seeing results): NDVI < 90% of normal, alone and added to the D25 rule; disaster = death rate >= 6%; reported with and without 2023/24.
+Status: pipeline tested on 2 soums only (numbers are not results). Full download (~8,600 requests) on the Mac; first try with 10 parallel requests overloaded the server (502/503), so 4 parallel requests, longer waits, and busy soum-years are skipped and retried on the next run (about 3-5 hours, resumable).
+
+## D46 (2026-12-12): NDVI results (scripts/24_ndvi_trigger.py) - association only
+Download complete 2026-12-12: 339 soums x 26 summers (2000-2025), 4 images each, no duplicates; 330 soums match the analysis panel (4,612 soum-winters). Plausibility: the three brownest national summers are 2002, 2007 and 2017, known drought years.
+- Death rate vs previous summer greenness: rho -0.27; vs previous summer rain: -0.35. Greenness and rain overlap (rho +0.57).
+- Greenness adds a little beyond rain: where rain was normal (>= 70%), brown summers (< 90% NDVI) were followed by disasters in 11.4% of soum-winters (median deaths 1.49%) vs 6.7% (0.80%) after green summers.
+- Rules (disaster = death rate >= 6%): chosen rule 65.6% caught / 71.3% false / pays 28.9% of soum-winters; NDVI alone 33.6% / 72.2% / 15.3%; chosen OR NDVI 70.5% / 74.5% / 35.1%. Without 2023/24: 51.7% -> 58.7% caught, false 78.6% -> 81.1%.
+- The 284 extra payouts NDVI adds catch 29 disasters (10.2%), LOWER than the 12.7% disaster rate in all soum-winters: the additions are no better than paying at random.
+- 2022/23 (the winter the rule missed most): 60 -> 70 of 139 caught; most still missed.
+- 2023/24 followed a GREEN summer (median 107% of normal): a snow dzud, not a pasture dzud. 2017/18 followed the brownest summer (92%); NDVI helps most there (46 -> 55 of 65).
+Decision: keep the D25 rule unchanged. Report NDVI as a confounder/context variable and as evidence that dzuds differ in cause (drought-driven vs snow-driven), not as a trigger.
+
+## D47 (2026-12-12): Website visual refresh ("more premium")
+What: Spectral (serif, SIL OFL, self-hosted; its cyrillic-ext set has Mongolian Ө/Ү, checked) for headlines, chapter statements and big numbers; Golos Text stays for body, charts and controls. Ink taken from the opening's night sky (#14213a); slightly cooler page; hairline-framed panels instead of shadow cards; map layers as underlined text tabs instead of pills; stats set as light serif figures on a hairline (rows on phones); frosted top bar. The 3D opening, data, charts and all text are unchanged.
+Why: Delgerbat asked for a more premium feel. One sans-serif did every job, so findings and controls looked the same; card shadows and pills read as a generic web kit.
+How: one commented "premium layer" block at the end of the stylesheet in scripts/site_template.html, fonts in scripts/vendor/fonts. Previous template kept at outputs/_unused/site_template_before_premium_2026-12-12.html to undo.
+Update (same day): Spectral dropped at Delgerbat's request ("too fancy"); headlines and numbers are back in Golos Text (weight 500). Kept: night-sky ink, cooler page, hairline frames, underlined map tabs, ledger-style stats, frosted top bar. Spectral files moved to outputs/_unused/spectral_fonts/.
+
+## D48 (2026-12-12): NDVI added to the panels; two lake soums left blank; D46 corrections
+What: scripts/07c_merge_ndvi.py (runs after 07/07b) turns the NDVI download into data/processed/ndvi_soum_summer_2000_2025.csv and adds two columns to both panels: s_prev_summer_ndvi and s_prev_summer_ndvi_pct_normal (summer Y-1 -> panel year Y, like s_prev_summer_rain_*). Aimag values = simple mean of the aimag's soums, from winter 2000/01. Normal = 2000-2024 (MODIS starts in 2000), unlike the 1991-2020 weather normal.
+The panels are read and written as text, so every existing cell is unchanged (checked: byte-identical apart from the two new columns). A first version used pandas defaults and turned "200" into "200.0" in columns with blanks; caught by the site build and fixed the same day before anything was published.
+Water check: in Davst (Uvs, 18510) and Khankh (Khuvsgul, 26746) more than half of the images had >10% no-data pixels: the 10 x 10 km box sits largely on Uvs Lake / Lake Khuvsgul, so NDVI measured water (values from -0.02, "% of normal" from -12 to 286). Their NDVI is left blank (28 soum-winters). Gobi soums with low NDVI (normal 0.07-0.10) are real desert and kept. To do when NASA's server answers: move these two points to the nearest all-land cell and re-download.
+Corrections to D46: (1) brownest national summers measured per soum-summer are 2002 (0.306) and 2007 (0.313), then 2001, 2004 and 2017 almost tied (0.332-0.335); D46's "2002, 2007 and 2017" came from an average over images. (2) Script 24 now keeps all 4,612 analysis soum-winters (NDVI rule never fires where NDVI is blank), so its chosen-rule numbers equal D26 exactly; extra payouts from NDVI: 276, of which 10.5% disasters (D46: 284, 10.2%). Conclusions unchanged.
+
+## D49 (2026-12-12): Summer 2023 rainfall - our sources disagree (scripts/25_rain_crosscheck_power.py)
+Finding: ERA5-Land says June-August 2023 was the driest summer in its record (national mean 92 mm vs 176 mm normal; median soum 50% of normal; 98% of soums under 70%). The raw Copernicus file shows the same (final data, expver 0001), so it is not a processing error on our side. But:
+- MODIS NDVI: summer 2023 greenness 107% of normal (median soum); brown only in the west and south.
+- NASA POWER (independent rainfall, MERRA-2 corrected with GPCP; 55 sample soums, every 6th analysis soum): median 108% of normal; only 9 of 55 under 70% (ERA5-Land: 53 of 55). Dry in the west (Khovd 64%, Govi-Altai 64%), very wet in the centre (Tuv 179%).
+- Mongolia's meteorology institute (IRIMHE summer 2023 review, EASCOF Nov 2023): warm and dry in the west and south.
+- Ulaanbaatar had record July 2023 rain and floods (RFA, IFRC).
+- Open-Meteo ERA5 (same model family, 22 western soums): 63% of other years - agrees with ERA5-Land, but those soums are in the west and the source is not independent.
+Reading: three independent sources say summer 2023 was dry only in the west/south; ERA5-Land says dry everywhere. ERA5-Land 2023 summer rain is probably too dry in the centre and east. UNVERIFIED without station data (NAMEM).
+What changes: in 2023/24 the D25 rule paid 327 of 330 soums, mostly because of the rain part. Deep snow alone caught 126 of 168 disaster soums. If summer 2023 rain is treated as unknown, the rule catches 58.4% of disasters (all winters) instead of 65.6% (outputs/ndvi_summary.csv). The "catches snowy dzuds" message holds; "2023/24 followed a dry summer" does not hold nationally.
+Decision: keep ERA5-Land as the single weather source (consistent across 1970-2025, D9/D14) and report this conflict and the 58% figure everywhere the 2023/24 result is used (website chapters 04 and 07, research note). The website caption for 2023/24 no longer says "after a dry summer".
+To do: ask NAMEM/IRIMHE for 2023 station rainfall; consider ERA5-Land vs station validation for other years.
+
+## D50 (2026-12-12): Website - new findings added
+- Map: "Summer greenness" layer (previous summer NDVI, % of normal; brown < 85 ... green > 115) and in the soum details; "Two dzuds" maps gain a greenness button.
+- Chapter 06: "Who insures, and who stops" (D44) and "The 2026 change: paying from 5%" (D42).
+- Chapter 07: "Not every dzud starts in summer" (D46/D48) and the summer-2023 rain check (D49) inside "The rule we tested".
+- All numbers are placeholders filled by scripts/11_build_site.py from outputs/threshold_5pct_vs_6pct_totals.csv, uptake_by_herd_quarter.csv, uptake_after_bad_winters.csv, ndvi_summary.csv, rain_crosscheck_2023.csv. Mongolian text written by Claude: Delgerbat to check.
+- Footer credits NASA MODIS (ORNL DAAC) and NASA POWER. Previous build script and template kept in outputs/_unused/ (*_before_findings_2026-12-12).
+
+## D51 (2026-12-14): Rain-source robustness - NASA POWER for every soum (scripts/26_power_rain_all_soums.py)
+What: NASA POWER monthly rain (PRECTOTCORR, 1991-2025) for all 330 analysis soums (one point each, the NDVI point); summer rain as % of each soum's 1991-2020 normal; D25 rule re-run with POWER rain.
+Findings:
+- The two sources drift apart over time: median soum, POWER minus ERA5-Land, -15 points (1991-2000), -3 (2001-2010), +19 (2011-2020), +29 (2021-2025); 2023 +55 (an outlier on top of the drift). One or both records carries a long-term artefact; we cannot tell which without station data (UNVERIFIED).
+- Within each summer they agree on WHICH soums were drier (rank correlation 0.44-0.92; 0.84 in summer 2023), but not on the national level in 2023.
+- A plain swap (POWER rain, same 70% line) catches 48.1% of disasters: unfair, because POWER's recent summers are almost never below 70% of its own normal in any year.
+- Fair comparison: POWER dry line re-set to 84%, which flags the same share of soum-winters (16.0%) as ERA5-Land's 70% outside 2023/24. Caught: 59.1% all winters (ERA5-Land 65.6%); 49.0% without 2023/24 (ERA5-Land 51.7%); false-payout share 72.2% (71.3%).
+- Deaths line up better with ERA5-Land rain (Spearman -0.35) than with POWER rain (-0.24).
+Decision: ERA5-Land stays the main source (consistent 1970-2025, finer grid, stronger link with deaths). Report the weather-rule result as a RANGE: catches about 50-66% of disasters depending on rain source and on 2023/24, with about 7 in 10 payouts false. The conclusion (a weather rule cannot replace the mortality index; useful as an early flag) is unchanged. Website rain-check note now shows the POWER numbers.

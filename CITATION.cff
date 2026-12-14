@@ -17,6 +17,7 @@ keywords:
 abstract: >-
   Soum-level (2012-2025) and aimag-level (1971-2025) panel of Mongolian livestock
   counts, adult losses and disease deaths from the National Statistics Office of
-  Mongolia, merged with winter weather from ERA5-Land averaged over each unit's area.
-  Built to test whether weather-based insurance triggers would have paid herders when
-  livestock died. Code rebuilds everything from raw sources.
+  Mongolia, merged with winter and summer weather from ERA5-Land averaged over each
+  unit's area, summer pasture greenness (NASA MODIS NDVI) and official insurance
+  uptake by soum. Built to test whether weather-based insurance triggers would have
+  paid herders when livestock died. Code rebuilds everything from raw sources.

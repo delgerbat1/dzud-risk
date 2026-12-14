@@ -12,6 +12,8 @@ Checks:
   - monthly weather file covers every place for every month 1970-2025
   - crosswalk: how many soums are on the map
   - species columns add up to the total
+  - NDVI (pasture greenness): every analysis soum-winter has it, values plausible, known drought summers are brown
+  - 5% threshold replay at 6% matches the insurance reality check
 Only built-in Python.
 """
 import csv
@@ -131,6 +133,71 @@ def main():
     cw = read("crosswalk_nso_to_map.csv")
     mapped = sum(1 for r in cw if r["map_pcode"])
     check("crosswalk: soums on the map", mapped >= len(cw) - 3, f"{mapped} of {len(cw)} NSO soums mapped (unmapped are documented villages, D8)")
+
+    # insurance uptake (20_insurance_uptake.py, D36)
+    ipath = P / "insurance_uptake_2010_2025.csv"
+    if ipath.exists():
+        ins = read("insurance_uptake_2010_2025.csv")
+        nat = {int(r["policy_year"]): r for r in ins if r["level"] == "national"}
+        pub = {2015: 10317, 2020: 28526, 2023: 35703}
+        gaps = {y: abs(float(nat[y]["insured_households"]) - v) / v * 100 for y, v in pub.items()}
+        check("insurance: national insured households match published figures", max(gaps.values()) < 0.5,
+              ", ".join(f"{y}: {g:.2f}%" for y, g in gaps.items()))
+        ups = [float(r["uptake_pct"]) for r in nat.values()]
+        check("insurance: national uptake between 0 and 30%", all(0 < u < 30 for u in ups), f"{min(ups):.1f}% to {max(ups):.1f}%")
+        hhs = [float(r["herder_households"]) for r in nat.values()]
+        check("insurance: herder households in households, not thousands", all(100000 < h < 300000 for h in hhs),
+              f"{min(hhs):,.0f} to {max(hhs):,.0f}")
+        over = [r for r in ins if r["level"] == "soum" and r["uptake_pct"] and float(r["uptake_pct"]) > 100]
+        check("KNOWN: soum-years with more insured than herder households (L21)", not over,
+              f"{len(over)} soum-years (non-herder livestock owners can insure)", warn_only=True)
+        agg = defaultdict(float)
+        for r in ins:
+            if r["level"] == "aimag" and r["insured_households"]:
+                agg[r["policy_year"]] += float(r["insured_households"])
+        gap = max(abs(agg[str(y)] - float(r["insured_households"])) for y, r in nat.items())
+        check("KNOWN NSO ISSUE: aimags add up to national insured households (L21)", gap < 0.5,
+              f"largest gap {gap:.0f} households", warn_only=True)
+    else:
+        check("insurance uptake file exists", False, "run 20_insurance_uptake.py", warn_only=True)
+    rpath = ROOT / "outputs" / "insurance_reality_check.csv"
+    if rpath.exists():
+        with open(rpath, encoding="utf-8") as fh:
+            r24 = next(r for r in csv.DictReader(fh) if r["panel_year"] == "2024")
+        est, paid = float(r24["est_payout_bn_mnt_total_rate"]), float(r24["actual_payout_bn_mnt"])
+        check("insurance: law's formula on our data reproduces the 2024 payout within 15%", abs(est - paid) / paid < 0.15,
+              f"estimate {est:.1f} bn vs paid {paid:.1f} bn MNT")
+
+    # NDVI (D45, D46, D48)
+    soum = read("soum_panel_with_weather_2012_2025.csv")
+    if soum and "s_prev_summer_ndvi_pct_normal" in soum[0]:
+        ina = [r for r in soum if r["in_analysis"] == "1" and r["is_ulaanbaatar"] == "0"]
+        missing = {r["code"] for r in ina if f(r["s_prev_summer_ndvi_pct_normal"]) is None}
+        check("NDVI: every analysis soum-winter has greenness, except lake-box soums (D48)", missing <= {"18510", "26746"},
+              f"soums without NDVI: {sorted(missing) or 'none'}")
+        nd = [f(r["s_prev_summer_ndvi"]) for r in soum if f(r["s_prev_summer_ndvi"]) is not None]
+        check("NDVI: values between -0.2 and 1", all(-0.2 <= v <= 1 for v in nd), f"{min(nd):.3f} to {max(nd):.3f}")
+        pc = [f(r["s_prev_summer_ndvi_pct_normal"]) for r in soum if f(r["s_prev_summer_ndvi_pct_normal"]) is not None]
+        odd = [v for v in pc if not 20 <= v <= 250]
+        check("NDVI: % of normal between 20 and 250", not odd, f"{len(odd)} of {len(pc)} outside")
+        raw = read("ndvi_soum_summer_2000_2025.csv")
+        by = defaultdict(list)
+        for r in raw:
+            by[r["summer_year"]].append(float(r["ndvi_summer_mean"]))
+        nat = {y: sum(v) / len(v) for y, v in by.items()}
+        brown = sorted(nat, key=nat.get)[:3]
+        check("NDVI: brownest national summers include known droughts (2002, 2007)",
+              {"2002", "2007"} <= set(brown), f"brownest: {', '.join(sorted(brown))}")
+    else:
+        check("NDVI in soum panel", False, "run 23_download_ndvi.py and 07c_merge_ndvi.py", warn_only=True)
+    tpath = ROOT / "outputs" / "threshold_5pct_vs_6pct.csv"
+    if tpath.exists() and rpath.exists():
+        with open(tpath, encoding="utf-8") as fh:
+            t = {r["panel_year"]: float(r["payout_bn_mnt_6pct"]) for r in csv.DictReader(fh)}
+        with open(rpath, encoding="utf-8") as fh:
+            q = {r["panel_year"]: float(r["est_payout_bn_mnt_by_species"]) for r in csv.DictReader(fh)}
+        gap = max(abs(t[y] - q[y]) for y in t)
+        check("5% replay: its 6% payouts equal the insurance reality check (by species)", gap < 0.011, f"largest gap {gap:.2f} bn MNT")
 
     print(f"\n{results.count('PASS')} pass, {results.count('WARN')} warn, {results.count('FAIL')} fail")
     sys.exit(1 if "FAIL" in results else 0)

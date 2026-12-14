@@ -1,0 +1,15 @@
+# December publishing checklist (do in this order)
+
+Before (one sitting, about 1 hour):
+- [ ] `python3 scripts/18_audit.py` shows 0 FAIL
+- [ ] Re-read README, LIMITATIONS, AI_USE, LICENSE; check the Mongolian subtitle and "About" text on the site
+- [ ] Search the repo for anything private (no internship data, no API keys): ~/.cdsapirc is NOT in the repo; data/raw/era5land is ignored
+- [ ] Commit and sync
+
+1. Make the repo public: GitHub > dzud-risk > Settings > General > Danger Zone > Change visibility > Public.
+2. Website: Settings > Pages > Source: GitHub Actions. Then Actions > "Publish website" > Run workflow. The site appears at https://delgerbat1.github.io/dzud-risk/ (check it opens; the map and links work).
+3. Zenodo DOI: log in at zenodo.org with GitHub > Account > GitHub > switch dzud-risk ON. Then on GitHub: Releases > Draft a new release > tag v1.0.0 > title "v1.0.0: first public dataset" > Publish. Zenodo reads .zenodo.json and creates a DOI within minutes.
+4. Put the DOI badge in README and the DOI in CITATION.cff (I will do this with you).
+5. Update the site footer with the DOI and rebuild (scripts/11_build_site.py), commit, run the website workflow again.
+
+Note: Zenodo records are permanent. Anything in v1.0.0 stays public forever, so do step "Before" carefully.

@@ -1,0 +1,28 @@
+{
+  "title": "Pricing Dzud Risk: an open soum-level dataset of Mongolian livestock losses and winter weather, with an index-insurance basis-risk audit",
+  "upload_type": "dataset",
+  "description": "<p>Soum-level (2011/12-2024/25) and aimag-level (1970/71-2024/25) panels of Mongolian livestock counts, adult losses and disease deaths from the National Statistics Office of Mongolia (NSO), merged with winter and summer weather from ERA5-Land (Copernicus) averaged over each unit's area, summer pasture greenness (NASA MODIS NDVI, from 2000), and official records of index-based livestock insurance uptake by soum (2010-2025). Includes month-by-month weather for every soum and aimag, the scripts that rebuild everything from raw sources, a codebook with NSO's Mongolian terms, an automatic audit, and an analysis of whether simple weather-based insurance triggers would have paid when livestock died (basis risk), with a rain-source robustness check against NASA POWER. Preliminary research by an undergraduate; see LIMITATIONS.md and DECISIONS.md.</p>",
+  "creators": [
+    {
+      "name": "Gantulga, Delgerbat",
+      "affiliation": "North Seattle College"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "ERA5-Land",
+    "MODIS",
+    "Mongolia",
+    "NASA POWER",
+    "NDVI",
+    "basis risk",
+    "climate risk",
+    "dzud",
+    "herder households",
+    "index insurance",
+    "livestock mortality",
+    "pastoralism"
+  ],
+  "language": "eng",
+  "notes": "Livestock and insurance data: National Statistics Office of Mongolia (1212.mn). Weather: contains modified Copernicus Climate Change Service information (ERA5-Land). Pasture greenness: NASA MODIS MOD13Q1 v061 via ORNL DAAC (doi:10.3334/ORNLDAAC/1600). Rain cross-check: NASA Langley Research Center POWER Project. Boundaries: OCHA / NSO via HDX (CC BY-IGO). Code: MIT licence."
+}

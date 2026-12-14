@@ -33,3 +33,42 @@ Older winters look "colder than normal" partly because the climate has warmed. E
 - 1993: NSO's 22 aimag totals add up to 1.9% less than NSO's national total. Our panel follows the aimag figures.
 - Species do not add up to the total beyond rounding in 8 aimag-years, notably Khuvsgul 1981 (6.4%) and code 343 in 2010 (2.8%). Left as published; flagged here.
 We report these rather than "fixing" NSO's numbers, because we cannot know which figure is correct.
+
+## L21: Insurance reality check is an approximation
+- Insured value per soum is estimated from premiums using one national premium rate (3.33%, 2023). Real rates differ by soum and species (about 0.75%-8.6%, parliament study lawforum 5487, Table 1.2).
+- Uses a 6% threshold everywhere; the government sets thresholds per soum and species.
+- The insured species mix per soum is not public; we split by herd mix in sheep units (UNVERIFIED factors).
+- The law pays on the June half-year census death rate per species; our panel uses the official year-end adult losses. These are close but not identical.
+- Actual payouts are public only as national totals (2024: ₮16.8bn; cumulative ₮26.1bn), not by soum or year, so the check is national, not soum by soum.
+- Insured households counts a household once per year; one household can insure several species.
+- The NSO "insured households" count can include livestock-owning households that are not herder households, so in 14 of 5,424 soum-years (mostly aimag-centre soums such as Ölgii) more households are insured than there are herder households. Shown as is; the map puts them in the top colour band.
+- Inside the NSO insurance table, aimag totals differ from the national total by up to 62 households in 2016-2019 and the Ulaanbaatar districts by up to 33. Too small to matter; flagged by 18_audit.py.
+- The 2024 payout-size groups (13,017 / 3,983 / 4,805 / 228 households) come from National Reinsurance as reported in the news, not from a data table; the households not paid are worked out as NSO insured households (policy year 2023) minus those paid. The result, 62% paid, matches the share reported.
+
+## L22: The 5% threshold test holds premiums and uptake fixed
+- It answers "what would the same policies have paid", not a forecast. With a lower threshold the premium rate may rise (not public) and more or fewer herders may buy insurance.
+- It inherits every simplification in L21 (one national premium rate, 6% -> 5% applied everywhere, herd mix as a stand-in for insured species mix).
+
+## L23: Uptake patterns are associations across soums
+- Herd size, goat share and usual death rate overlap; we do not separate them.
+- Distance to the aimag centre, income, roads and phone coverage are not in our data.
+- After-winter changes compare policy years; we do not know the month a policy was bought, so "after the payout" vs "after the losses" cannot be told apart.
+- The 30%+ group outside 2023/24 is 8 soum-winters.
+
+## L24: NDVI is one 10 x 10 km box per soum, summer only, from 2000
+- Many soums are over 10,000 km2; one box can miss the pastures used in winter.
+- MODIS starts in 2000: fine for the soum panel (summers 2011-2024), but the aimag history before 2000 has no NDVI.
+- No pixel-reliability screening (D45); summer cloud and snow are rare, but not zero.
+- NDVI measures greenness, not how much grass is left in autumn (grazing after August is not seen) or hay stocks.
+- Two soums (Davst-Uvs, Khankh-Khuvsgul) have no NDVI: their box sits on a lake (D48).
+- The NDVI normal is 2000-2024, not 1991-2020 like the weather columns.
+
+## L25: ERA5-Land summer 2023 rain conflicts with other sources (D49)
+- ERA5-Land: driest summer on record almost everywhere (median soum 50% of normal). NASA POWER (108%), MODIS NDVI (107%) and IRIMHE's summer review say dry only in the west and south.
+- The 2023/24 weather-rule result leans on the rain part: without it the rule catches 58% of disasters over all winters, not 66%.
+- Reanalysis rain can be wrong in single years; we have no public station data to settle it (UNVERIFIED).
+
+## L26: Rain sources disagree on long-term trends (D51)
+- NASA POWER and ERA5-Land drift apart by about 45 points between the 1990s and the 2020s (median soum summer rain, % of normal). Any "trend in summer drought" claim from either source alone is unsafe.
+- POWER is one ~50 km grid point per soum; ERA5-Land is ~9 km averaged over the soum.
+- Weather-rule results should be quoted as a range (about 50-66% of disasters caught), not one number.
