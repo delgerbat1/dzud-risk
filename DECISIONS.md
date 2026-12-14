@@ -366,3 +366,9 @@ Layout:
 Checked: laptop 1440 and 1280 px, phone 390 px; no script errors; no sideways scrolling. Previous versions in outputs/_unused/*_before_polish_2026-12-14.
 
 Update (same day): the AI-assistance sentence is removed from the Mongolian footer at Delgerbat's request; the English footer and AI_USE.md keep it.
+
+## D53 (2026-12-14): "Polar night" redesign and smooth scrolling (Delgerbat's choice of three directions)
+Look: the whole page continues the opening's night sky: page #0f1a2c, cards #14223a, text #e8edf3, secondary #b3bfcf / #8c9bb0, lines #22324a. Deaths in warm amber (#e0915a), insurance / "caught" in ice blue (#7fb2e5), false alarms sand (#d9b26a), missed red (#ee7a5e). The opening's closing mist now fades the scene into navy instead of white, so there is no jump from night scene to light page.
+Maps and charts: ramps rebuilt for a dark page so that worse values glow brighter (deaths: dim slate -> amber -> pale gold; insured share: dim -> ice blue -> near white; diverging layers have a neutral close to the card colour). Same breaks and legends as before; only colours changed. Death-rate ramp in scripts/11_build_site.py (DEATH_STEPS) and map layers in the page script.
+Scrolling: Lenis 1.3.30 (MIT, darkroom.engineering, served from site/vendor/lenis with its licence) gives mouse-wheel and trackpad scrolling a short glide; phones keep their own touch scrolling; off for "reduce motion". In-page links measure their target when clicked and glide there (checked: every menu link lands exactly 64 px below the top). The story easing in the opening was shortened (0.4 s -> 0.2 s) while Lenis runs, so the two do not add up to a sluggish feel.
+Checked: laptop and phone screenshots of every chapter, map layers, Mongolian; no script errors; no sideways scrolling. Previous light version: outputs/_unused/*_before_dark_2026-12-14.

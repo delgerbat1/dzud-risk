@@ -50,6 +50,7 @@ One command does it all: `pip install -r requirements.txt`, then `python scripts
 - Boundaries: OCHA COD-AB Mongolia v01 (source: NSO), CC BY-IGO
 - Pasture greenness: NASA MODIS MOD13Q1 v061 via the ORNL DAAC web service (doi:10.3334/ORNLDAAC/1600)
 - Rain cross-check: NASA Langley Research Center POWER Project (PRECTOTCORR)
+- Website code libraries: three.js (MIT) for the 3D opening, Lenis (MIT) for smooth scrolling; licences in site/vendor
 
 ## Place notes
 - **Khatgal** (Khuvsgul) is a village inside **Alag-Erdene** soum. Its livestock is counted in Alag-Erdene's numbers. NSO's separate Khatgal entry is always zero and is not mapped.

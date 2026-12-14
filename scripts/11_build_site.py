@@ -28,7 +28,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 
 # Same death-rate colour steps as the map (upper limit in %, colour).
-DEATH_STEPS = [(2, "#f3e3cf"), (6, "#e9b67f"), (15, "#d4772f"), (30, "#a8461a"), (1e9, "#5e2410")]
+# Dark "polar night" page (D53): worse winters glow brighter, from dim slate to warm amber.
+DEATH_STEPS = [(2, "#34435f"), (6, "#66525a"), (15, "#a65e3c"), (30, "#e08a45"), (1e9, "#ffc47e")]
 
 # Load the shape tools from 05_draft_map.py so the map is drawn the same way.
 _spec = importlib.util.spec_from_file_location("draftmap", ROOT / "scripts/05_draft_map.py")
@@ -339,6 +340,9 @@ def main():
     for f in ("three.module.js", "three.core.js", "LICENSE"):
         shutil.copy(ROOT / "scripts/vendor/three" / f, SITE / "vendor/three" / f)
     shutil.copy(ROOT / "scripts/site_ger.js", SITE / "ger.js")
+    (SITE / "vendor/lenis").mkdir(parents=True, exist_ok=True)          # smooth scrolling (MIT), D53
+    for f in ("lenis.min.js", "LICENSE"):
+        shutil.copy(ROOT / "scripts/vendor/lenis" / f, SITE / "vendor/lenis" / f)
     (SITE / "fonts").mkdir(exist_ok=True)
     for f in (ROOT / "scripts/vendor/fonts").glob("*"):
         if f.suffix in (".woff2", ".txt"):
