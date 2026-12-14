@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{if(localStorage.getItem('dzud-theme')==='light')document.documentElement.dataset.theme='light';}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pricing Dzud Risk: livestock deaths and winter weather in Mongolia</title>
 <meta name="description" content="Where and when livestock died in Mongolia's winter disasters, what the weather did, and whether weather-based insurance would have paid herders.">
@@ -71,7 +72,7 @@ main{position:relative;z-index:4;margin-top:-40vh}
 #snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
 .stage.covered #ger,.stage.covered .shade,.stage.covered .tag{visibility:hidden}
 .mist{position:absolute;inset:-2px 0 -4px;z-index:3;pointer-events:none;--m:0;
-  background:linear-gradient(0deg,var(--page) calc(var(--m) * 150% - 50%),rgba(15,26,44,.82) calc(var(--m) * 150% - 22%),rgba(15,26,44,0) calc(var(--m) * 150%))}
+  background:linear-gradient(0deg,var(--page) calc(var(--m) * 150% - 50%),rgba(var(--mistc),.82) calc(var(--m) * 150% - 22%),rgba(var(--mistc),0) calc(var(--m) * 150%))}
 
 /* chapters: one idea per screen */
 .panel{padding:120px 0 40px}
@@ -321,7 +322,15 @@ footer.wrap::before{content:"";position:absolute;top:0;left:40px;right:40px;heig
    The whole page continues the opening's night sky. Light text on deep navy; deaths in warm amber, insurance and
    "caught" in ice blue. Map ramps: worse values glow brighter. Earlier light version: outputs/_unused/*_before_dark_2026-12-14 */
 :root{--page:#0f1a2c;--paper:#14223a;--ink:#e8edf3;--slate:#b3bfcf;--mute:#8c9bb0;--rule:#22324a;
-  --blue:#7fb2e5;--rust:#e0915a;--red:#ee7a5e;--sand:#d9b26a;--nodata:#1a273d;color-scheme:dark}
+  --blue:#7fb2e5;--rust:#e0915a;--red:#ee7a5e;--sand:#d9b26a;--nodata:#1a273d;color-scheme:dark;
+  --mistc:15,26,44;--dot:#ffba6e;--dotbase:#24334c;
+  --d0:#34435f;--d1:#66525a;--d2:#a65e3c;--d3:#e08a45;--d4:#ffc47e;
+  --l3-0:#2f5478;--l3-1:#2e3d57;--l3-2:#4b4580;--l3-3:#7d6cc2;--l3-4:#c0adf5;
+  --l4-0:#6ab0ee;--l4-1:#33618f;--l4-2:#2e3d57;--l4-3:#94503d;--l4-4:#ee7a5e;
+  --l5-0:#e09a4f;--l5-1:#8c6b46;--l5-2:#2e3d57;--l5-3:#2f7d74;--l5-4:#62cdbb;
+  --l10-0:#e09a4f;--l10-1:#8c6b46;--l10-2:#2e3d57;--l10-3:#4f7d3b;--l10-4:#95d66f;
+  --l7-0:#22354f;--l7-1:#2f5583;--l7-2:#4a80c0;--l7-3:#7fb2e5;--l7-4:#d2e6fb;
+  --l6-0:#7fb2e5;--l6-1:#ee7a5e;--l6-2:#d9b26a;--l6-3:#2e3d57;}
 ::selection{background:rgba(127,178,229,.32)}
 .bar,.bar.dark{background:rgba(15,26,44,.78);-webkit-backdrop-filter:saturate(1.3) blur(14px);backdrop-filter:saturate(1.3) blur(14px);border-bottom-color:rgba(232,237,243,.07)}
 .bar b,.bar.dark b{color:var(--ink)}.bar nav a,.bar.dark nav a{color:var(--mute)}.bar nav a:hover,.bar.dark nav a:hover{color:var(--ink)}
@@ -352,13 +361,58 @@ noscript p{color:#1b2a38}
 html.lenis,html.lenis body{height:auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}
 .lenis:not(.lenis-autoToggle).lenis-stopped{overflow:clip}
+/* ---- light theme (2026-12-14, D54): the earlier snow-light look, chosen with the sun/moon switch ---- */
+html[data-theme=light]{--page:#f3f6f8;--paper:#fbfcfd;--ink:#14213a;--slate:#55647a;--mute:#69788a;--rule:#d8e0e7;
+  --blue:#1f4e8c;--rust:#a8461a;--red:#c2412d;--sand:#e3bf74;--nodata:#d9dfe4;color-scheme:light;
+  --mistc:243,246,248;--dot:#7e260e;--dotbase:#e8edf1;
+  --d0:#f3e3cf;--d1:#e9b67f;--d2:#d4772f;--d3:#a8461a;--d4:#5e2410;
+  --l3-0:#c9d9ea;--l3-1:#eef1f4;--l3-2:#cfcbe8;--l3-3:#9087c4;--l3-4:#4b2f8f;
+  --l4-0:#2166ac;--l4-1:#92c5de;--l4-2:#eef1f4;--l4-3:#f4a582;--l4-4:#b2182b;
+  --l5-0:#8c510a;--l5-1:#d8b365;--l5-2:#eef1f4;--l5-3:#5ab4ac;--l5-4:#01665e;
+  --l10-0:#8c510a;--l10-1:#d8b365;--l10-2:#eef1f4;--l10-3:#a6d96a;--l10-4:#1a9641;
+  --l7-0:#e3ebf5;--l7-1:#b5cbe6;--l7-2:#729dd1;--l7-3:#2f64a8;--l7-4:#15365f;
+  --l6-0:#1f4e8c;--l6-1:#c2412d;--l6-2:#e3bf74;--l6-3:#eef1f4}
+html[data-theme=light] ::selection{background:#cfdcec}
+html[data-theme=light] .bar{background:rgba(243,246,248,.8);border-bottom-color:rgba(20,33,58,.08)}
+html[data-theme=light] .bar b{color:var(--ink)}html[data-theme=light] .bar nav a{color:var(--slate)}html[data-theme=light] .bar nav a:hover{color:var(--ink)}
+html[data-theme=light] .bar.dark{background:rgba(14,26,43,.92);-webkit-backdrop-filter:none;backdrop-filter:none;border-color:rgba(255,255,255,.06)}
+html[data-theme=light] .bar.dark b{color:#f4f6f9}html[data-theme=light] .bar.dark nav a{color:#9fb0c3}html[data-theme=light] .bar.dark nav a:hover{color:#fff}
+html[data-theme=light] .lang,html[data-theme=light] .switch,html[data-theme=light] .playbtn,html[data-theme=light] .thr button{background:#fff;border-color:var(--rule)}
+html[data-theme=light] .lang button{color:var(--slate)}
+html[data-theme=light] .lang button[aria-pressed=true],html[data-theme=light] .switch button[aria-pressed=true],html[data-theme=light] .thr button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+html[data-theme=light] .bar.dark .lang{background:transparent;border-color:rgba(255,255,255,.16)}
+html[data-theme=light] .bar.dark .lang button{color:#9fb0c3}
+html[data-theme=light] .bar.dark .lang button[aria-pressed=true]{background:#f4f6f9;border-color:#f4f6f9;color:#0e1a2b}
+html[data-theme=light] .bar.dark .themebtn{color:#f4f6f9;border-color:rgba(255,255,255,.16)}
+html[data-theme=light] .chip:hover{background:#e9eef2}html[data-theme=light] .chip[aria-pressed=true]{background:#e2e8ee}
+html[data-theme=light] #m path.s{stroke:#fff;stroke-width:.4}
+html[data-theme=light] #m path.a,html[data-theme=light] .pair path.a{stroke:#3c4c5b}
+html[data-theme=light] #m .ub circle{stroke:#fff}html[data-theme=light] #m .ub text{stroke:rgba(255,255,255,.92)}
+html[data-theme=light] .pair path{stroke:#fff}
+html[data-theme=light] .lg i{box-shadow:inset 0 0 0 1px rgba(27,42,56,.08)}
+html[data-theme=light] #tip{background:var(--paper);border-color:var(--rule);box-shadow:0 12px 32px rgba(20,33,58,.12)}
+html[data-theme=light] .card:hover{border-color:#9fb0c2}
+html[data-theme=light] input[type=range]::-webkit-slider-thumb{background:#fff;box-shadow:0 1px 4px rgba(27,42,56,.25)}
+html[data-theme=light] input[type=range]::-moz-range-thumb{background:#fff}
+html[data-theme=light] .upt .u{fill:#a9c0dd}
+html[data-theme=light] .none{background:#d3dae1}html[data-theme=light] .p1{background:#c7d7ea}html[data-theme=light] .p2{background:#8fb0d8}html[data-theme=light] .p3{background:#3f72b5}html[data-theme=light] .p4{background:#15365f}
+html[data-theme=light] .cb .v{color:#fff}
+html[data-theme=light] .cb.est .fill{background:repeating-linear-gradient(135deg,#d6e1ef 0 6px,#c3d3e8 6px 12px)}
+/* the switch */
+.themebtn{width:30px;height:30px;padding:0;border-radius:999px;border:1px solid var(--rule);background:transparent;color:var(--ink);display:inline-grid;place-items:center;transition:border-color .2s,color .2s}
+.themebtn:hover{border-color:var(--mute)}
+.themebtn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;grid-area:1/1}
+.themebtn .moon{display:none}html[data-theme=light] .themebtn .sun{display:none}html[data-theme=light] .themebtn .moon{display:block}
+.right{gap:16px}
+/* colours glide when the theme changes (only during the switch) */
+html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:background-color .45s ease,color .45s ease,border-color .45s ease,fill .45s ease,stroke .45s ease,box-shadow .45s ease!important}
 </style>
 </head>
 <body>
 <div class="bar dark"><div class="wrap">
   <b data-mn="Зудын эрсдэл">Pricing Dzud Risk</b>
   <span class="right"><nav aria-label="Sections"><a href="#dzud" data-mn="Зуд">Dzud</a><a href="#map" data-mn="Газрын зураг">Map</a><a href="#insurance" data-mn="Даатгал">Insurance</a><a href="#data" data-mn="Өгөгдөл">Data</a></nav>
-  <span class="lang" role="group" aria-label="Language"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-mn" aria-pressed="false" lang="mn">МОН</button></span></span>
+  <span class="lang" role="group" aria-label="Language"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-mn" aria-pressed="false" lang="mn">МОН</button></span><button type="button" id="theme" class="themebtn" aria-label="Switch to light mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg></button></span>
 </div></div>
 
 <section class="hero" id="top" aria-label="Opening">
@@ -635,17 +689,17 @@ if(window.Lenis&&!matchMedia('(prefers-reduced-motion: reduce)').matches){try{wi
 const S=__SOUMS__, A=__AIMAGS__, DS=__DEATH_STEPS__, NAT=__NAT__, MW=__MW__;
 let LANG='en';
 const T=(en,mn)=>LANG==='mn'?mn:en;
-const NODATA='#1a273d', ns='http://www.w3.org/2000/svg';
+const NODATA='var(--nodata)', ns='http://www.w3.org/2000/svg';
 const num=v=>(v<0?'−':v>0?'+':'')+Math.abs(v).toLocaleString('en-US',{maximumFractionDigits:1});
 const pct=v=>v.toLocaleString('en-US',{maximumFractionDigits:1})+'%';
 const LAYERS={
  0:{t:'Share of adult animals that died',tm:'Хорогдсон том малын хувь',b:DS,l:['under 2%','2–6%','6–15%','15–30%','30% +'],lm:['2%-иас бага','2–6%','6–15%','15–30%','30% +']},
- 3:{t:'Snow, compared with the usual for that soum',tm:'Цас, олон жилийн дундажтай харьцуулахад',b:[[-2,'#2f5478'],[0,'#2e3d57'],[3,'#4b4580'],[8,'#7d6cc2'],[1e9,'#c0adf5']],l:['less','a little less','a little more','3–8 cm more','8 cm + more'],lm:['бага','бага зэрэг бага','бага зэрэг их','3–8 см их','8 см + их']},
- 4:{t:'Temperature, compared with the usual for that soum',tm:'Агаарын температур, дундажтай харьцуулахад',b:[[-2,'#6ab0ee'],[-0.5,'#33618f'],[0.5,'#2e3d57'],[2,'#94503d'],[1e9,'#ee7a5e']],l:['2 °C + colder','colder','usual','warmer','2 °C + warmer'],lm:['2 °C + хүйтэн','хүйтэн','ердийн','дулаан','2 °C + дулаан']},
- 5:{t:'Rain the summer before, compared with usual',tm:'Өмнөх зуны хур тунадас, дундажтай харьцуулахад',b:[[60,'#e09a4f'],[85,'#8c6b46'],[115,'#2e3d57'],[140,'#2f7d74'],[1e9,'#62cdbb']],l:['very dry','dry','usual','wet','very wet'],lm:['хүчтэй ган','гантай','ердийн','чийглэг','маш чийглэг']},
- 10:{t:'Pasture greenness the summer before, compared with usual',tm:'Өмнөх зуны бэлчээрийн ногоо, дундажтай харьцуулахад',b:[[85,'#e09a4f'],[95,'#8c6b46'],[105,'#2e3d57'],[115,'#4f7d3b'],[1e9,'#95d66f']],l:['much browner','browner','usual','greener','much greener'],lm:['ногоо маш муу','ногоо муу','ердийн','ногоо сайн','ногоо маш сайн']},
- 7:{t:'Share of herder households insured for this winter',tm:'Энэ өвөл даатгалтай байсан малчин өрхийн хувь',b:[[5,'#22354f'],[15,'#2f5583'],[30,'#4a80c0'],[50,'#7fb2e5'],[1e9,'#d2e6fb']],l:['under 5%','5–15%','15–30%','30–50%','50% +'],lm:['5%-иас бага','5–15%','15–30%','30–50%','50% +']},
- 6:{t:'Would the weather rule have paid?',tm:'Цаг агаарын дүрэм төлөх байсан уу?',b:[[0.5,'#7fb2e5'],[1.5,'#ee7a5e'],[2.5,'#d9b26a'],[1e9,'#2e3d57']],l:['disaster, paid','disaster, missed','no disaster, paid','no disaster, not paid'],lm:['зуд, төлсөн','зуд, алгассан','зудгүй, төлсөн','зудгүй, төлөөгүй']}};
+ 3:{t:'Snow, compared with the usual for that soum',tm:'Цас, олон жилийн дундажтай харьцуулахад',b:[[-2,'var(--l3-0)'],[0,'var(--l3-1)'],[3,'var(--l3-2)'],[8,'var(--l3-3)'],[1e9,'var(--l3-4)']],l:['less','a little less','a little more','3–8 cm more','8 cm + more'],lm:['бага','бага зэрэг бага','бага зэрэг их','3–8 см их','8 см + их']},
+ 4:{t:'Temperature, compared with the usual for that soum',tm:'Агаарын температур, дундажтай харьцуулахад',b:[[-2,'var(--l4-0)'],[-0.5,'var(--l4-1)'],[0.5,'var(--l4-2)'],[2,'var(--l4-3)'],[1e9,'var(--l4-4)']],l:['2 °C + colder','colder','usual','warmer','2 °C + warmer'],lm:['2 °C + хүйтэн','хүйтэн','ердийн','дулаан','2 °C + дулаан']},
+ 5:{t:'Rain the summer before, compared with usual',tm:'Өмнөх зуны хур тунадас, дундажтай харьцуулахад',b:[[60,'var(--l5-0)'],[85,'var(--l5-1)'],[115,'var(--l5-2)'],[140,'var(--l5-3)'],[1e9,'var(--l5-4)']],l:['very dry','dry','usual','wet','very wet'],lm:['хүчтэй ган','гантай','ердийн','чийглэг','маш чийглэг']},
+ 10:{t:'Pasture greenness the summer before, compared with usual',tm:'Өмнөх зуны бэлчээрийн ногоо, дундажтай харьцуулахад',b:[[85,'var(--l10-0)'],[95,'var(--l10-1)'],[105,'var(--l10-2)'],[115,'var(--l10-3)'],[1e9,'var(--l10-4)']],l:['much browner','browner','usual','greener','much greener'],lm:['ногоо маш муу','ногоо муу','ердийн','ногоо сайн','ногоо маш сайн']},
+ 7:{t:'Share of herder households insured for this winter',tm:'Энэ өвөл даатгалтай байсан малчин өрхийн хувь',b:[[5,'var(--l7-0)'],[15,'var(--l7-1)'],[30,'var(--l7-2)'],[50,'var(--l7-3)'],[1e9,'var(--l7-4)']],l:['under 5%','5–15%','15–30%','30–50%','50% +'],lm:['5%-иас бага','5–15%','15–30%','30–50%','50% +']},
+ 6:{t:'Would the weather rule have paid?',tm:'Цаг агаарын дүрэм төлөх байсан уу?',b:[[0.5,'var(--l6-0)'],[1.5,'var(--l6-1)'],[2.5,'var(--l6-2)'],[1e9,'var(--l6-3)']],l:['disaster, paid','disaster, missed','no disaster, paid','no disaster, not paid'],lm:['зуд, төлсөн','зуд, алгассан','зудгүй, төлсөн','зудгүй, төлөөгүй']}};
 const colour=(k,x)=>x==null?NODATA:LAYERS[k].b.find(b=>x<b[0])[1];
 const wl=y=>T((y-1)+'/'+String(y).slice(2),(y-1)+'–'+y);
 const wlong=y=>T('Winter '+(y-1)+'/'+String(y).slice(2),(y-1)+'-'+y+' оны өвөл');
@@ -712,7 +766,7 @@ function dotsFor(y){if(dotCache[y])return dotCache[y];const out=[];let total=0;
   return dotCache[y]={pts:new Float32Array(out),total};}
 function drawDots(){const w=dotsCv.clientWidth,h=dotsCv.clientHeight,dpr=Math.min(devicePixelRatio||1,2);dotsCv.width=Math.round(w*dpr);dotsCv.height=Math.round(h*dpr);
   const c=dotsCv.getContext('2d');c.clearRect(0,0,dotsCv.width,dotsCv.height);if(!DOTS)return;const sc=w/MW*dpr,d=dotsFor(YEAR).pts,rad=Math.max(1.1,w/880)*dpr;
-  c.fillStyle='rgba(255,186,110,.85)';for(let i=0;i<d.length;i+=2){c.beginPath();c.arc(d[i]*sc,d[i+1]*sc,rad,0,6.2832);c.fill();}}
+  c.fillStyle=getComputedStyle(document.documentElement).getPropertyValue('--dot').trim()||'#ffba6e';c.globalAlpha=.85;for(let i=0;i<d.length;i+=2){c.beginPath();c.arc(d[i]*sc,d[i+1]*sc,rad,0,6.2832);c.fill();}}
 new ResizeObserver(()=>{if(DOTS)drawDots();}).observe(dotsCv);
 
 function draw(){
@@ -722,8 +776,8 @@ function draw(){
   Object.entries(chipEls).forEach(([y,b])=>b.textContent=wl(+y));
   const lgT=document.getElementById('lgtitle'),lg=document.getElementById('lg');
   if(DOTS){const tot=dotsFor(YEAR).total;lgT.textContent=T('Each dot is 5,000 adult animals that died','Нэг цэг = хорогдсон 5,000 толгой том мал');
-    lg.innerHTML=`<li><i style="background:#ffba6e;border-radius:50%;width:9px;height:9px"></i>${T('Total','Нийт')}: ${(tot/1e6).toLocaleString('en-US',{maximumFractionDigits:2})} ${T('million','сая')}</li>`;
-    ps.forEach((p,i)=>{p.style.fill=S[i].v[YEAR]?'#24334c':NODATA;});drawDots();}
+    lg.innerHTML=`<li><i style="background:var(--dot);border-radius:50%;width:9px;height:9px"></i>${T('Total','Нийт')}: ${(tot/1e6).toLocaleString('en-US',{maximumFractionDigits:2})} ${T('million','сая')}</li>`;
+    ps.forEach((p,i)=>{p.style.fill=S[i].v[YEAR]?'var(--dotbase)':NODATA;});drawDots();}
   else{const L=LAYERS[LAYER],lab=T(L.l,L.lm);lgT.textContent=T(L.t,L.tm);
     lg.innerHTML=L.b.map((b,i)=>`<li><i style="background:${b[1]}"></i>${lab[i]}</li>`).join('')+`<li><i style="background:${NODATA}"></i>${T('no data','мэдээгүй')}</li>`;
     ps.forEach((p,i)=>{const v=S[i].v[YEAR];p.style.fill=colour(LAYER,v?v[LAYER]:null);});drawDots();}
@@ -803,7 +857,7 @@ addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onS
   const measure=()=>{edgeY=edge.getBoundingClientRect().top+scrollY-36;};   // page position of the line where snow stops
   const sprite=rgb=>{const s=document.createElement('canvas');s.width=s.height=32;const g=s.getContext('2d'),gr=g.createRadialGradient(16,16,0,16,16,16);
     gr.addColorStop(0,`rgba(${rgb},1)`);gr.addColorStop(.45,`rgba(${rgb},.75)`);gr.addColorStop(1,`rgba(${rgb},0)`);g.fillStyle=gr;g.fillRect(0,0,32,32);return s;};
-  const sW=sprite('255,255,255'),sB=sprite('214,224,238');   // soft flakes: white over the scene, pale blue over the night page
+  const sW=sprite('255,255,255'),sBd=sprite('214,224,238'),sBl=sprite('110,130,158');   // soft flakes: white over the scene; over the page pale blue (dark theme) or blue-grey (light)
   const mk=y=>{const z=Math.random();return{x:Math.random()*W,y,z,r:.7+z*z*2.6,v:16+z*46,sw:Math.random()*6.283,a:.3+z*.55};};
   function size(){D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=Math.round(W*D);cv.height=Math.round(H*D);
     const n=Math.round(Math.max(45,Math.min(150,W*H/13000)));fl=Array.from({length:n},()=>mk(Math.random()*H));}
@@ -812,7 +866,7 @@ addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onS
     const lim=edgeY-scrollY;                                 // snow ends here, just above "01"
     c.setTransform(D,0,0,D,0,0);c.globalAlpha=1;c.clearRect(0,0,W,H);
     if(lim<=0||document.hidden){run=false;return;}
-    const bottom=Math.min(H,lim),dy=scrollY-lastY;lastY=scrollY;
+    const bottom=Math.min(H,lim),dy=scrollY-lastY;lastY=scrollY;const sB=document.documentElement.dataset.theme==='light'?sBl:sBd;
     wind+=(Math.sin(t/4100)*10-wind)*dt;                      // slow gusts
     const fadeTop=H*(1-1.5*MIST),solidTop=H*(1-(1.5*MIST-.5)),span=Math.max(1,solidTop-fadeTop);
     for(const f of fl){
@@ -844,10 +898,20 @@ function setLang(l){
   document.querySelectorAll('[data-mn]').forEach(el=>{const svgT=el instanceof SVGElement;if(el.dataset.en===undefined)el.dataset.en=svgT?el.textContent:el.innerHTML;const v=l==='mn'?el.dataset.mn:el.dataset.en;if(svgT)el.textContent=v;else el.innerHTML=v;});
   document.title=T('Pricing Dzud Risk: livestock deaths and winter weather in Mongolia','Зудын эрсдэл: Монгол орны малын хорогдол ба өвлийн цаг агаар');
   bEn.setAttribute('aria-pressed',String(l==='en'));bMn.setAttribute('aria-pressed',String(l==='mn'));
-  setBtn(!!timer);hideTip();lastLost=-1;onScroll();draw();calc();
+  setBtn(!!timer);hideTip();lastLost=-1;onScroll();draw();calc();if(window.themeLabel)themeLabel();
   try{localStorage.setItem('dzud-lang',l);}catch(e){}
 }
 bEn.onclick=()=>setLang('en');bMn.onclick=()=>setLang('mn');
+/* light / dark switch: remembered on this device; dark is the designed default */
+const themeBtn=document.getElementById('theme'),metaTheme=document.querySelector('meta[name=theme-color]');
+function themeLabel(){const light=document.documentElement.dataset.theme==='light';
+  themeBtn.setAttribute('aria-label',light?T('Switch to dark mode','Бараан горимд шилжих'):T('Switch to light mode','Цайвар горимд шилжих'));themeBtn.title=themeBtn.getAttribute('aria-label');
+  metaTheme.setAttribute('content',light?'#f3f6f8':'#0f1a2c');}
+themeBtn.onclick=()=>{const root=document.documentElement,light=root.dataset.theme!=='light';
+  root.classList.add('theme-anim');if(light)root.dataset.theme='light';else delete root.dataset.theme;
+  try{localStorage.setItem('dzud-theme',light?'light':'dark');}catch(e){}
+  themeLabel();drawDots();setTimeout(()=>root.classList.remove('theme-anim'),600);};
+themeLabel();
 setYear(2024);drawPairs();calc();onScroll();
 /* on phones, wide charts start at the most recent winters (where the big dzuds are) */
 document.querySelectorAll('.chartwrap').forEach(w=>{w.scrollLeft=w.scrollWidth;});

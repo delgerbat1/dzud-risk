@@ -28,8 +28,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 
 # Same death-rate colour steps as the map (upper limit in %, colour).
-# Dark "polar night" page (D53): worse winters glow brighter, from dim slate to warm amber.
-DEATH_STEPS = [(2, "#34435f"), (6, "#66525a"), (15, "#a65e3c"), (30, "#e08a45"), (1e9, "#ffc47e")]
+# Colours are theme variables (--d0..--d4) defined for both the dark and the light theme in the page (D54).
+DEATH_STEPS = [(2, "var(--d0)"), (6, "var(--d1)"), (15, "var(--d2)"), (30, "var(--d3)"), (1e9, "var(--d4)")]
 
 # Load the shape tools from 05_draft_map.py so the map is drawn the same way.
 _spec = importlib.util.spec_from_file_location("draftmap", ROOT / "scripts/05_draft_map.py")
@@ -89,7 +89,7 @@ def history_svg(rows):
         deaths = r["losses"] * 1000
         parts.append(
             f'<rect x="{x:.1f}" y="{y:.1f}" width="{bw:.1f}" height="{sy(0)-y:.1f}" '
-            f'fill="{death_colour(r["pct"])}" style="--i:{i}" tabindex="-1" '
+            f'style="fill:{death_colour(r["pct"])};--i:{i}" tabindex="-1" '
             f'data-tip="Winter {r["winter"]}|{r["pct"]}% of adult animals died|{deaths:,.0f} animals" '
             f'data-tip-mn="{r["year"]-1}-{r["year"]} оны өвөл|Том малын {r["pct"]}% хорогдсон|{deaths:,.0f} толгой" '
             f'aria-label="Winter {r["winter"]}: {r["pct"]}% died, {deaths:,.0f} animals"/>')
