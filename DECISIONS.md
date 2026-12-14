@@ -364,3 +364,5 @@ Layout:
 - The three new findings blocks (who insures; the 2026 change; not every dzud starts in summer) lead with three numbers each and one short sentence; full detail stays in D42, D44, D46-D49. Mongolian rewritten to match (reuses approved wording).
 - Data cards: download links aligned at the bottom. Footer line now matches the text width.
 Checked: laptop 1440 and 1280 px, phone 390 px; no script errors; no sideways scrolling. Previous versions in outputs/_unused/*_before_polish_2026-12-14.
+
+Update (same day): the AI-assistance sentence is removed from the Mongolian footer at Delgerbat's request; the English footer and AI_USE.md keep it.
