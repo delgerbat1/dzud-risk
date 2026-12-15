@@ -97,7 +97,15 @@
 - [x] 5% result, uptake and NDVI findings on the website (D50)
 - [ ] Delgerbat: read the new Mongolian text (chapters 04, 06, 07, map tab, footer) - D50
 - [ ] When NASA MODIS answers again: move Davst and Khankh NDVI points off the lakes and re-download (D48)
-- [ ] Ask NAMEM/IRIMHE for summer 2023 station rainfall to settle the ERA5-Land conflict (D49)
+- [x] Summer 2023 settled with NSO station data (D56)
 - [ ] Research note: report the 58% vs 66% sensitivity whenever the 2023/24 result is used (D49)
 - [x] Rain robustness: NASA POWER for every soum; rule re-run (scripts/26, D51)
-- [ ] Station rain data (NOAA GHCN-Daily Mongolian stations or NAMEM) to settle ERA5-Land vs POWER drift (D49, D51)
+- [x] Station rain data: NSO publishes 29 stations; ERA5-Land wrong for summer 2023 only (D56)
+
+## Data hub (from 2026-12-15)
+- [x] Map NSO catalogue (scripts/27) and download 30 more tables (scripts/28, D55)
+- [x] Weather stations vs ERA5-Land / POWER (scripts/30, D56)
+- [ ] Add quality flag for ERA5-Land summer-2023 rain to the panels; update website rain note ("29 stations confirm")
+- [ ] Clean + verify new tables one by one (priority: young survival soum, adult losses by quarter, hay and fodder, herder households 1991+, herd-size groups, disasters monthly, stations)
+- [ ] Per-soum insurance thresholds from government resolutions (legalinfo.mn) 2024-2026 and 2026-2028
+- [ ] Data catalogue + soum explorer pages on the website

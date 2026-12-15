@@ -1,0 +1,31 @@
+table,name,title,places,soums,first_period,last_period,n_periods,values,blank_pct
+DT_NSO_0100_01T015,hist_hay_fodder_1940_1992,"CROSS HAY HARVEST AND LAYING IN OF FODDER, by type and by year by Type and Year",8,0,0,9,40,320,40.3
+DT_NSO_0100_01T04,hist_livestock_by_aimag_1918_1992,"NUMBER OF LIVESTOCK, by livestock type, aimags and the Capital, and by year by Livestock type, Aimags and the Capital an",27,0,0,9,70,10080,28.3
+DT_NSO_0100_01T05,hist_young_reared_1933_1992,"REARING YOUNG LIVESTOCK, by livestock type, and by year by Young livestock, Type and Year",6,0,0,9,54,648,10.6
+DT_NSO_0700_025V4,insurance_premiums_quarterly,"INCOME FROM INSURANCE PREMIUMS, by quarter by Indicator and Улирал",29,0,0,9,42,1218,24.3
+DT_NSO_0700_025V5,insurance_compensation_quarterly,"INSURANCE COMPENSATION, by quarter by Indicator and Улирал",29,0,0,9,42,1218,32.2
+DT_NSO_1001_006V2,young_survival_soum,"SURVIVALS OF YOUNG ANIMALS, by type of livestock, by bag, khoroo, and by year by Type of livestock, Region and Year",369,341,0,9,55,121770,35.7
+DT_NSO_1001_007V1,survival_rate_per_100_females_aimag,"AVERAGE SURVIVAL RATE PER 100 FEMALE BREEDING STOCK, aimags and the Capital, and by year by Region and Year",28,0,0,9,55,1540,1.6
+DT_NSO_1001_008V1,young_survival_by_quarter_aimag,"NUMBER OF SURVIVAL, by type of livestock, aimags and the Capital, and by quarter by Type of livestock, Region and Quarte",28,0,0,9,71,11928,1.5
+DT_NSO_1001_011V1,adult_losses_by_quarter_aimag,"LOSSES OF ADULT ANIMALS, by type of livestock, aimags and the Capital, and by quarter by Type of livestock, Region and Q",28,0,0,9,63,10584,0.3
+DT_NSO_1001_015V3,miscarriages_soum,"NUMBER OF MISCARRAGE FEMALE ANIMALS, by type of livestock, by bag, khoroo, and by year by Type of livestock, Region and ",370,341,0,9,35,77490,0.4
+DT_NSO_1001_016V3,barren_females_soum,"NUMBER OF BARREN FEMALE ANIMALS, by type of livestock, by bag, khoroo, and by year by Type of livestock, Region and Year",369,341,0,9,35,77490,0.3
+DT_NSO_1001_022V1,herdsmen_soum,"NUMBER OF HERDSMEN, bag, khoroo,and by year by Indicator, Region and Year",367,339,0,9,18,6606,0.4
+DT_NSO_1001_022V4,herder_households_soum_1991,"NUMBER OF HERDER HOUSEHOLDS, bag, khoroo, and by year by Indicator, Region and Year",367,339,0,9,35,12845,0.0
+DT_NSO_1001_024V1,breeding_stock_soum,"NUMBER OF BREEDING STOCK, by type of livestock, by bag, khoroo, and by year by Type of livestock, Region and Year",369,341,0,9,35,77490,0.0
+DT_NSO_1001_025V1,herding_household_indicators_soum,"SOME INDICATORS OF HERDING HOUSEHOLDS, bag, khoroo, and by year by Indicator, Region and Year",375,341,0,9,14,61992,6.5
+DT_NSO_1001_030V1,domestic_animals_soum,"NUMBER OF DOMESTIC ANIMALS, by type, by bag, khoroo, and by year by Type, Region and Year",369,341,0,9,16,35424,16.5
+DT_NSO_1001_031V1,herd_size_groups_aimag,"GROUPING OF LIVESTOCK, by herder households, aimags and the Capital, and by year by Herder households, Region and Year",33,0,0,9,14,4312,0.5
+DT_NSO_1001_040V2,livestock_product_prices_monthly_aimag,"AVERAGE MARKET PRICE OF LIVESTOCK PRODUCTS, by month, aimags and the Capital by Indicator, Region and Month",61,0,0,99,322,339066,67.0
+DT_NSO_1001_044V1,wells_reservoirs_soum,"NUMBER OF WELL, RESERVOIR AND AQUIFER, by type, bag, khoroo, and by every 3 year by Type, Region and Year",367,339,0,9,10,18350,51.5
+DT_NSO_1001_052V2,yak_soum,"NUMBER OF YAK, bag, khoroo, and by year by Region and Year by Region and Year",369,341,0,9,13,4797,3.2
+DT_NSO_1002_004V1,sown_area_incl_fodder_crops_aimag,"SOWN AREA OF CEREALS, POTATOES, VEGETABLES, FODDER CROPS, by type of crop, aimags and the Capital, and by year by Indica",28,0,0,9,66,9240,11.7
+DT_NSO_1002_007V1,hay_and_fodder_aimag,"GROSS HAY HARVEST AND LAYING-IN OF FODDER, by aimags and the Capital, and by year by Region and Year",28,0,0,9,66,1848,3.6
+DT_NSO_1002_008V1,handmade_fodder_aimag,"HANDMADE FODDER, IN TERMS OF FODDER UNIT, by aimags and the Capital, and by year by Region and Year",28,0,0,9,22,616,0.2
+DT_NSO_2023_001V04,livestock_asset_account,"ASSET ACCOUNT FOR LIVESTOCK by Type of livestock, Indicator and Year",11,0,0,2,3,264,23.9
+DT_NSO_2300_024V1,livestock_theft_aimag,"CRIME OF LIVESTOCK THEFT, by aimags and the Capital, and by year by Region and Year",28,0,0,9,21,588,0.2
+DT_NSO_2400_012V1,disasters_damages_monthly_national,"DISASTERS AND DAMAGES, by indicator, national total and by month by Indicator and Month",10,0,0,99,232,2320,14.5
+DT_NSO_2400_022V2,station_temperature_monthly,"AVERAGE AIR TEMPERATURE, by station location, indicator and by month by Indicator, Station location and Month",33,0,0,99,263,34716,16.7
+DT_NSO_2400_026V1,station_precipitation_monthly,"SUM OF PRECIPITATION, by station location and by month by Station location and Month",30,0,0,99,263,7890,9.4
+DT_NSO_2400_028V2,station_snowstorm_days_monthly,"NUMBER OF SNOW STORM DAYS, by station location and by month by Station location and Month",35,0,0,9,53,1855,66.3
+DT_NSO_2400_029V2,agricultural_land_aimag,"AGRICULTURAL LAND, by aimag and the Capital city, by year by Indicator, Aimag and Year",30,0,0,9,23,4232,21.7

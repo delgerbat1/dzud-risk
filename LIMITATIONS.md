@@ -66,7 +66,8 @@ We report these rather than "fixing" NSO's numbers, because we cannot know which
 ## L25: ERA5-Land summer 2023 rain conflicts with other sources (D49)
 - ERA5-Land: driest summer on record almost everywhere (median soum 50% of normal). NASA POWER (108%), MODIS NDVI (107%) and IRIMHE's summer review say dry only in the west and south.
 - The 2023/24 weather-rule result leans on the rain part: without it the rule catches 58% of disasters over all winters, not 66%.
-- Reanalysis rain can be wrong in single years; we have no public station data to settle it (UNVERIFIED).
+- Settled by 29 weather stations (D56): summer 2023 was dry only in the west, the Gobi and parts of the east; ERA5-Land put the whole country about 40 points too dry that summer. Other summers 2005-2025 agree with the stations.
+- Stations are points (mostly aimag centres); soum-level rain still comes from ERA5-Land, so summer 2023 soum rain should not be used without the flag.
 
 ## L26: Rain sources disagree on long-term trends (D51)
 - NASA POWER and ERA5-Land drift apart by about 45 points between the 1990s and the 2020s (median soum summer rain, % of normal). Any "trend in summer drought" claim from either source alone is unsafe.

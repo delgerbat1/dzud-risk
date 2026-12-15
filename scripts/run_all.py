@@ -25,11 +25,11 @@ import subprocess
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-DOWNLOAD = ["02_download_nso_livestock.py", "06b_download_era5land_cds.py", "06d_download_extra_monthly.py", "23_download_ndvi.py"]
+DOWNLOAD = ["02_download_nso_livestock.py", "06b_download_era5land_cds.py", "06d_download_extra_monthly.py", "23_download_ndvi.py", "27_nso_inventory.py", "28_download_nso_extra.py"]
 ORDER = ["02_download_nso_livestock.py", "03_build_panels.py", "04_crosswalk.py",
          "06b_download_era5land_cds.py", "06d_download_extra_monthly.py", "07_build_weather.py", "07b_export_monthly_weather.py", "23_download_ndvi.py", "07c_merge_ndvi.py",
          "09_first_look.py", "05_draft_map.py", "10_basis_risk.py", "12_species_basis_risk.py", "12b_min_herd_sensitivity.py", "13_trigger_search.py", "14_chosen_trigger.py", "15_early_trigger.py", "15b_fixed_early_rules.py", "16_era_check.py", "17_robustness.py", "19_herd_pressure.py",
-    "20_insurance_uptake.py", "21_threshold_5pct.py", "22_uptake_patterns.py", "24_ndvi_trigger.py", "25_rain_crosscheck_power.py", "26_power_rain_all_soums.py", "08_make_codebook.py", "11_build_site.py", "18_audit.py"]
+    "20_insurance_uptake.py", "21_threshold_5pct.py", "22_uptake_patterns.py", "24_ndvi_trigger.py", "25_rain_crosscheck_power.py", "26_power_rain_all_soums.py", "27_nso_inventory.py", "28_download_nso_extra.py", "29_extra_tables_summary.py", "30_station_rain_check.py", "08_make_codebook.py", "11_build_site.py", "18_audit.py"]
 
 
 def main():
