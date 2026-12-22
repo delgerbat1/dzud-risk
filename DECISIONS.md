@@ -569,3 +569,7 @@ Not done (needs Delgerbat): deciding where and under what name the site is publi
 - README (status, website, new files, rebuild order 27-35, verification, sources), SOURCES.md (30 NSO tables, the law, five threshold resolutions, Resolution 286, payout news, fonts), CITATION.cff and .zenodo.json (version 1.0.0, thresholds and extra tables) and AI_USE.md (website; database instead of a paper) updated. AI_USE is in Delgerbat's voice: he should re-read it.
 - Privacy scan of tracked files: no keys, passwords or credentials; no internship data. Largest tracked file 13 MB.
 - Data are as of the 21 December 2026 downloads; NSO's year-end 2026 livestock count is the next update (expected early 2027; check then with `run_all.py --download`).
+
+## D84 (2026-12-22): Website moved to Cloudflare Pages: https://zud.pages.dev/
+Delgerbat did not want his GitHub username in the address and has no budget for a domain. Cloudflare Pages (free plan) publishes the site/ folder from this repo on every push to main, at zud.pages.dev, and works with a private repository, so GitHub Pro is no longer needed to keep the code private. Settings: project "zud", branch main, no build command, output directory "site". Limits checked: 25 MiB per file (largest 13 MB), 20,000 files, 500 builds a month.
+SITE_URL, README, CITATION.cff and .zenodo.json now use https://zud.pages.dev/. The GitHub Pages copy stops working once the repo is private; nothing important links to it yet.

@@ -2,7 +2,7 @@
 
 An open, reproducible, bilingual (English and Mongolian) database of Mongolian livestock losses by soum and winter, with weather, index-insurance uptake and payouts, and the official insurance payout threshold of every soum, plus an audit of insurance basis risk.
 
-**Website:** https://delgerbat1.github.io/dzud-risk/ (map of every soum, soum search, downloads)
+**Website:** https://zud.pages.dev/ (map of every soum, soum search, downloads)
 **Status:** version 1.0, published 22 December 2026. Data downloaded up to 21 December 2026. Zenodo DOI to follow.
 
 ## Folders

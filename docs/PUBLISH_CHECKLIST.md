@@ -1,5 +1,7 @@
 # December publishing checklist (do in this order)
 
+UPDATE 2026-12-22 (D84): the website is now hosted on Cloudflare Pages at https://zud.pages.dev/ (free), built from this repo's site/ folder on every push to main. The repo can be made private at any time; GitHub Pages and GitHub Pro are no longer needed. Parts of the list below about GitHub Pages are kept for the record.
+
 Decide first (Delgerbat, 2026-12-22):
 - [ ] Anonymous or named? The address https://delgerbat1.github.io/dzud-risk/ shows your GitHub username, and a Zenodo DOI needs a creator name. For anonymity: a second GitHub account or organisation with a neutral name (e.g. "dzud-data"), or a custom domain.
 - [ ] Which repo is public: this whole repo (code, data, docs), or a separate site-only repo.

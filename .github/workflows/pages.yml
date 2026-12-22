@@ -1,11 +1,9 @@
 # Publishes the site/ folder to GitHub Pages.
-# Runs on every push to main that changes the site/ folder, and can also be run by hand
-# (Actions tab > "Publish website" > Run workflow). D82.
-name: Publish website
+# OLD: GitHub Pages copy of the site. Since D84 the site is published by Cloudflare Pages
+# (https://zud.pages.dev/) on every push, so this only runs if started by hand
+# (Actions tab > "Publish website (GitHub Pages, old)" > Run workflow), and only works while the repo is public.
+name: Publish website (GitHub Pages, old)
 on:
-  push:
-    branches: [main]
-    paths: ['site/**']
   workflow_dispatch:
 permissions:
   contents: read

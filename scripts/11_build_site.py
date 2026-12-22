@@ -150,7 +150,7 @@ PAYOUT_2024_MN = ["500,000 төгрөг хүртэл", "0.5–1 сая төгр�
 PAID_2024_BN = 16.8
 SITE_VERSION = "1.0"   # D70: raise when the data or the method changes
 DATA_UPDATED = "2026-12-21"   # D70: date of the latest download from the sources (not the build date)
-SITE_URL = "https://delgerbat1.github.io/dzud-risk/"   # D81: the public address once deployed, ending in "/", e.g. "https://example.github.io/dzud/"; makes link previews work
+SITE_URL = "https://zud.pages.dev/"   # D81: the public address once deployed, ending in "/", e.g. "https://example.github.io/dzud/"; makes link previews work
 PAID_CUM_BN, PAID_CUM_HH = 26.1, 65000   # paid since the 2014 law, as of Jan 2025 (ikon.mn/n/3bsi, 2025-01-17)
 
 

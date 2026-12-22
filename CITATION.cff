@@ -3,7 +3,7 @@ message: "If you use this dataset or code, please cite it as below."
 title: "Pricing Dzud Risk: an open soum-level dataset of Mongolian livestock losses, winter weather and index insurance"
 version: "1.0.0"
 date-released: "2026-12-22"
-url: "https://delgerbat1.github.io/dzud-risk/"
+url: "https://zud.pages.dev/"
 type: dataset
 authors:
   - family-names: Gantulga
