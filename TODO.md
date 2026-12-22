@@ -116,3 +116,11 @@
 - [ ] Delgerbat: read the Mongolian text of the new "2026 thresholds" section and the "Terms used on this site" glossary aloud once; mark anything that sounds unnatural (D73)
 - [ ] Optional: find an NSO methodology note defining "зүй бус хорогдол" and replace our plain-language definition (L29)
 - [ ] Delgerbat: search 3 soums in the box above the map you know (home aimag, a Gobi soum, a soum hit in 2023/24) and check the numbers feel right (D74)
+
+## Version 1.0 (2026-12-22)
+- [x] Website live at https://delgerbat1.github.io/dzud-risk/ ; publishes on every push (D82)
+- [x] Repo rebuilt from raw files and documents brought up to date (D83)
+- [ ] Delgerbat: re-read AI_USE.md (it speaks in your voice)
+- [ ] When GitHub Pro (Student Pack) shows on the account: make the repo private, then check the site still loads (D82)
+- [ ] Zenodo DOI: upload by hand if the repo is private (the GitHub link needs a public repo)
+- [ ] Early 2027: NSO year-end 2026 livestock count -> `python3 scripts/run_all.py --download`, then rebuild and push

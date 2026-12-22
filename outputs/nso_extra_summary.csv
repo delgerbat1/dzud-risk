@@ -11,7 +11,7 @@ DT_NSO_1001_011V1,adult_losses_by_quarter_aimag,"LOSSES OF ADULT ANIMALS, by typ
 DT_NSO_1001_015V3,miscarriages_soum,"NUMBER OF MISCARRAGE FEMALE ANIMALS, by type of livestock, by bag, khoroo, and by year by Type of livestock, Region and ",370,341,0,9,35,77490,0.4
 DT_NSO_1001_016V3,barren_females_soum,"NUMBER OF BARREN FEMALE ANIMALS, by type of livestock, by bag, khoroo, and by year by Type of livestock, Region and Year",369,341,0,9,35,77490,0.3
 DT_NSO_1001_022V1,herdsmen_soum,"NUMBER OF HERDSMEN, bag, khoroo,and by year by Indicator, Region and Year",367,339,0,9,18,6606,0.4
-DT_NSO_1001_022V4,herder_households_soum_1991,"NUMBER OF HERDER HOUSEHOLDS, bag, khoroo, and by year by Indicator, Region and Year",367,339,0,9,35,12845,0.0
+DT_NSO_1001_022V4,livestock_owning_households_soum,"NUMBER OF HERDER HOUSEHOLDS, bag, khoroo, and by year by Indicator, Region and Year",367,339,0,9,35,12845,0.0
 DT_NSO_1001_024V1,breeding_stock_soum,"NUMBER OF BREEDING STOCK, by type of livestock, by bag, khoroo, and by year by Type of livestock, Region and Year",369,341,0,9,35,77490,0.0
 DT_NSO_1001_025V1,herding_household_indicators_soum,"SOME INDICATORS OF HERDING HOUSEHOLDS, bag, khoroo, and by year by Indicator, Region and Year",375,341,0,9,14,61992,6.5
 DT_NSO_1001_030V1,domestic_animals_soum,"NUMBER OF DOMESTIC ANIMALS, by type, by bag, khoroo, and by year by Type, Region and Year",369,341,0,9,16,35424,16.5

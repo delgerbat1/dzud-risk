@@ -563,3 +563,9 @@ Not done (needs Delgerbat): deciding where and under what name the site is publi
 - The publish workflow now runs on every push to main that changes site/ (and can still be run by hand).
 - Delgerbat wants only the website public, not the repository. GitHub Pages works from a private repository only with GitHub Pro (free for verified students via the GitHub Student Developer Pack). Order matters: get Pro first, then make the repo private; making it private on the free plan takes the site down.
 - Note: the site's download links make the data files public anyway (that is the point); scripts, raw downloads and notes become private.
+
+## D83 (2026-12-22): Repository brought up to date for version 1.0
+- Full rebuild from raw files (`run_all.py`, no downloads; 35 steps): no failures; audit 34 pass, 7 warn, 0 fail. Of 137 data/output/doc files, 135 rebuilt byte-for-byte identical; 2 differed only in the committed copy being stale: `outputs/nso_extra_summary.csv` (old table name before the D57 rename) and `outputs/rain_crosscheck_2023.csv` (same numbers, "34" instead of "34.0"). Rebuilt copies committed.
+- README (status, website, new files, rebuild order 27-35, verification, sources), SOURCES.md (30 NSO tables, the law, five threshold resolutions, Resolution 286, payout news, fonts), CITATION.cff and .zenodo.json (version 1.0.0, thresholds and extra tables) and AI_USE.md (website; database instead of a paper) updated. AI_USE is in Delgerbat's voice: he should re-read it.
+- Privacy scan of tracked files: no keys, passwords or credentials; no internship data. Largest tracked file 13 MB.
+- Data are as of the 21 December 2026 downloads; NSO's year-end 2026 livestock count is the next update (expected early 2027; check then with `run_all.py --download`).
