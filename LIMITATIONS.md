@@ -73,3 +73,25 @@ We report these rather than "fixing" NSO's numbers, because we cannot know which
 - NASA POWER and ERA5-Land drift apart by about 45 points between the 1990s and the 2020s (median soum summer rain, % of normal). Any "trend in summer drought" claim from either source alone is unsafe.
 - POWER is one ~50 km grid point per soum; ERA5-Land is ~9 km averaged over the soum.
 - Weather-rule results should be quoted as a range (about 50-66% of disasters caught), not one number.
+
+## L27: The new NSO tables (D57) carry NSO's own inconsistencies
+- Before about 2014, soum figures often do not add up to their aimag; use aimag values for those years where the difference matters.
+- Quarterly figures are running totals and the latest year is provisional; per-quarter deaths must be computed as differences.
+- Young survival by soum starts in 1991; breeding stock has odd years (1995, 2000, 2005, 2010; no 1998 national total).
+- Households with livestock (022V4) are not herder households, whatever the NSO title says.
+- Monthly prices (67%) and snowstorm days (66%) are mostly blank as published.
+- No official published figure was reproduced for most new tables yet; "consistent" means internally consistent, not externally verified.
+- Agricultural land (2400_029V2) gives 134 million ha of agricultural land and 129 million ha of pasture for 2025, out of about 156 million ha for the whole country. We publish NSO's figures as they are, but we have not compared them with another source: UNVERIFIED.
+
+## L28: Official insurance thresholds (D61)
+- No official threshold table before the 2015 resolution; payout replays start with winter 2014/15.
+- The 2015 and 2018 tables were read from legalinfo.mn web pages, not from a signed original; the 2020-2026 tables come from the Word files the site offers. None was compared with the printed government gazette: UNVERIFIED against the gazette.
+- Aimag-wide rows were applied to every NSO soum, including Ulaanbaatar districts without herders (2023 says "districts with livestock" only); Ulaanbaatar is left out of the analysis anyway.
+- Which year a resolution first applies to is our reading of the law's coverage period (art. 4.1.6); a resolution dated 30 March 2015 is assumed to apply to the June 2015 count.
+- Payout replays still use one national premium rate and an UNVERIFIED species split of insured value (L-entries for scripts 20/21); only the threshold is now official.
+
+## L29 (2026-12-21): Threshold map and replay
+- Figure 7 shows only the first threshold. Second thresholds (25-30%) are in the CSV but not mapped.
+- Soums not listed in Resolution No. 39 (e.g. the villages Tsagaannuur 18340 and Khatgal 26770, and boundary shapes without a statistics-office match) are grey.
+- The replay keeps the policies and premiums of each past year. If premiums are raised for the lower thresholds, the gain to herders is smaller; we have no public 2026 premium rates per soum.
+- The glossary definition of "том малын зүй бус хорогдол" (losses other than slaughter or sale) is our plain-language reading of how the statistics office uses the term, not a quoted official definition. UNVERIFIED against an NSO methodology document.

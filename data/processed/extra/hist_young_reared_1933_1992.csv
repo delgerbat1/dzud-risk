@@ -1,0 +1,580 @@
+place_code,place_name_en,place_name_mn,level,aimag_code,young_livestock_en,young_livestock_mn,young_livestock_depth,type_en,type_mn,type_depth,period,year,value
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1992,1992,8736.3
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1991,1991,9611.8
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1990,1990,9519.1
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1989,1989,9673.3
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1988,1988,8480.9
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1987,1987,8555.2
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1992,1992,44.7
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1991,1991,52.9
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1990,1990,57.9
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1989,1989,65.1
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1988,1988,61.7
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1987,1987,59.3
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1992,1992,35
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1991,1991,38
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1990,1990,38
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1989,1989,43
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1988,1988,41
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1987,1987,39
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1992,1992,314.9
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1991,1991,343.8
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1990,1990,338.1
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1989,1989,352
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1988,1988,323
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1987,1987,395.8
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1992,1992,55
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1991,1991,61
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1990,1990,61
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1989,1989,66
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1988,1988,62
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1987,1987,59
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1992,1992,725.2
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1991,1991,762.5
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1990,1990,754.8
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1989,1989,744.4
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1988,1988,687.4
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1987,1987,693.1
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1992,1992,68
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1991,1991,68
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1990,1990,70
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1989,1989,71
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1988,1988,67
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1987,1987,68
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1992,1992,5726.8
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1991,1991,6468.8
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1990,1990,6522
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1989,1989,6569.6
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1988,1988,5808
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1987,1987,5810.6
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1992,1992,77
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1991,1991,83
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1990,1990,88
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1989,1989,91
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1988,1988,81
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1987,1987,83
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1992,1992,1924.7
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1991,1991,1983.7
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1990,1990,1846.3
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1989,1989,1942.2
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1988,1988,1600.8
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1987,1987,1696.3
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1992,1992,78
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1991,1991,82
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1990,1990,82
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1989,1989,87
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1988,1988,73
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1987,1987,79
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1986,1986,8881.1
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1985,1985,8348.9
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1984,1984,8221.7
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1983,1983,8020.2
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1982,1982,9422.7
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1981,1981,9118.5
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1986,1986,57.7
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1985,1985,60.1
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1984,1984,56.4
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1983,1983,63.1
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1982,1982,60.9
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1981,1981,63.5
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1986,1986,37
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1985,1985,39
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1984,1984,35
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1983,1983,39
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1982,1982,37
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1981,1981,39
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1986,1986,312.2
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1985,1985,288.2
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1984,1984,284.9
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1983,1983,242.4
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1982,1982,292.7
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1981,1981,276.8
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1986,1986,61
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1985,1985,56
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1984,1984,55
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1983,1983,45
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1982,1982,54
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1981,1981,53
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1986,1986,679.6
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1985,1985,641.5
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1984,1984,629.6
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1983,1983,628.6
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1982,1982,625.2
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1981,1981,631
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1986,1986,67
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1985,1985,65
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1984,1984,63
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1983,1983,62
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1982,1982,63
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1981,1981,63
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1986,1986,6053.7
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1985,1985,5746.5
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1984,1984,5691.4
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1983,1983,5547.9
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1982,1982,6555.5
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1981,1981,6389.9
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1986,1986,85
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1985,1985,81
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1984,1984,76
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1983,1983,73
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1982,1982,87
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1981,1981,85
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1986,1986,1777.9
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1985,1985,1612.6
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1984,1984,1559.4
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1983,1983,1538.2
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1982,1982,1888.4
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1981,1981,1757.3
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1986,1986,81
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1985,1985,73
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1984,1984,67
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1983,1983,67
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1982,1982,84
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1981,1981,77
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1980,1980,8483.4
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1979,1979,8555.1
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1978,1978,9252.9
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1977,1977,7247.5
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1976,1976,7842.1
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1975,1975,8627.9
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1980,1980,56.1
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1979,1979,68.6
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1978,1978,62
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1977,1977,69.4
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1976,1976,56.4
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1975,1975,74.4
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1980,1980,33
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1979,1979,41
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1978,1978,37
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1977,1977,42
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1976,1976,33
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1975,1975,43
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1980,1980,258
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1979,1979,283.5
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1978,1978,333.7
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1977,1977,280.7
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1976,1976,276
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1975,1975,303.2
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1980,1980,48
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1979,1979,52
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1978,1978,58
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1977,1977,49
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1976,1976,46
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1975,1975,50
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1980,1980,639.5
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1979,1979,642.8
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1978,1978,685.8
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1977,1977,625.5
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1976,1976,606.7
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1975,1975,637
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1980,1980,62
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1979,1979,63
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1978,1978,67
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1977,1977,63
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1976,1976,62
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1975,1975,65
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1980,1980,5864.9
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1979,1979,5911.3
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1978,1978,6278.2
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1977,1977,4878.3
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1976,1976,5319.8
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1975,1975,5894.7
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1980,1980,76
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1979,1979,82
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1978,1978,87
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1977,1977,69
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1976,1976,76
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1975,1975,83
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1980,1980,1664.9
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1979,1979,1648.9
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1978,1978,1893.2
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1977,1977,1393.6
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1976,1976,1583.2
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1975,1975,1718.6
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1980,1980,70
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1979,1979,74
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1978,1978,81
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1977,1977,63
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1976,1976,73
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1975,1975,80
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1974,1974,8888.3
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1973,1973,7900.2
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1972,1972,7839.5
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1971,1971,7118.6
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1970,1970,7741.5
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1969,1969,7249.7
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1974,1974,56.8
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1973,1973,62.5
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1972,1972,57.6
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1971,1971,61.3
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1970,1970,63.2
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1969,1969,58.1
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1974,1974,33
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1973,1973,35
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1972,1972,32
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1971,1971,34
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1970,1970,35
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1969,1969,31
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1974,1974,346.4
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1973,1973,244.6
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1972,1972,296.4
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1971,1971,268.4
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1970,1970,337
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1969,1969,305.3
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1974,1974,57
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1973,1973,40
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1972,1972,48
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1971,1971,43
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1970,1970,53
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1969,1969,48
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1974,1974,658.5
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1973,1973,567.4
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1972,1972,581.8
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1971,1971,573.3
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1970,1970,577.6
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1969,1969,522.9
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1974,1974,70
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1973,1973,63
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1972,1972,65
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1971,1971,66
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1970,1970,69
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1969,1969,52
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1974,1974,6024.3
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1973,1973,5452.9
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1972,1972,5276.3
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1971,1971,4840.8
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1970,1970,5158.8
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1969,1969,4925.6
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1974,1974,86
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1973,1973,81
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1972,1972,79
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1971,1971,76
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1970,1970,83
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1969,1969,77
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1974,1974,1802.3
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1973,1973,1572.8
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1972,1972,1627.4
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1971,1971,1374.8
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1970,1970,1604.9
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1969,1969,1437.8
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1974,1974,82
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1973,1973,74
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1972,1972,76
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1971,1971,68
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1970,1970,80
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1969,1969,67
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1968,1968,6028.1
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1967,1967,7428.1
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1966,1966,6412.8
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1965,1965,7925.9
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1964,1964,6725.6
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1963,1963,7541.2
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1968,1968,64.5
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1967,1967,57.9
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1966,1966,65.4
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1965,1965,69.1
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1964,1964,70.8
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1963,1963,73.6
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1968,1968,35
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1967,1967,31
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1966,1966,33
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1965,1965,34
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1964,1964,34
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1963,1963,35
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1968,1968,262.1
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1967,1967,273
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1966,1966,262.6
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1965,1965,330.9
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1964,1964,313.5
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1963,1963,326.7
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1968,1968,40
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1967,1967,43
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1966,1966,41
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1965,1965,55
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1964,1964,53
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1963,1963,56
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1968,1968,533.3
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1967,1967,532.7
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1966,1966,532.1
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1965,1965,561
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1964,1964,525.4
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1963,1963,498.2
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1968,1968,62
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1967,1967,60
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1966,1966,61
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1965,1965,68
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1964,1964,68
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1963,1963,71
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1968,1968,4037.2
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1967,1967,5001.5
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1966,1966,4241.1
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1965,1965,5212.8
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1964,1964,4423
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1963,1963,4844.6
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1968,1968,62
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1967,1967,73
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1966,1966,62
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1965,1965,78
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1964,1964,72
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1963,1963,85
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1968,1968,1131
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1967,1967,1563
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1966,1966,1311.6
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1965,1965,1752.1
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1964,1964,1392.9
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1963,1963,1798.1
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1968,1968,51
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1967,1967,65
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1966,1966,55
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1965,1965,72
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1964,1964,59
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1963,1963,77
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1962,1962,6807
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1961,1961,6043.4
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1960,1960,6226.7
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1958,1958,6735.1
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1957,1957,6366.7
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1955,1955,6923.6
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1962,1962,71.8
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1961,1961,72.8
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1960,1960,98.2
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1958,1958,91.5
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1957,1957,98.1
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1955,1955,94.7
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1962,1962,32
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1961,1961,30
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1960,1960,37
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1958,1958,34
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1957,1957,35
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1955,1955,33
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1962,1962,313.9
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1961,1961,258.6
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1960,1960,288.6
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1958,1958,304.4
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1957,1957,295.9
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1955,1955,321
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1962,1962,53
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1961,1961,42
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1960,1960,47
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1958,1958,51
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1957,1957,50
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1955,1955,53
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1962,1962,462.8
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1961,1961,423.7
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1960,1960,472.8
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1958,1958,450.3
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1957,1957,476.4
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1955,1955,451.4
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1962,1962,68
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1961,1961,54
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1960,1960,58
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1958,1958,58
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1957,1957,62
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1955,1955,61
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1962,1962,4335.1
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1961,1961,3770.5
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1960,1960,3806.9
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1958,1958,4204.6
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1957,1957,3922.8
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1955,1955,4305.9
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1962,1962,81
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1961,1961,64
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1960,1960,62
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1958,1958,67
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1957,1957,63
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1955,1955,71
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1962,1962,1623.4
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1961,1961,1517.8
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1960,1960,1560.2
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1958,1958,1684.3
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1957,1957,1573.5
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1955,1955,1750.6
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1962,1962,66
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1961,1961,51
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1960,1960,52
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1958,1958,58
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1957,1957,55
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1955,1955,64
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1950,1950,6665.1
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1949,1949,6915.2
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1948,1948,6143.3
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1947,1947,6633.1
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1946,1946,6538.8
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1945,1945,5360.2
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1950,1950,89.4
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1949,1949,106.9
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1948,1948,95.5
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1947,1947,102.6
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1946,1946,81.5
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1945,1945,71.8
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1950,1950,33
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1949,1949,42
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1948,1948,39
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1947,1947,43
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1946,1946,36
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1945,1945,29
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1950,1950,296.4
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1949,1949,335.3
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1948,1948,259.3
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1947,1947,299.7
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1946,1946,300.1
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1945,1945,229.2
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1950,1950,49
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1949,1949,56
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1948,1948,42
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1947,1947,49
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1946,1946,47
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1945,1945,31
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1950,1950,499.8
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1949,1949,463.8
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1948,1948,478.8
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1947,1947,505.1
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1946,1946,489.1
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1945,1945,477.7
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1950,1950,65
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1949,1949,59
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1948,1948,60
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1947,1947,61
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1946,1946,58
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1945,1945,44
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1950,1950,4216.4
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1949,1949,4341
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1948,1948,3879.3
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1947,1947,4217.7
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1946,1946,4205.4
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1945,1945,3570.9
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1950,1950,75
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1949,1949,78
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1948,1948,68
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1947,1947,71
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1946,1946,70
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1945,1945,52
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1950,1950,1563.4
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1949,1949,1668.2
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1948,1948,1430.4
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1947,1947,1508
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1946,1946,1462.7
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1945,1945,1010.6
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1950,1950,66
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1949,1949,74
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1948,1948,65
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1947,1947,70
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1946,1946,67
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1945,1945,38
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1944,1944,7297.7
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1943,1943,6944.5
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1942,1942,5738
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1941,1941,6828.5
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1940,1940,6516.6
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1939,1939,6690.8
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1944,1944,99.2
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1943,1943,62.7
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1942,1942,61.8
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1941,1941,83.3
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1940,1940,67.2
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1939,1939,73.4
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1944,1944,43
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1943,1943,28
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1942,1942,25
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1941,1941,42
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1940,1940,34
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1939,1939,39
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1944,1944,399.1
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1943,1943,353
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1942,1942,218.7
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1941,1941,280.2
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1940,1940,301
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1939,1939,284.7
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1944,1944,54
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1943,1943,47
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1942,1942,27
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1941,1941,40
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1940,1940,43
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1939,1939,41
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1944,1944,678.3
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1943,1943,593.3
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1942,1942,498.9
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1941,1941,543.7
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1940,1940,602.6
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1939,1939,600.8
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1944,1944,64
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1943,1943,54
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1942,1942,43
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1941,1941,51
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1940,1940,57
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1939,1939,57
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1944,1944,4567.8
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1943,1943,4444.6
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1942,1942,3836.4
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1941,1941,4475.5
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1940,1940,4185.9
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1939,1939,4345.6
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1944,1944,67
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1943,1943,59
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1942,1942,47
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1941,1941,60
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1940,1940,56
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1939,1939,61
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1944,1944,1553.3
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1943,1943,1490.9
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1942,1942,1122.2
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1941,1941,1445.8
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1940,1940,1359.9
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1939,1939,1386.3
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1944,1944,62
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1943,1943,52
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1942,1942,37
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1941,1941,55
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1940,1940,52
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1939,1939,57
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1938,1938,7055
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1937,1937,5551.7
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1936,1936,4783.7
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1935,1935,5686.6
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1934,1934,5624.8
+0,Mongolia,Монгол Улс,national,,"Young livestock, total",Бүгд,0,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1933,1933,5032.4
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1938,1938,70.6
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1937,1937,62.1
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1936,1936,58.9
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1935,1935,72.2
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1934,1934,63.1
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1933,1933,68.5
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1938,1938,31
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1937,1937,32
+0,Mongolia,Монгол Улс,national,,Camel calf,Ботго,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1936,1936,30
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1938,1938,345.6
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1937,1937,106.4
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1936,1936,183.4
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1935,1935,216.6
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1934,1934,211
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1933,1933,192.4
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1938,1938,55
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1937,1937,19
+0,Mongolia,Монгол Улс,national,,Foals,Унага,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1936,1936,36
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1938,1938,592.5
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1937,1937,296.1
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1936,1936,448.9
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1935,1935,470.2
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1934,1934,410.1
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1933,1933,364.9
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1938,1938,58
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1937,1937,32
+0,Mongolia,Монгол Улс,national,,Calves,Тугал,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1936,1936,47
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1938,1938,4575.2
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1937,1937,3921
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1936,1936,3255.2
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1935,1935,3726.9
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1934,1934,3756.1
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1933,1933,3355.3
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1938,1938,68
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1937,1937,62
+0,Mongolia,Монгол Улс,national,,Lambs,Хурга,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1936,1936,50
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1938,1938,1471.1
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1937,1937,1166.1
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1936,1936,837.3
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1935,1935,1200.7
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1934,1934,1184.2
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,Number of survivals-Total,Бойжуулсан төл - Бүгд,0,1933,1933,1051.3
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1938,1938,67
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1937,1937,56
+0,Mongolia,Монгол Улс,national,,Kids,Ишиг,1,"Average survivals rate per 100 female breeding stock, by heads","100 эх малаас бойжуулсан төл, толгой",1,1936,1936,38

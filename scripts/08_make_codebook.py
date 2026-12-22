@@ -87,6 +87,7 @@ D = {
     # NDVI (scripts/23_download_ndvi.py, 07c_merge_ndvi.py; D45, D46, D48)
     "s_prev_summer_ndvi": ("Pasture greenness (NDVI) in the summer before the winter: mean of four 16-day images, mid-July to end of August of year Y-1, over a 10 x 10 km box at one point per soum (aimag panel: mean of its soums). 0 = bare, about 0.5+ = lush", "NDVI (unitless, -1 to 1)", "NASA MODIS MOD13Q1 v061 via ORNL DAAC web service (doi:10.3334/ORNLDAAC/1600)", "", "From summer 2000 only; one box per soum (L24)"),
     "s_prev_summer_ndvi_pct_normal": ("s_prev_summer_ndvi as % of the unit's 2000-2024 average (low = brown summer)", "percent", "derived (D48)", "", "Normal is 2000-2024, not 1991-2020 like the weather columns (MODIS starts in 2000)"),
+    "s_prev_summer_rain_flag": ("Data-quality flag for s_prev_summer_rain_*: 'era5land_too_dry_2023' marks the winter after summer 2023, when ERA5-Land put the whole country about 40 points too dry compared with 29 weather stations; empty otherwise", "", "derived (D56, scripts/30 and 07d)", "", "Use station data or NASA POWER for summer 2023 rain"),
     "summer_year": ("Year of the summer (July-August)", "year", "", "", "NDVI file only"),
     "ndvi_summer_mean": ("Mean NDVI of the summer's 16-day images (mid-July to end of August)", "NDVI (unitless)", "NASA MODIS MOD13Q1 v061 via ORNL DAAC", "", "NDVI file only"),
     "ndvi_images": ("Number of 16-day images averaged (4 expected; at least 3 required)", "count", "derived", "", "NDVI file only"),

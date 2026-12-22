@@ -47,7 +47,7 @@
 - [ ] Delgerbat: check the Mongolian subtitle and the "About" wording (it speaks in your voice)
 - [x] Publishing files ready: .github/workflows/pages.yml (manual), .zenodo.json, docs/PUBLISH_CHECKLIST.md
 - [ ] December: follow docs/PUBLISH_CHECKLIST.md
-- [ ] Later: add basis-risk map and charts once Phase 3 triggers are final
+- [x] Later: add basis-risk map and charts once Phase 3 triggers are final (done; v1.0 adds the 2026 threshold map, D73)
 
 ## Phase 3: species (D22)
 - [x] Species basis-risk script: `python3 scripts/12_species_basis_risk.py`
@@ -105,7 +105,14 @@
 ## Data hub (from 2026-12-15)
 - [x] Map NSO catalogue (scripts/27) and download 30 more tables (scripts/28, D55)
 - [x] Weather stations vs ERA5-Land / POWER (scripts/30, D56)
-- [ ] Add quality flag for ERA5-Land summer-2023 rain to the panels; update website rain note ("29 stations confirm")
-- [ ] Clean + verify new tables one by one (priority: young survival soum, adult losses by quarter, hay and fodder, herder households 1991+, herd-size groups, disasters monthly, stations)
-- [ ] Per-soum insurance thresholds from government resolutions (legalinfo.mn) 2024-2026 and 2026-2028
-- [ ] Data catalogue + soum explorer pages on the website
+- [x] Summer-2023 rain flag (07d) and website rain notes cite 29 stations
+- [x] All 30 new tables tidied and checked: 4 verified, 26 consistent (scripts/31, 32; D57)
+- [x] Official insurance thresholds for every soum 2015-2028 (D61), payout replay redone with them
+- [x] Data catalogue on the website (D59)
+- [ ] Soum explorer page (pick a soum, see all its tables)
+
+- [x] Herd opening prototype (site/herd.html, D62)
+- [x] Opening replaced: still herd picture with a short entrance (D69)
+- [ ] Delgerbat: read the Mongolian text of the new "2026 thresholds" section and the "Terms used on this site" glossary aloud once; mark anything that sounds unnatural (D73)
+- [ ] Optional: find an NSO methodology note defining "зүй бус хорогдол" and replace our plain-language definition (L29)
+- [ ] Delgerbat: search 3 soums in the box above the map you know (home aimag, a Gobi soum, a soum hit in 2023/24) and check the numbers feel right (D74)

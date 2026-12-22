@@ -1,0 +1,923 @@
+place_code,place_name_en,place_name_mn,level,aimag_code,indicator_en,indicator_mn,indicator_depth,period,year,value
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2026-2,2026,296744267
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2026-1,2026,140240107.41
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2025-4,2025,584557276.68
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2025-3,2025,462290099.7
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2025-2,2025,245501037.5
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2025-1,2025,108016422.71
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2026-2,2026,249352790.93
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2026-1,2026,122236939.96
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2025-4,2025,515578093.78
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2025-3,2025,411892323.79
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2025-2,2025,210588601.86
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2025-1,2025,93567240.83
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2026-2,2026,46432209.11
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2026-1,2026,20745907.88
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2025-4,2025,102188594.72
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2025-3,2025,83276831.82
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2025-2,2025,48638964.67
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2025-1,2025,18904373.23
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2026-2,2026,36804960.83
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2026-1,2026,18257739.77
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2025-4,2025,146589087.55
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2025-3,2025,128505671.04
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2025-2,2025,33148356.8
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2025-1,2025,13532654.48
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2026-2,2026,82080062.34
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2026-1,2026,35699314.18
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2025-4,2025,139346753.27
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2025-3,2025,105447832.29
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2025-2,2025,70182025.79
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2025-1,2025,33970024.07
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2026-2,2026,1743350.68
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2026-1,2026,754946.41
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2025-4,2025,6824826.63
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2025-3,2025,6083391.01
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2025-2,2025,2032149.95
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2025-1,2025,1046697.4
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2026-2,2026,21863259.16
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2026-1,2026,12692779.95
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2025-4,2025,12554311.61
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2025-3,2025,7691156.25
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2025-2,2025,6750732
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2025-1,2025,2770176.17
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2026-2,2026,349529.99
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2026-1,2026,154778.33
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2025-4,2025,4128565.79
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2025-3,2025,3187979.18
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2025-2,2025,386841.06
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2025-1,2025,144217.77
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2026-2,2026,20716813.24
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2026-1,2026,13574130.04
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2025-4,2025,21578888.19
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2025-3,2025,18301744.5
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2025-2,2025,17392379.76
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2025-1,2025,8492470.17
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2026-2,2026,631057.13
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2026-1,2026,218757.97
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2025-4,2025,1363593.82
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2025-3,2025,1080448.1
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2025-2,2025,822631.49
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2025-1,2025,294828.02
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2026-2,2026,23523619.16
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2026-1,2026,9719182.44
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2025-4,2025,58801344.4
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2025-3,2025,28221033.63
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2025-2,2025,18125645.64
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2025-1,2025,6445011.36
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2026-2,2026,5079258.5
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2026-1,2026,3348383.03
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2025-4,2025,6093031.64
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2025-3,2025,17963408.19
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2025-2,2025,4332622.95
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2025-1,2025,2245182.65
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2026-2,2026,4205069.31
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2026-1,2026,2056039.68
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2025-4,2025,7631220.01
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2025-3,2025,4614897.28
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2025-2,2025,3079936.91
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2025-1,2025,1263581.74
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2026-2,2026,32184.61
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2026-1,2026,20679.84
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2025-4,2025,62302.16
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2025-3,2025,59302.16
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2025-2,2025,59106.68
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2025-1,2025,10152.58
+0,Mongolia,Монгол Улс,national,,Railway and water transport vehicle insurance,Төмөр замын болон усан замын тээврийн хэрэгслийн,4,2026-2,2026,1483.5
+0,Mongolia,Монгол Улс,national,,Railway and water transport vehicle insurance,Төмөр замын болон усан замын тээврийн хэрэгслийн,4,2026-1,2026,230.4
+0,Mongolia,Монгол Улс,national,,Railway and water transport vehicle insurance,Төмөр замын болон усан замын тээврийн хэрэгслийн,4,2025-4,2025,66726.88
+0,Mongolia,Монгол Улс,national,,Railway and water transport vehicle insurance,Төмөр замын болон усан замын тээврийн хэрэгслийн,4,2025-3,2025,66726.88
+0,Mongolia,Монгол Улс,national,,Railway and water transport vehicle insurance,Төмөр замын болон усан замын тээврийн хэрэгслийн,4,2025-2,2025,230.4
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2026-2,2026,5889933.36
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2026-1,2026,4994070.02
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2025-4,2025,8348847.12
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2025-3,2025,7391901.45
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2025-2,2025,5636977.78
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2025-1,2025,4447871.18
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2026-2,2026,39884779.67
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2026-1,2026,14756555.64
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2025-4,2025,60132917.33
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2025-3,2025,44957245.8
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2025-2,2025,31760072.02
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2025-1,2025,12596652.95
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2026-2,2026,39884779.67
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2026-1,2026,14756555.64
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2025-4,2025,44957245.8
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2025-3,2025,44957245.8
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2025-2,2025,31760072.02
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2025-1,2025,12596652.95
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2026-2,2026,7506696.4
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2026-1,2026,3246611.81
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2025-4,2025,8846265.57
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2025-3,2025,5440530.11
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2025-2,2025,3152363.61
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2025-1,2025,1852528.93
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2026-2,2026,4778053.92
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2026-1,2026,1706229.49
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2025-4,2025,2985323.88
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2025-3,2025,1374490.82
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2025-2,2025,681806.27
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2025-1,2025,366230.02
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2026-2,2026,763297.82
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2026-1,2026,588194.92
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2025-4,2025,2572910.63
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2025-3,2025,1887126.24
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2025-2,2025,995410.78
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2025-1,2025,747465.06
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2026-2,2026,363267.07
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2026-1,2026,177356.32
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2025-4,2025,840582.06
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2025-3,2025,611699.91
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2025-2,2025,396494.58
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2025-1,2025,198239.87
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2026-2,2026,1602077.59
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2026-1,2026,774831.08
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2025-4,2025,2447449
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2025-3,2025,1567213.13
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2025-2,2025,1078651.98
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2025-1,2025,540593.97
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2024-4,2024,502854032.9
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2024-3,2024,400359860.29
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2024-2,2024,222096716.23
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2024-1,2024,107756479.34
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2023-4,2023,392007676.71
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2023-3,2023,283511938.95
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2024-4,2024,443278714.99
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2024-3,2024,353661184.84
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2024-2,2024,190153426.78
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2024-1,2024,95341892.52
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2023-4,2023,341993845.38
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2023-3,2023,243874504.81
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2024-4,2024,75504529.15
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2024-3,2024,59177045.03
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2024-2,2024,35754188.19
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2024-1,2024,16337130.69
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2023-4,2023,56389331.52
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2023-3,2023,37771957.93
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2024-4,2024,128864916.93
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2024-3,2024,115060178.49
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2024-2,2024,36764511.36
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2024-1,2024,20197762.55
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2023-4,2023,87342565.24
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2023-3,2023,74933901.63
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2024-4,2024,134696374.93
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2024-3,2024,100229213.53
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2024-2,2024,62720570.47
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2024-1,2024,26556279.68
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2023-4,2023,94067926.82
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2023-3,2023,66882653.65
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2024-4,2024,6258478.02
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2024-3,2024,4868015.56
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2024-2,2024,1939037.26
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2024-1,2024,1023865.07
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2023-4,2023,4862564.64
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2023-3,2023,4087908.51
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2024-4,2024,10094653.87
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2024-3,2024,8451225.67
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2024-2,2024,6008623.14
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2024-1,2024,3299209.91
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2023-4,2023,24457271.46
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2023-3,2023,2720494.76
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2023-4,2023,39312.52
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2023-3,2023,39312.52
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2024-4,2024,3945713.57
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2024-3,2024,2585645.35
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2024-2,2024,967965.82
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2024-1,2024,441853.96
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2023-4,2023,4953305.94
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2023-3,2023,4174298.7
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2024-4,2024,22108605.68
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2024-3,2024,16093728.63
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2024-2,2024,12371040.95
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2024-1,2024,10688520.42
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2023-4,2023,15857516.34
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2023-3,2023,10700440.88
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2024-4,2024,1424676.4
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2024-3,2024,824915.18
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2024-2,2024,616119.58
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2024-1,2024,237140.42
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2023-4,2023,1092111.87
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2023-3,2023,573319.23
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2024-4,2024,42399116.84
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2024-3,2024,31874800.59
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2024-2,2024,22430715.99
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2024-1,2024,8649037.91
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2023-4,2023,29782016.26
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2023-3,2023,24851212.1
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2024-4,2024,3863334.89
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2024-3,2024,3000597.26
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2024-2,2024,2457330.91
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2024-1,2024,916763.36
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2023-4,2023,2014763.49
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2023-3,2023,1494066.79
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2024-4,2024,4275889.34
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2024-3,2024,3355250.8
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2024-2,2024,2290910.33
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2024-1,2024,1164656.1
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2023-4,2023,8490381.01
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2023-3,2023,6906806.85
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2024-4,2024,79034.76
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2024-3,2024,76917.96
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2024-2,2024,51742.58
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2024-1,2024,7863
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2023-4,2023,37503.7
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2023-3,2023,31792.38
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2024-4,2024,9763390.61
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2024-3,2024,8063650.81
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2024-2,2024,5780670.21
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2024-1,2024,5821809.46
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2023-4,2023,12607274.56
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2023-3,2023,8706338.88
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2024-4,2024,55049781.42
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2024-3,2024,43592076.53
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2024-2,2024,30236682.22
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2024-1,2024,11565993.66
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2023-4,2023,46867105.79
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2023-3,2023,36765075.95
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2024-4,2024,55049781.42
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2024-3,2024,43592076.53
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2024-2,2024,30236682.22
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2024-1,2024,11565993.66
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2023-4,2023,46867105.79
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2023-3,2023,36765075.95
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2024-4,2024,4525536.49
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2024-3,2024,3106598.92
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2024-2,2024,1706607.24
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2024-1,2024,848593.16
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2023-4,2023,3146725.54
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2023-3,2023,2872358.19
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2024-4,2024,760635.99
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2024-3,2024,541044.38
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2024-2,2024,364525.53
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2024-1,2024,196346.57
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2023-4,2023,642588.15
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2023-3,2023,666524.77
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2024-4,2024,1096066.89
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2024-3,2024,623156.17
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2024-2,2024,82360.41
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2024-1,2024,33383.57
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2023-4,2023,120181.45
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2023-3,2023,85775.97
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2024-4,2024,746397.59
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2024-3,2024,555505.02
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2024-2,2024,371221.51
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2024-1,2024,180159.9
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2023-4,2023,697108.65
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2023-3,2023,486369.55
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2024-4,2024,1922436.01
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2024-3,2024,1386893.35
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2024-2,2024,888499.78
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2024-1,2024,438703.12
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2023-4,2023,1686847.3
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2023-3,2023,1633687.91
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2023-2,2023,169207669.87
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2023-1,2023,74699326.14
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2022-4,2022,300716623.47
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2022-3,2022,216329114.67
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2022-2,2022,124256304.59
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2022-1,2022,50450305.52
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2023-2,2023,141118263.21
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2023-1,2023,63440511.47
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2022-4,2022,257038178.09
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2022-3,2022,182045620
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2022-2,2022,99876087.32
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2022-1,2022,41415110.52
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2023-2,2023,25431230.97
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2023-1,2023,10854142.79
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2022-4,2022,47091282.53
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2022-3,2022,30754927.49
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2022-2,2022,22257136.66
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2022-1,2022,8674293.27
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2023-2,2023,25503096.61
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2023-1,2023,8869291.59
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2022-4,2022,71543674.67
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2022-3,2022,53731437.79
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2022-2,2022,17432275.12
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2022-1,2022,7884592.25
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2023-2,2023,43535148.82
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2023-1,2023,18605715.97
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2022-4,2022,66428870.89
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2022-3,2022,48995769.8
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2022-2,2022,29905176.3
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2022-1,2022,12826090.37
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2023-2,2023,3044181.62
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2023-1,2023,922140.18
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2022-4,2022,4456130.4
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2022-3,2022,3521062.7
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2022-2,2022,2503729.77
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2022-1,2022,548824.32
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2023-2,2023,2100883.66
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2023-1,2023,1642363.63
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2022-4,2022,10186128.51
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2022-3,2022,5992141.99
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2022-2,2022,3233947.82
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2022-1,2022,336669.53
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2023-2,2023,37720.52
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2022-4,2022,5153.04
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2022-3,2022,4242.77
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2022-2,2022,4242.77
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2022-1,2022,4242.77
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2023-2,2023,806253.46
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2023-1,2023,152641.91
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2022-4,2022,3774023.36
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2022-3,2022,3624023.23
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2022-2,2022,1145290.95
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2022-1,2022,204203.36
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2023-2,2023,7652177.1
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2023-1,2023,3418536.72
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2022-4,2022,11567159.05
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2022-3,2022,6862568.33
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2022-2,2022,4482198.79
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2022-1,2022,1454648.77
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2023-2,2023,366922.43
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2023-1,2023,153648.7
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2022-4,2022,566065.48
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2022-3,2022,392685.25
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2022-2,2022,260691.14
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2022-1,2022,101871.56
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2023-2,2023,19636437.37
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2023-1,2023,10614407.83
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2022-4,2022,25148709.06
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2022-3,2022,20749519.33
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2022-2,2022,14087563.07
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2022-1,2022,7537576.36
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2023-2,2023,1169376.96
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2023-1,2023,134600.84
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2022-4,2022,2104689.02
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2022-3,2022,627096.56
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2022-2,2022,449163.59
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2022-1,2022,236701.34
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2023-2,2023,4324399.54
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2023-1,2023,1688145.79
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2022-4,2022,4423701.94
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2022-3,2022,3633861.08
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2022-2,2022,2468818.44
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2022-1,2022,951185.93
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2023-2,2023,31472.38
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2023-1,2023,4926.38
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2022-4,2022,486910.56
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2022-3,2022,206973.99
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2022-2,2022,150663.64
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2022-1,2022,77479.3
+0,Mongolia,Монгол Улс,national,,Railway and water transport vehicle insurance,Төмөр замын болон усан замын тээврийн хэрэгслийн,4,2022-4,2022,90
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2023-2,2023,7478961.77
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2023-1,2023,6379949.13
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2022-4,2022,9255589.58
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2022-3,2022,2949309.7
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2022-2,2022,1495189.25
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2022-1,2022,576731.4
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2023-2,2023,26024884.06
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2023-1,2023,10026076.05
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2022-4,2022,40954784.61
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2022-3,2022,32170213.73
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2022-2,2022,22762633.81
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2022-1,2022,8483126.79
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2023-2,2023,26024884.06
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2023-1,2023,10026076.05
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2022-4,2022,40954784.61
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2022-3,2022,32170213.73
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2022-2,2022,22762633.81
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2022-1,2022,8483126.79
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2023-2,2023,2064522.6
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2023-1,2023,1232738.62
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2022-4,2022,2723660.77
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2022-3,2022,2113280.93
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2022-2,2022,1617583.46
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2022-1,2022,552068.21
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2023-2,2023,479742.14
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2023-1,2023,376466.54
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2022-4,2022,521674.75
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2022-3,2022,434585.12
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2022-2,2022,315771.66
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2022-1,2022,83224.69
+0,Mongolia,Монгол Улс,national,,Whole life insurance,Насан туршийн,4,2022-4,2022,1906.55
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2023-2,2023,60332.9
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2023-1,2023,23408.57
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2022-4,2022,97390.84
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2022-3,2022,70717.19
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2022-2,2022,49142.29
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2022-1,2022,24230.01
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2023-2,2023,313060.44
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2023-1,2023,145972.83
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2022-4,2022,702148.14
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2022-3,2022,544810.48
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2022-2,2022,382799.7
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2022-1,2022,218016.03
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2023-2,2023,1211387.13
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2023-1,2023,686890.68
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2022-4,2022,1400540.49
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2022-3,2022,1063168.15
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2022-2,2022,869869.81
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2022-1,2022,226597.49
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2021-4,2021,243326288.73
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2021-3,2021,188492461.4
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2021-2,2021,111138716.31
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2021-1,2021,38956510.57
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2020-4,2020,201495000.06
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2020-3,2020,159942404.48
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2021-4,2021,204211006.25
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2021-3,2021,158378913.88
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2021-2,2021,91398831.81
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2021-1,2021,31667577.58
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2020-4,2020,165432959.82
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2020-3,2020,129509268.55
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2021-4,2021,31254897.89
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2021-3,2021,22655080.08
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2021-2,2021,15691851.08
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2021-1,2021,5443318.93
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2020-4,2020,31381598.51
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2020-3,2020,22422179.68
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2021-4,2021,65490664.04
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2021-3,2021,55673421.76
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2021-2,2021,25990903.1
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2021-1,2021,5942661.05
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2020-4,2020,49537485.27
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2020-3,2020,39193862.95
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2021-4,2021,48928303.17
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2021-3,2021,35713799.96
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2021-2,2021,21834061.81
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2021-1,2021,9221978.6
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2020-4,2020,34820893.73
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2020-3,2020,26619271.14
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2021-4,2021,3553713.14
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2021-3,2021,2814809.01
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2021-2,2021,2066052.27
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2021-1,2021,463350.61
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2020-4,2020,3317076.99
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2020-3,2020,2351196.63
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2021-4,2021,4180030.82
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2021-3,2021,3018178.7
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2021-2,2021,1506838.46
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2021-1,2021,788953.34
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2020-4,2020,9097679.15
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2020-3,2020,8947050.68
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2021-4,2021,341633.68
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2021-3,2021,341633.68
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2021-2,2021,341633.68
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2020-4,2020,431412.67
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2020-3,2020,204774.6
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2021-4,2021,3803350.46
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2021-3,2021,2941062.31
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2021-2,2021,1286644.11
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2021-1,2021,254755.85
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2020-4,2020,3423208.51
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2020-3,2020,3208201.15
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2021-4,2021,11184367.08
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2021-3,2021,7125397.82
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2021-2,2021,3108872.8
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2021-1,2021,480536.7
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2020-4,2020,6431086.53
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2020-3,2020,5307124.94
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2021-4,2021,593872.18
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2021-3,2021,435818.99
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2021-2,2021,279701.91
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2021-1,2021,117636.73
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2020-4,2020,560115.06
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2020-3,2020,366452.97
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2021-4,2021,19765265.21
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2021-3,2021,16891349.85
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2021-2,2021,14147462.98
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2021-1,2021,7158197.3
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2020-4,2020,14656606.97
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2020-3,2020,11848589.76
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2021-4,2021,2996665.1
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2021-3,2021,1897932.89
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2021-2,2021,1408752.95
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2021-1,2021,903157.68
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2020-4,2020,1703803.62
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2020-3,2020,940480.75
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2021-4,2021,4510420.43
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2021-3,2021,2826870.04
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2021-2,2021,1763623.97
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2021-1,2021,570887.99
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2020-4,2020,2770899.83
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2020-3,2020,1922489.31
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2021-4,2021,212684.73
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2021-3,2021,154720.43
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2021-2,2021,154720.43
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2021-1,2021,135185.7
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2020-4,2020,195148.1
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2020-3,2020,117512.71
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2021-4,2021,7395138.32
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2021-3,2021,5888838.36
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2021-2,2021,1817712.26
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2021-1,2021,186957.1
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2020-4,2020,7105944.89
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2020-3,2020,6060081.26
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2021-4,2021,37323490.37
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2021-3,2021,28801984.93
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2021-2,2021,18765413.25
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2021-1,2021,6762555.85
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2020-4,2020,34582902.11
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2020-3,2020,29413468.5
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2021-4,2021,37323490.37
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2021-3,2021,28801984.93
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2021-2,2021,18765413.25
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2021-1,2021,6762555.85
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2020-4,2020,34582902.11
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2020-3,2020,29413468.5
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2021-4,2021,1791792.11
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2021-3,2021,1311562.58
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2021-2,2021,974471.26
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2021-1,2021,526377.14
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2020-4,2020,1479138.13
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2020-3,2020,1019667.43
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2021-4,2021,212786.63
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2021-3,2021,154524.02
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2021-2,2021,114098.23
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2021-1,2021,54868.19
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2020-4,2020,244295.98
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2020-3,2020,159040.74
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2021-4,2021,86867.06
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2021-3,2021,63508.74
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2021-2,2021,42210.45
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2021-1,2021,16322.37
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2020-4,2020,106605.48
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2020-3,2020,93822.86
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2021-4,2021,622945.97
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2021-3,2021,462388.13
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2021-2,2021,313671.26
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2021-1,2021,134053.24
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2020-4,2020,324268.23
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2020-3,2020,216429.7
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2021-4,2021,869192.44
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2021-3,2021,631141.69
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2021-2,2021,504491.32
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2021-1,2021,321133.34
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2020-4,2020,803968.44
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2020-3,2020,550374.13
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2020-2,2020,94799356.89
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2020-1,2020,40675702.63
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2019-4,2019,196600375.33
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2019-3,2019,156745382.09
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2019-2,2019,103640810.05
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2019-1,2019,38309929.87
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2020-2,2020,72911660.52
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2020-1,2020,33207163.45
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2019-4,2019,158841626.42
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2019-3,2019,126395579.9
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2019-2,2019,81322577.86
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2019-1,2019,30447813.86
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2020-2,2020,15795381.67
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2020-1,2020,6131412.05
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2019-4,2019,32312818.54
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2019-3,2019,21716646.26
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2019-2,2019,14991829.27
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2019-1,2019,5217461.2
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2020-2,2020,16393278.39
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2020-1,2020,7232867.01
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2019-4,2019,43342538.42
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2019-3,2019,39581985.56
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2019-2,2019,26140916.8
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2019-1,2019,5247801.34
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2020-2,2020,16541757.93
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2020-1,2020,7231661.69
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2019-4,2019,34717679.97
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2019-3,2019,25992377.24
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2019-2,2019,16889381.62
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2019-1,2019,6436540.82
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2020-2,2020,1020990.95
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2020-1,2020,351279.87
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2019-4,2019,3685734.54
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2019-3,2019,1719639.12
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2019-2,2019,1160207.58
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2019-1,2019,549923.51
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2020-2,2020,7773095.95
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2020-1,2020,6558649.02
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2019-4,2019,7755267.06
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2019-3,2019,7523280.48
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2019-2,2019,7509775.91
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2019-1,2019,6535446.97
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2020-2,2020,204614.63
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2019-4,2019,32846.41
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2019-3,2019,29130.61
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2019-2,2019,29028.91
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2020-2,2020,522741.38
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2020-1,2020,75736.7
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2019-4,2019,3883600.31
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2019-3,2019,3226094.96
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2019-2,2019,406196.21
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2019-1,2019,39397.28
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2020-2,2020,1787946.91
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2020-1,2020,409857.92
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2019-4,2019,7139291.56
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2019-3,2019,6645731.48
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2019-2,2019,2765682.65
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2019-1,2019,723908.34
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2020-2,2020,284805.06
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2020-1,2020,118205.13
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2019-4,2019,627939.18
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2019-3,2019,426120.54
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2019-2,2019,290206.85
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2019-1,2019,115191.15
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2020-2,2020,8936262.68
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2020-1,2020,3290734.35
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2019-4,2019,13796025.03
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2019-3,2019,9629103.89
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2019-2,2019,6463443.19
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2019-1,2019,3150342.71
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2020-2,2020,771643.75
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2020-1,2020,558421.17
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2019-4,2019,1178645.66
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2019-3,2019,818449.24
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2019-2,2019,980156.08
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2019-1,2019,630327.98
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2020-2,2020,1177967.77
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2020-1,2020,696853.57
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2019-4,2019,2744690.33
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2019-3,2019,1967007.36
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2019-2,2019,982094.25
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2019-1,2019,349322.72
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2020-2,2020,28970.81
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2020-1,2020,8945.43
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2019-4,2019,304713.79
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2019-3,2019,302349.46
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2019-2,2019,264104.81
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2019-1,2019,232568.4
+0,Mongolia,Монгол Улс,national,,Railway and water transport vehicle insurance,Төмөр замын болон усан замын тээврийн хэрэгслийн,4,2019-4,2019,50301.62
+0,Mongolia,Монгол Улс,national,,Railway and water transport vehicle insurance,Төмөр замын болон усан замын тээврийн хэрэгслийн,4,2019-3,2019,50301.62
+0,Mongolia,Монгол Улс,national,,Railway and water transport vehicle insurance,Төмөр замын болон усан замын тээврийн хэрэгслийн,4,2019-2,2019,50301.62
+0,Mongolia,Монгол Улс,national,,Railway and water transport vehicle insurance,Төмөр замын болон усан замын тээврийн хэрэгслийн,4,2019-1,2019,50301.62
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2020-2,2020,1672202.65
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2020-1,2020,542539.55
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2019-4,2019,7269534.02
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2019-3,2019,6767362.08
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2019-2,2019,2399252.1
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2019-1,2019,1169279.81
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2020-2,2020,21141639.49
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2020-1,2020,7098117.42
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2019-4,2019,36486349.98
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2019-3,2019,29426090.16
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2019-2,2019,21583743.14
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2019-1,2019,7444534.27
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2020-2,2020,21141639.49
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2020-1,2020,7098117.42
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2019-4,2019,36486349.98
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2019-3,2019,29426090.16
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2019-2,2019,21583743.14
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2019-1,2019,7444534.27
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2020-2,2020,746056.88
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2020-1,2020,370421.75
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2019-4,2019,1272398.94
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2019-3,2019,923712.03
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2019-2,2019,734489.06
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2019-1,2019,417581.74
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2020-2,2020,109166.79
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2020-1,2020,47577.29
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2019-4,2019,174627.62
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2019-3,2019,118839.26
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2019-2,2019,96637.58
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2019-1,2019,21965.24
+0,Mongolia,Монгол Улс,national,,Whole life insurance,Насан туршийн,4,2019-4,2019,1841.22
+0,Mongolia,Монгол Улс,national,,Whole life insurance,Насан туршийн,4,2019-3,2019,1282
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2020-2,2020,76503.27
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2020-1,2020,45120.41
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2019-4,2019,99275.22
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2019-3,2019,87262.05
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2019-2,2019,74010.39
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2019-1,2019,42972.46
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2020-2,2020,133008.11
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2020-1,2020,57675.5
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2019-4,2019,203533.2
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2019-3,2019,145614.15
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2019-2,2019,88827.05
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2019-1,2019,42750.15
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2020-2,2020,427378.71
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2020-1,2020,220048.55
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2019-4,2019,793121.68
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2019-3,2019,570714.57
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2019-2,2019,475014.04
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2019-1,2019,309893.89
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2018-4,2018,176966490.22
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2018-3,2018,124677164.2
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2018-2,2018,84043217.94
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2018-1,2018,35332649.31
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2017-4,2017,141180405.85
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2017-3,2017,112035001.86
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2018-4,2018,142565839.38
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2018-3,2018,97662477.94
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2018-2,2018,64378518.29
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2018-1,2018,28582651.74
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2017-4,2017,110734965.91
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2017-3,2017,87458386.12
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2018-4,2018,25251981.67
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2018-3,2018,17062460.84
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2018-2,2018,10973206.82
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2018-1,2018,3862225.86
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2017-4,2017,17857017.53
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2017-3,2017,12852234.57
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2018-4,2018,41924701.93
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2018-3,2018,24551625.99
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2018-2,2018,16978411.83
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2018-1,2018,5894984.45
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2017-4,2017,36699088.2
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2017-3,2017,30595295.17
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2018-4,2018,28132312.14
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2018-3,2018,20398896.57
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2018-2,2018,13168063.38
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2018-1,2018,5443219.73
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2017-4,2017,18547905.67
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2017-3,2017,13751019.67
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2018-4,2018,3444405.63
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2018-3,2018,1794889.33
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2018-2,2018,1196640.17
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2018-1,2018,299431.48
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2017-4,2017,1486294.78
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2017-3,2017,1044934.79
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2018-4,2018,8038765.41
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2018-3,2018,7944696.53
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2018-2,2018,7152904.49
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2018-1,2018,6853748.94
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2017-4,2017,7408142.44
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2017-3,2017,6403280.14
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2018-4,2018,136079.09
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2018-3,2018,118729.72
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2017-4,2017,42834.08
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2017-3,2017,46327.7
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2018-4,2018,3466234.42
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2018-3,2018,2454973.54
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2018-2,2018,429058.67
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2018-1,2018,67897.19
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2017-4,2017,2386028.23
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2017-3,2017,1627906.94
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2018-4,2018,1277452.15
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2018-3,2018,1293540.51
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2018-2,2018,1155861.99
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2018-1,2018,215187.64
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2017-4,2017,1460299.9
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2017-3,2017,1361576.34
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2018-4,2018,534767.06
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2018-3,2018,348802.56
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2018-2,2018,260696.13
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2018-1,2018,73028.69
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2017-4,2017,436929.99
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2017-3,2017,372675.22
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2018-4,2018,14999047.91
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2018-3,2018,9331936.12
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2018-2,2018,6635423.97
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2018-1,2018,3446661.1
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2017-4,2017,10766775.76
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2017-3,2017,7877789.94
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2018-4,2018,3489317.14
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2018-3,2018,2489622.49
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2018-2,2018,1684051.61
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2018-1,2018,750234.61
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2017-4,2017,3188958.9
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2017-3,2017,2094438.11
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2018-4,2018,3293058.8
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2018-3,2018,2417266.1
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2018-2,2018,1635548.17
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2018-1,2018,501213.13
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2017-4,2017,2927557.63
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2017-3,2017,1994253.29
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2018-4,2018,385023.8
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2018-3,2018,368507.19
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2018-2,2018,241219.57
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2018-1,2018,222363.5
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2017-4,2017,273466.34
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2017-3,2017,257873.46
+0,Mongolia,Монгол Улс,national,,Railway and water transport vehicle insurance,Төмөр замын болон усан замын тээврийн хэрэгслийн,4,2018-4,2018,51371.05
+0,Mongolia,Монгол Улс,national,,Railway and water transport vehicle insurance,Төмөр замын болон усан замын тээврийн хэрэгслийн,4,2018-3,2018,51371.05
+0,Mongolia,Монгол Улс,national,,Railway and water transport vehicle insurance,Төмөр замын болон усан замын тээврийн хэрэгслийн,4,2018-2,2018,51371.05
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2018-4,2018,8141321.17
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2018-3,2018,7035159.4
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2018-2,2018,2816060.42
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2018-1,2018,952455.42
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2017-4,2017,7253666.45
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2017-3,2017,7178780.78
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2018-4,2018,32979853.45
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2018-3,2018,25993915.24
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2018-2,2018,18938337.57
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2018-1,2018,6369789.97
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2017-4,2017,30445439.95
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2017-3,2017,24576615.75
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2018-4,2018,32979853.45
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2018-3,2018,25993915.24
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2018-2,2018,18938337.57
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2018-1,2018,6369789.97
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2017-4,2017,30445439.95
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2017-3,2017,24576615.75
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2018-4,2018,1420797.38
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2018-3,2018,1020771.02
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2018-2,2018,726362.09
+0,Mongolia,Монгол Улс,national,,Long-term or life insurance,Урт хугацааны буюу амьдралын даатгал,2,2018-1,2018,380207.6
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2018-4,2018,158791.76
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2018-3,2018,120732.37
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2018-2,2018,97470.68
+0,Mongolia,Монгол Улс,national,,Term life insurance,Хугацаат амьдралын,4,2018-1,2018,42509.61
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2018-4,2018,205278.9
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2018-3,2018,142793.67
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2018-2,2018,101137.06
+0,Mongolia,Монгол Улс,national,,Savings insurance,Хуримтлалын,4,2018-1,2018,59821.73
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2018-4,2018,40619.7
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2018-3,2018,34296.63
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2018-2,2018,17601.95
+0,Mongolia,Монгол Улс,national,,Pension insurance,Тэтгэврийн,4,2018-1,2018,12387.8
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2018-4,2018,1016107.01
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2018-3,2018,722948.35
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2018-2,2018,510152.39
+0,Mongolia,Монгол Улс,national,,Health insurance,Эрүүл мэндийн,4,2018-1,2018,265488.46
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2017-2,2017,83791046.57
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2017-1,2017,36610766.33
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2016-4,2016,111676547.48
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2016-3,2016,87858389.92
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2016-2,2016,60505252.39
+0,Mongolia,Монгол Улс,national,,Income from insurance premiums-Total,Даатгалын хураамжийн орлого-Нийт,0,2016-1,2016,26930263.9
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2017-2,2017,65408752.55
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2017-1,2017,30433746.93
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2016-4,2016,83881037.85
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2016-3,2016,65503891.74
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2016-2,2016,43972599.12
+0,Mongolia,Монгол Улс,national,,Voluntary insurance,Сайн дурын даатгал,2,2016-1,2016,21696099.84
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2017-2,2017,8663648.04
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2017-1,2017,2595271.13
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2016-4,2016,12331737.77
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2016-3,2016,9270250.37
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2016-2,2016,5568120.01
+0,Mongolia,Монгол Улс,national,,Accident and medical insurance,"Гэнэтийн осол, эмчилгээний",4,2016-1,2016,2211550.39
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2017-2,2017,24447569.65
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2017-1,2017,13610579.41
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2016-4,2016,31793234.17
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2016-3,2016,26886180.28
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2016-2,2016,19715891.8
+0,Mongolia,Монгол Улс,national,,Property insurance,Хөрөнгийн,4,2016-1,2016,13237618.28
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2017-2,2017,9443452.47
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2017-1,2017,3598961.41
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2016-4,2016,14481925.48
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2016-3,2016,11352789.38
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2016-2,2016,8140110.42
+0,Mongolia,Монгол Улс,national,,Motor vehicle insurance,Авто тээврийн хэрэгслийн,4,2016-1,2016,2601979.21
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2017-2,2017,637252.72
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2017-1,2017,237711.65
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2016-4,2016,1943624.94
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2016-3,2016,1405738.39
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2016-2,2016,625204.42
+0,Mongolia,Монгол Улс,national,,Cargo insurance,Ачааны,4,2016-1,2016,233513.19
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2017-2,2017,6231013.09
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2017-1,2017,69258.77
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2016-4,2016,3266532.24
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2016-3,2016,1845174.59
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2016-2,2016,916943.1
+0,Mongolia,Монгол Улс,national,,Construction and installation insurance,Барилга угсралтын,4,2016-1,2016,101376.54
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2016-4,2016,13699.15
+0,Mongolia,Монгол Улс,national,,Agricultural insurance,Газар тариалангийн,4,2016-3,2016,13699.15
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2017-2,2017,236506.84
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2017-1,2017,47882.98
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2016-4,2016,1158512.71
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2016-3,2016,669887.66
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2016-2,2016,309668.11
+0,Mongolia,Монгол Улс,national,,Livestock insurance,Мал амьтдын,4,2016-1,2016,19865.02
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2017-2,2017,1073564.39
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2017-1,2017,1010794.57
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2016-4,2016,3211073.28
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2016-3,2016,2525105.58
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2016-2,2016,1353943.38
+0,Mongolia,Монгол Улс,national,,Aircraft insurance,Агаарын хөлгийн,4,2016-1,2016,361780.73
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2017-2,2017,182237.27
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2017-1,2017,73395.35
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2016-4,2016,458880.47
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2016-3,2016,313084.26
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2016-2,2016,180344.28
+0,Mongolia,Монгол Улс,national,,Motor vehicle driver’s liability insurance,Авто тээврийн хэрэгслийн жолоочийн хариуцлагын,4,2016-1,2016,57626.55
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2017-2,2017,5048832.93
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2017-1,2017,3290954.82
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2016-4,2016,7857252.72
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2016-3,2016,5018596.52
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2016-2,2016,3302775.08
+0,Mongolia,Монгол Улс,national,,Liability insurance,Хариуцлагын,4,2016-1,2016,1578442.26
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2017-2,2017,1498118.31
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2017-1,2017,546287.19
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2016-4,2016,3232588.36
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2016-3,2016,2682534.61
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2016-2,2016,1868276
+0,Mongolia,Монгол Улс,national,,Financial insurance,Санхүүгийн,4,2016-1,2016,669410.7
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2017-2,2017,1163788.88
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2017-1,2017,291638.35
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2016-4,2016,1032576.63
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2016-3,2016,637125.41
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2016-2,2016,360029.54
+0,Mongolia,Монгол Улс,national,,Credit insurance,Зээлийн,4,2016-1,2016,194350.47
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2017-2,2017,238928.5
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2017-1,2017,218896.69
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2016-4,2016,280580.89
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2016-3,2016,279282.54
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2016-2,2016,228842.22
+0,Mongolia,Монгол Улс,national,,Fidelity insurance,Итгэлцлийн,4,2016-1,2016,15871.85
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2017-2,2017,6543839.47
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2017-1,2017,4842114.6
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2016-4,2016,2818819.05
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2016-3,2016,2604443
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2016-2,2016,1402450.78
+0,Mongolia,Монгол Улс,national,,"Liability insurance related to ownership, possession, or use of aircraft","Агаарын хөлгийг өмчлөх, эзэмших, ашиглахтай холбоотой хариуцлагын",4,2016-1,2016,412714.65
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2017-2,2017,18382294.02
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2017-1,2017,6177019.4
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2016-4,2016,27795509.63
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2016-3,2016,22354498.18
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2016-2,2016,16532653.27
+0,Mongolia,Монгол Улс,national,,Compulsory insurance,Албан журмын даатгал,2,2016-1,2016,5234164.06
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2017-2,2017,18382294.02
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2017-1,2017,6177019.4
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2016-4,2016,27795509.63
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2016-3,2016,22354498.18
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2016-2,2016,16532653.27
+0,Mongolia,Монгол Улс,national,,Driver’s liability insurance,Жолоочийн хариуцлагын,4,2016-1,2016,5234164.06

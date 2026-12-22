@@ -23,6 +23,7 @@ import importlib.util
 import json
 import pathlib
 import shutil
+import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -147,6 +148,9 @@ PAYOUT_2024 = {   # households paid for the 2023/24 dzud, by payout size (Mongol
     "₮5 million +": 203 + 15 + 10}
 PAYOUT_2024_MN = ["500,000 төгрөг хүртэл", "0.5–1 сая төгрөг", "1–5 сая төгрөг", "5 сая төгрөгөөс дээш"]
 PAID_2024_BN = 16.8
+SITE_VERSION = "1.0"   # D70: raise when the data or the method changes
+DATA_UPDATED = "2026-12-21"   # D70: date of the latest download from the sources (not the build date)
+SITE_URL = "https://delgerbat1.github.io/dzud-risk/"   # D81: the public address once deployed, ending in "/", e.g. "https://example.github.io/dzud/"; makes link previews work
 PAID_CUM_BN, PAID_CUM_HH = 26.1, 65000   # paid since the 2014 law, as of Jan 2025 (ikon.mn/n/3bsi, 2025-01-17)
 
 
@@ -233,19 +237,30 @@ def new_findings():
     u = {r["group"]: r for r in rd("outputs/uptake_after_bad_winters.csv")}
     n = {r[""]: float(r["value"]) for r in rd("outputs/ndvi_summary.csv")}
     rc = rd("outputs/rain_crosscheck_2023.csv")
+    stn = [r for r in rd("outputs/station_rain_check_2023.csv") if r["station_2023_pct"]]          # scripts/30, D56
+    stv = [float(r["station_2023_pct"]) for r in stn]
     pr = {}
     for r in rd("outputs/power_rule_comparison.csv"):                      # scripts/26, D51
         kind = "era5" if r["rule"].startswith("ERA5-Land") else "fair" if "re-set" in r["rule"] else None
         if kind:
             pr[(r["sample"], kind)] = float(r["caught_pct"])
     from statistics import median
+    ot = {r["measure"]: r["value"] for r in rd("outputs/payout_official_thresholds_totals.csv")}
+    from collections import Counter
+    th26 = Counter(r["first_threshold_pct"] for r in rd("data/processed/insurance_thresholds_2015_2028.csv")
+                   if r["insurance_year"] == "2026" and not r["aimag_code"].startswith("5"))
     pw = median(float(r["power_2023_pct_normal"]) for r in rc)
+    _th = th26_map()
     return {
-        "__T5_S6__": f'{tt["soum_winters_paid_6pct"]:,.0f}', "__T5_S5__": f'{tt["soum_winters_paid_5pct"]:,.0f}',
-        "__T5_P6__": f'{tt["payout_bn_mnt_6pct_all"]:.1f}', "__T5_P5__": f'{tt["payout_bn_mnt_5pct_all"]:.1f}',
-        "__T5_UP__": f'{tt["payout_increase_pct_all"]:.0f}', "__T5_UPNO24__": f'{tt["payout_increase_pct_without_2023_24"]:.0f}',
-        "__T5_LR6__": f'{100 * tt["loss_ratio_6pct_all"]:.0f}', "__T5_LR5__": f'{100 * tt["loss_ratio_5pct_all"]:.0f}',
-        "__T5_W0__": t[0]["winter"], "__T5_W0_MN__": f'{t[0]["winter"][:4]}-{int(t[0]["winter"][:4]) + 1}',
+        # D61: official thresholds (scripts/34, 35) replace the flat 6%/5% replay
+        "__T26_S__": f'{int(ot["soum_winters_paid_2026"]):,}', "__T26_S0__": f'{int(ot["soum_winters_paid_official"]):,}',
+        "__T26_P0__": f'{float(ot["payout_bn_official_all"]):.1f}', "__T26_P1__": f'{float(ot["payout_bn_2026_all"]):.1f}',
+        "__T26_UP__": f'{float(ot["payout_change_pct_all"]):.0f}', "__T26_UPNO24__": f'{float(ot["payout_change_pct_without_2023_24"]):.0f}',
+        "__T26_LR0__": f'{float(ot["per_100_premium_official"]):.0f}', "__T26_LR1__": f'{float(ot["per_100_premium_2026"]):.0f}',
+        "__T5_W0__": ot["first_winter"], "__T5_W0_MN__": f'{ot["first_winter"][:4]}-{int(ot["first_winter"][:4]) + 1}',
+        "__TH26_4__": str(th26["4"]), "__TH26_5__": str(th26["5"]), "__TH26_6__": str(th26["6"]),
+        "__T26_MORE__": f'{int(ot["soum_winters_paid_2026"]) - int(ot["soum_winters_paid_official"]):,}',
+        "__TH26_SVG__": _th[0], "__TH_LOW__": str(_th[1]), "__TH_SAME__": str(_th[2]), "__TH_HIGH__": str(_th[3]),
         "__UPQ1__": f'{float(q["smallest"]["median_uptake_pct"]):.0f}', "__UPQ4__": f'{float(q["largest"]["median_uptake_pct"]):.0f}',
         "__UP30__": f'{-float(u["30%+"]["median_change_pct"]):.0f}', "__UPMOD__": f'{float(u["6-15%"]["median_change_pct"]):.0f}',
         "__UPHH30__": f'{float(u["30%+"]["median_herder_hh_change_pct"]):+.1f}'.replace("-", "−"),
@@ -255,6 +270,7 @@ def new_findings():
         "__R2324__": f'{n["median_rain_pct_2023_24"]:.0f}', "__PW2324__": f"{pw:.0f}", "__PWN__": str(len(rc)),
         "__SNOW24__": f'{n["caught_2023_24_by_snow"]:.0f}', "__DIS24__": f'{n["disasters_2023_24"]:.0f}',
         "__SENS__": f'{n["caught_pct_if_2023_rain_unknown"]:.0f}',
+        "__ST_N__": str(len(stn)), "__ST_MED__": f"{median(stv):.0f}", "__ST_DRY__": str(sum(v < 70 for v in stv)),
         "__PWR_ALL__": f'{pr[("all winters", "fair")]:.0f}', "__PWR_NO24__": f'{pr[("without 2023/24", "fair")]:.0f}',
         "__ERA_NO24__": f'{pr[("without 2023/24", "era5")]:.0f}',
     }
@@ -308,9 +324,15 @@ def map_data():
         for ft in json.load(fh)["features"]:
             c = cw.get(ft["properties"]["adm2_pcode"])
             soums.append({"d": draftmap.path(ft["geometry"], 0.6),
-                          "n": f"{c['nso_name_en']} ({c['nso_name_mn']}), {c['aimag_name_en']}" if c
+                          # D74: names and code for the soum page
+                          **({"c": c["nso_code"], "ne": c["nso_name_en"], "nm": c["nso_name_mn"], "ae": c["aimag_name_en"],
+                              "am": aimag_mn.get(c["nso_code"][:3], "")} if c else {}),
+                          # Ulaanbaatar's units are districts (дүүрэг), not soums (D76)
+                          "n": (f"{c['nso_name_en']} district ({c['nso_name_mn']}), Ulaanbaatar" if c["nso_code"].startswith("5")
+                                else f"{c['nso_name_en']} ({c['nso_name_mn']}), {c['aimag_name_en']}") if c
                           else ft["properties"]["adm2_name"],
-                          "m": f"{c['nso_name_mn']} сум, {aimag_mn.get(c['nso_code'][:3], '')} аймаг" if c
+                          "m": (f"{c['nso_name_mn']} дүүрэг, Улаанбаатар хот" if c["nso_code"].startswith("5")
+                                else f"{c['nso_name_mn']} сум, {aimag_mn.get(c['nso_code'][:3], '')} аймаг") if c
                           else ft["properties"].get("adm2_name1", ""),
                           "v": panel.get(c["nso_code"], {}) if c else {}})
     with open(ROOT / "data/raw/boundaries/mng_admin1.geojson", encoding="utf-8") as fh:
@@ -318,6 +340,44 @@ def map_data():
     w, h = draftmap.xy(120.2, 41.4)
     years = sorted({int(y) for v in panel.values() for y in v})
     return soums, aimags, w, h, years, n_rows, n_in
+
+
+
+def th26_map():
+    """D73: static map of the 2026 first thresholds (Resolution No. 39 of 2026), and change vs 2025."""
+    cw = {}
+    with open(ROOT / "data/processed/crosswalk_nso_to_map.csv", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            if r["map_pcode"]:
+                cw[r["map_pcode"]] = r
+    th = {}
+    with open(ROOT / "data/processed/insurance_thresholds_2015_2028.csv", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            if r["aimag_code"].startswith("5"):
+                continue
+            th.setdefault(r["insurance_year"], {})[r["soum_code"]] = (float(r["first_threshold_pct"]), r)
+    t26, t25 = th["2026"], th["2025"]
+    low = sum(1 for c, (v, _) in t26.items() if c in t25 and v < t25[c][0])
+    same = sum(1 for c, (v, _) in t26.items() if c in t25 and v == t25[c][0])
+    high = sum(1 for c, (v, _) in t26.items() if c in t25 and v > t25[c][0])
+    w, h = draftmap.xy(120.2, 41.4)
+    rows = []   # one entry per boundary feature, same order as the interactive map's soum list
+    with open(ROOT / "data/raw/boundaries/mng_admin2.geojson", encoding="utf-8") as fh:
+        for ft in json.load(fh)["features"]:
+            c = cw.get(ft["properties"]["adm2_pcode"])
+            code = c["nso_code"] if c else None
+            if code in t26:
+                v, r = t26[code]
+                old = t25.get(code, (None,))[0]
+                rows.append([int(v), f'{r["soum_name_en"]}, {r["aimag_name_en"]}|First threshold 2026: {v:.0f}%' + (f' (2025: {old:.0f}%)' if old else ""),
+                             f'{r["soum_name_mn"]} сум|2026 оны нэгдүгээр босго: {v:.0f}%' + (f' (2025 онд {old:.0f}%)' if old else "")])
+            else:
+                nm = f'{c["nso_name_en"]}, {c["aimag_name_en"]}' if c else ft["properties"]["adm2_name"]
+                rows.append([0, f"{nm}|Not listed in Resolution No. 39", f'{c["nso_name_mn"] if c else nm}|39 дүгээр тогтоолд тусгаагүй'])
+    svg = (f'<svg viewBox="0 0 {w:.0f} {h:.0f}" id="thsvg" role="img" aria-labelledby="th-t">'
+           f'<title id="th-t" data-mn="Сум бүрийн нэгдүгээр босго, 2026–2028">First threshold by soum, 2026–2028</title></svg>'
+           f'<script>window.TH26={json.dumps(rows, ensure_ascii=False, separators=(",", ":"))};</script>')
+    return svg, low, same, high
 
 
 def count_rows(rel):
@@ -335,22 +395,23 @@ def main():
     n_codebook = count_rows("docs/codebook.csv")
     ubx, uby = draftmap.xy(106.92, 47.92)   # Ulaanbaatar, for orientation on the map
     # files the page needs next to it: 3D library, the ger scene, downloadable tables
-    (SITE / "vendor/three").mkdir(parents=True, exist_ok=True)
     (SITE / "data").mkdir(exist_ok=True)
-    for f in ("three.module.js", "three.core.js", "LICENSE"):
-        shutil.copy(ROOT / "scripts/vendor/three" / f, SITE / "vendor/three" / f)
-    shutil.copy(ROOT / "scripts/site_ger.js", SITE / "ger.js")
+    # D69: the 3D ger opening is no longer used; three.js and ger.js are not copied (kept in scripts/ for reference)
     (SITE / "vendor/lenis").mkdir(parents=True, exist_ok=True)          # smooth scrolling (MIT), D53
     for f in ("lenis.min.js", "LICENSE"):
         shutil.copy(ROOT / "scripts/vendor/lenis" / f, SITE / "vendor/lenis" / f)
+    shutil.copy(ROOT / "scripts/vendor/share.png", SITE / "share.png")   # D81: link preview image
     (SITE / "fonts").mkdir(exist_ok=True)
     for f in (ROOT / "scripts/vendor/fonts").glob("*"):
         if f.suffix in (".woff2", ".txt"):
             shutil.copy(f, SITE / "fonts" / f.name)
     for f in ("data/processed/soum_panel_with_weather_2012_2025.csv",
               "data/processed/aimag_panel_with_weather_1971_2025.csv", "docs/codebook.csv",
-              "data/processed/insurance_uptake_2010_2025.csv"):
+              "data/processed/insurance_uptake_2010_2025.csv", "docs/codebook_extra.csv"):
         shutil.copy(ROOT / f, SITE / "data" / pathlib.Path(f).name)
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import site_catalogue                                   # D59: list of the 30 extra tables
+    cat_html, cat_n, cat_rows = site_catalogue.build(ROOT, SITE)
     sheep_n = 24
 
     def fmt_m(thousand):
@@ -426,7 +487,8 @@ def main():
     dz = by_w["2023/24"]; after = by_w["2024/25"]
     ups = [r["up"] for r in nat_ins]
     r24 = rc[2024]
-    est_cum = sum(float(rc[y]["est_payout_bn_mnt_total_rate"]) for y in range(2015, 2025))   # winters 2014/15-2023/24
+    ot = {r["measure"]: r["value"] for r in csv.DictReader(open(ROOT / "outputs/payout_official_thresholds_totals.csv", encoding="utf-8"))}   # D61
+    est_cum = float(ot["est_cum_bn_official_2015_2024"])                     # winters 2014/15-2023/24, official thresholds
     cells, wkey, paid_hh = waffle(dz["ins"])
     prem_rate = 4965484303 / 149082650669.64 * 100   # national premiums / insured value, 2023 (lawforum 4624, Table 1)
     with open(ROOT / "outputs/chosen_trigger_by_winter.csv", encoding="utf-8") as fh:
@@ -434,7 +496,7 @@ def main():
     h_ = sum(int(r["hits"]) for r in bw); m_ = sum(int(r["missed"]) for r in bw)
     sub.update({
         "__NO2324_RATE__": f"{100 * h_ / (h_ + m_):.0f}", "__NO2324_N__": str(len(bw)),
-        "__EST24_SP__": f'{float(r24["est_payout_bn_mnt_by_species"]):.1f}',
+        "__EST24_6__": f'{float(r24["est_payout_bn_mnt_by_species"]):.1f}',
         "__UPTAKE_SVG__": uptake_svg(nat_ins),
         "__UPT_MIN__": f"{min(ups):.0f}", "__UPT_MAX__": f"{max(ups):.0f}",
         "__INS_W0__": nat_ins[0]["winter"], "__INS_W1__": nat_ins[-1]["winter"],
@@ -444,9 +506,9 @@ def main():
         "__HIT_N__": r24["soums_30pct_deaths"], "__HIT_PCT__": f'{float(r24["pct_insured_in_those_soums"]):.0f}',
         "__HIT_NONE__": f'{100 - float(r24["pct_insured_in_those_soums"]):.0f}',
         "__HIT_INS__": f'{int(r24["insured_hh_in_those_soums"]):,}', "__HIT_HH__": f'{int(r24["herder_hh_in_those_soums"]):,}',
-        "__EST24__": f'{float(r24["est_payout_bn_mnt_total_rate"]):.1f}', "__PAID24__": f"{PAID_2024_BN:.1f}",
+        "__EST24__": f'{float(ot["est_2024_bn_official"]):.1f}', "__PAID24__": f"{PAID_2024_BN:.1f}",
         "__EST_CUM__": f"{est_cum:.1f}", "__PAID_CUM__": f"{PAID_CUM_BN:.1f}",
-        "__EST24_W__": f'{float(r24["est_payout_bn_mnt_total_rate"]) / PAID_2024_BN * 100:.1f}',
+        "__EST24_W__": f'{float(ot["est_2024_bn_official"]) / PAID_2024_BN * 100:.1f}',
         "__EST_CUM_W__": f"{min(100, est_cum / max(est_cum, PAID_CUM_BN) * 100):.1f}",
         "__PAID_CUM_W__": f"{PAID_CUM_BN / max(est_cum, PAID_CUM_BN) * 100:.1f}",
         "__WAFFLE__": cells, "__WAFFLE_KEY__": wkey,
@@ -457,14 +519,33 @@ def main():
         "__PREM_RATE__": f"{prem_rate:.1f}", "__PREM_RATE_JS__": f"{prem_rate / 100:.5f}",
     })
     sub.update(new_findings())
+    sub.update({"__CAT_N__": str(cat_n), "__CAT_ROWS__": f"{cat_rows:,}"})
+    import datetime                                          # D70: version and data date shown on the page
+    today = datetime.date.fromisoformat(DATA_UPDATED)
+    MN_MONTH = ["1 дүгээр", "2 дугаар", "3 дугаар", "4 дүгээр", "5 дугаар", "6 дугаар", "7 дугаар", "8 дугаар", "9 дүгээр", "10 дугаар", "11 дүгээр", "12 дугаар"]
+    sub["__VERSION__"] = SITE_VERSION
+    sub["__UPDATED__"] = f"{today.day} {today.strftime('%B')} {today.year}"
+    sub["__UPDATED_MN__"] = f"{today.year} оны {MN_MONTH[today.month - 1]} сарын {today.day}"
     sub["__FONT_FACES__"] = (ROOT / "scripts/vendor/fonts/fonts.css").read_text(encoding="utf-8")
     page = TEMPLATE
     for k, v in sub.items():
         page = page.replace(k, v)
-    assert "__" not in page.replace("__proto__", ""), "unfilled placeholder left in page"
+    _left = page.replace("__proto__", "").replace("__CATALOGUE__", "")   # NSO links contain "__", so the list goes in after this check
+    assert "__" not in _left, "unfilled placeholder left in page: " + _left[max(0, _left.find("__") - 80):_left.find("__") + 40]
+    page = page.replace("__CATALOGUE__", cat_html)
+    import site_herd                                        # D69: the still 'herd' opening replaces the 3D ger opening
+    page, hn = site_herd.apply(page, hist, {"version": sub["__VERSION__"], "updated": sub["__UPDATED__"], "updated_mn": sub["__UPDATED_MN__"]})
+    import site_pages                                       # D74: separate pages and the soum page
+    page = site_pages.apply(page, ROOT, sub["__MW__"], sub["__MH__"])
+    import site_visuals                                     # D78: illustrations, "In short", rounded panels
+    page = site_visuals.apply(page)
+    if SITE_URL:                                            # D81: absolute addresses for link previews
+        page = page.replace('<meta property="og:image" content="share.png">',
+                            f'<meta property="og:image" content="{SITE_URL}share.png">\n<meta property="og:url" content="{SITE_URL}">'
+                            f'\n<link rel="canonical" href="{SITE_URL}">', 1)
     out = SITE / "index.html"
     out.write_text(page, encoding="utf-8")
-    print(f"saved {out.relative_to(ROOT)} ({out.stat().st_size // 1024} KB)")
+    print(f"saved {out.relative_to(ROOT)} ({out.stat().st_size // 1024} KB) | herd today {hn['now_m']} m, died in three dzuds {hn['total_m']} m")
     print(f"worst winter {worst['winter']}: {worst['pct']}%  |  2022/23: {y23['pct']}%  |  2023/24: {y24['pct']}%")
     print(f"map: {len(soums)} soum shapes, winters {sub['__W0__']} to {sub['__W1__']}")
 

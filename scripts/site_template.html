@@ -2,23 +2,29 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>try{if(localStorage.getItem('dzud-theme')==='light')document.documentElement.dataset.theme='light';}catch(e){}</script>
+<script>(()=>{let t=null;try{t=localStorage.getItem('dzud-theme');}catch(e){}if(t!=='dark')document.documentElement.dataset.theme='light';})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pricing Dzud Risk: livestock deaths and winter weather in Mongolia</title>
-<meta name="description" content="Where and when livestock died in Mongolia's winter disasters, what the weather did, and whether weather-based insurance would have paid herders.">
-<meta property="og:title" content="Pricing Dzud Risk">
-<meta property="og:description" content="Livestock deaths and winter weather for every soum in Mongolia, and a test of weather-based insurance.">
-<meta name="theme-color" content="#0f1a2c">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23141f38'/%3E%3Cpath d='M3 11h10L11 7.5H5z' fill='%23faf6ee'/%3E%3Crect x='4' y='11' width='8' height='2.5' fill='%23ece5d8'/%3E%3Crect x='7.3' y='11.2' width='1.4' height='2.3' fill='%23c4522f'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/golos-text-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<title>Pricing Dzud Risk: livestock losses, weather and insurance in every soum of Mongolia</title>
+<meta name="description" content="An open, bilingual database of livestock losses in Mongolia's dzud winters, by soum: weather, index insurance uptake and payouts, and the official payout threshold of every soum, each number traced to a public source.">
+<meta property="og:title" content="Pricing Dzud Risk: livestock losses, weather and insurance in every soum of Mongolia">
+<meta property="og:type" content="website">
+<meta property="og:image" content="share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Map of Mongolia showing the share of adult livestock lost in each soum in the 2023/24 dzud">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:description" content="Search any of Mongolia's 330 soums: losses each winter, the weather, insurance uptake and the 2026 payout threshold. Free open data, in English and Mongolian.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%2317202b'/%3E%3Cpath d='M3 10.5h10L11 7H5z' fill='%23ffffff'/%3E%3Crect x='4' y='10.5' width='8' height='3' fill='%23ffffff'/%3E%3Crect x='7.3' y='11' width='1.4' height='2.5' fill='%23a3441a'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/commissioner-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* Golos Text (SIL Open Font License), served with the page: no request to Google, works offline */
+/* Commissioner (SIL Open Font License), served with the page: no request to Google, works offline (D70) */
 __FONT_FACES__
 :root{--page:#f4f7f9;--paper:#fff;--ink:#1b2a38;--slate:#5c6c7c;--mute:#647382;--rule:#dde4ea;--blue:#1f4e8c;--rust:#a8461a;--red:#c2412d;--sand:#e3bf74;--nodata:#d9dfe4;--night:#0e1a2b;--ease:cubic-bezier(.25,.6,.2,1)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:64px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.6 "Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.6 "Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
 ::selection{background:#cfdcec}
 a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
@@ -406,6 +412,112 @@ html[data-theme=light] .cb.est .fill{background:repeating-linear-gradient(135deg
 .right{gap:16px}
 /* colours glide when the theme changes (only during the switch) */
 html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:background-color .45s ease,color .45s ease,border-color .45s ease,fill .45s ease,stroke .45s ease,box-shadow .45s ease!important}
+
+/* ---- database list (2026-12-15, D59) ---- */
+.catalogue{margin:56px 0 10px}
+.cat-title{font-size:22px;font-weight:600;margin:0 0 10px;color:var(--ink)}
+.cat-lead{max-width:40em;color:var(--slate);margin:0 0 26px}
+.cat-h{font-size:15px;font-weight:600;color:var(--mute);margin:30px 0 4px}
+.cat{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.cat li{display:grid;grid-template-columns:minmax(0,1fr) 84px 62px 100px 124px 62px 70px;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--rule);font-size:14.5px}
+.cat .cat-n{color:var(--ink);text-decoration:none;font-size:15.5px}
+.cat .cat-n:hover,.cat .cat-n:focus-visible{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.cat-y,.cat-r,.cat-f{font-variant-numeric:tabular-nums;color:var(--slate)}
+.cat-r,.cat-f{text-align:right}
+.cat-l{color:var(--slate)}
+.cat-s{color:var(--mute);white-space:nowrap}
+.cat-s.verified{color:var(--blue)}
+.cat-s.verified::before{content:"✓ "}
+.cat .cat-src{color:var(--mute);font-size:13.5px;text-align:right}
+.cat .cat-src:hover{color:var(--blue)}
+@media (max-width:900px){
+  .cat li{grid-template-columns:1fr auto auto;row-gap:2px;column-gap:14px}
+  .cat .cat-n{grid-column:1/-1}
+  .cat-l,.cat-r,.cat-f{display:none}
+}
+
+/* ---- bulletin layer (2026-12-21, D70): read like a statistical publication, not a generated landing page.
+   Light page by default; one typeface (Commissioner); headlines at reading size; numbers in table rows, not banners;
+   no timeline dots, step numbers or card boxes; square controls; every chart a numbered figure with its source. ---- */
+html[data-theme=light]{--page:#ffffff;--paper:#ffffff;--ink:#17202b;--slate:#45505d;--mute:#69737e;--rule:#dde2e7;--blue:#1d4f91;--rust:#a3441a}
+body{font-size:17.5px;line-height:1.62}
+.panel{padding:84px 0 18px;border-top:1px solid var(--rule)}
+#winters.panel{border-top:0}
+.statement{font-weight:600;font-size:clamp(26px,2.6vw,34px);line-height:1.2;letter-spacing:-.012em;max-width:25em;margin:0 0 14px}
+.sub{font-size:18px;line-height:1.6;max-width:36em;color:var(--slate)}
+h3.subhead{font-size:20px;font-weight:600;letter-spacing:-.005em;margin:46px 0 10px}
+/* numbers as table rows */
+.stats{display:block;max-width:780px;margin:18px 0 30px;border-bottom:1px solid var(--rule)}
+.stat{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:18px;align-items:baseline;border-top:1px solid var(--rule);padding:11px 0}
+.stats .stat b,.check .stats .stat b{font-size:22px!important;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+.stat span{font-size:15.5px;line-height:1.45;color:var(--slate)}
+/* steps, the insurance calendar and the warning dates as plain rows */
+.steps,.flow,.timeline{display:block;max-width:820px;margin:16px 0 26px;padding:0;border-top:0;list-style:none}
+.flow::before,.timeline::before,.flow li::before,.timeline div::before,.steps li::before{display:none!important}
+.steps li,.flow li,.timeline div{display:grid;grid-template-columns:11em 12em minmax(0,1fr);gap:18px;align-items:baseline;border-top:1px solid var(--rule);
+  padding:11px 0!important;margin:0;border-left:0!important}
+.steps li:last-child,.flow li:last-child,.timeline div:last-child{border-bottom:1px solid var(--rule)}
+.steps .when,.flow .when,.timeline .when{font-size:14.5px;color:var(--mute)}
+.steps b,.flow b,.timeline b{font-size:17px;font-weight:600;margin:0;letter-spacing:0}
+.timeline b{font-size:22px}
+.steps p,.flow p,.timeline p{font-size:16px;margin:0}
+/* no boxes */
+.mapcard,.pair figure,.calc,.card{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+.mapcard{padding:0!important;border-top:1px solid var(--rule)!important;padding-top:14px!important}
+.pair figure{padding:14px 0 0!important;border-top:1px solid var(--rule)!important}
+.calc{padding:22px 0 0!important;border-top:1px solid var(--rule)!important}
+.cards{display:block;max-width:820px;border-bottom:1px solid var(--rule)}
+.card{display:grid!important;grid-template-columns:12em minmax(0,1fr) auto;gap:18px;align-items:baseline;padding:12px 0!important;border-top:1px solid var(--rule)!important}
+.card small{margin:0!important;padding:0!important;white-space:nowrap}
+/* square, quiet controls */
+.lang,.switch,.playbtn,.thr button,.chip,.hgo,.lang button,.switch button,.tabs button,.hnav button{border-radius:4px!important}
+.chip[aria-pressed=true],.tabs [aria-selected=true]{text-decoration:underline;text-underline-offset:6px}
+details{border-top:0;margin-top:14px}
+summary{font-size:15px;color:var(--blue);padding:8px 0}
+summary::before{display:none}
+summary::after{content:" (show)";color:var(--mute);font-size:13.5px}
+details[open] summary::after{content:" (hide)"}
+html[lang=mn] summary::after{content:" (харах)"}html[lang=mn] details[open] summary::after{content:" (хураах)"}
+/* figures */
+.fig{font-size:15.5px;font-weight:600;margin:30px 0 8px;color:var(--ink)}
+.src{font-size:13px;line-height:1.5;color:var(--mute);margin:8px 0 0;max-width:52em}
+.cite p{font-size:15.5px;color:var(--slate);max-width:44em}
+.citeurl{word-break:break-all}
+.fmeta{font-size:14px;color:var(--ink)!important}
+@media (max-width:900px){
+  .panel{padding:56px 0 12px}
+  .stat{grid-template-columns:5.6em minmax(0,1fr)}
+  .steps li,.flow li,.timeline div{grid-template-columns:1fr;gap:2px}
+  .card{grid-template-columns:1fr;gap:2px}
+}
+
+/* top menu: an underline on hover and under the section being read (D71) */
+.bar nav a{position:relative;padding:4px 0;text-decoration:none}
+.bar nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
+.bar nav a:hover::after,.bar nav a:focus-visible::after{transform:scaleX(1)}
+.bar nav a[aria-current=true]{color:var(--ink)}
+.bar nav a[aria-current=true]::after{transform:scaleX(1)}
+@media (prefers-reduced-motion:reduce){.bar nav a::after{transition:none}}
+
+/* D73: 2026 threshold map */
+.th26{display:grid;grid-template-columns:minmax(0,1fr) 15rem;gap:28px;align-items:start;margin:6px 0 10px}
+.thmap svg{width:100%;height:auto;display:block}
+.thmap path.s{stroke:var(--paper);stroke-width:.35}
+.thmap path.a{fill:none;stroke:var(--ink);stroke-width:.7;stroke-opacity:.55;pointer-events:none}
+.thmap path.s:hover{stroke:var(--ink);stroke-width:1}
+.t4{fill:#bcd0ea;background:#bcd0ea}.t5{fill:#5f87bf;background:#5f87bf}.t6{fill:#173f78;background:#173f78}.tn{fill:var(--nodata);background:var(--nodata)}
+html:not([data-theme=light]) .t4{fill:#35557f;background:#35557f}html:not([data-theme=light]) .t5{fill:#6f9bd3;background:#6f9bd3}html:not([data-theme=light]) .t6{fill:#c4dbf5;background:#c4dbf5}
+.thkey{list-style:none;margin:0 0 18px;padding:0;font-size:15px}
+.thkey li{display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--rule)}
+.thkey i{width:14px;height:14px;border-radius:2px;flex:none}
+.thside p{font-size:15.5px;line-height:1.55;color:var(--slate);margin:0}
+@media (max-width:760px){.th26{grid-template-columns:1fr;gap:14px}}
+
+.terms{margin:0;display:grid;grid-template-columns:minmax(12rem,16rem) 1fr;gap:0 24px}
+.terms dt,.terms dd{margin:0;padding:12px 0;border-bottom:1px solid var(--rule)}
+.terms dt{font-weight:600}.terms dt span{display:block;font-weight:400;color:var(--slate)}
+.terms dd{color:var(--slate);line-height:1.55}
+@media (max-width:640px){.terms{grid-template-columns:1fr}.terms dt{border-bottom:0;padding-bottom:2px}}
 </style>
 </head>
 <body>
@@ -445,14 +557,15 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
 <noscript><p class="wrap" style="padding:20px 40px;background:#fff3cd">The map, charts and calculator need JavaScript. The data can still be downloaded at the bottom of the page.</p></noscript>
 <main>
 <section class="panel" id="winters"><div class="wrap">
-  <p class="ch" data-mn="01  __N_WINTERS__ өвөл">01  __N_WINTERS__ winters</p>
-  <h2 class="statement" data-mn="Ихэнх өвөл зуун малаас хэдийг л алддаг. Зуд дөрөвний нэгийг нь авч одож болно.">Most winters take a few animals in every hundred. A dzud can take a quarter.</h2>
+  <h2 class="statement" data-mn="Ихэнх өвөл зуун том малаас хэдийг л алддаг бол хамгийн хүнд зуд бараг дөрөвний нэгийг нь авч одсон.">Most winters cost a few adult animals in every hundred; the worst dzud took almost a quarter.</h2>
   <div class="stats">
     <div class="stat rust"><b>__WORST_PCT1__%</b><span data-mn="__WORST_WINTER_MN__, хамгийн хүнд өвөл">__WORST_WINTER__, the worst winter</span></div>
     <div class="stat"><b>__TOP2_PCT__%</b><span data-mn="__TOP2_W_MN__">__TOP2_W__</span></div>
     <div class="stat"><b>__TOP3_PCT__%</b><span data-mn="__TOP3_W_MN__">__TOP3_W__</span></div>
   </div>
+  <p class="fig" data-mn="Зураг 2. Өвөл бүр хорогдсон том малын хувь, __FIRST_WINTER_MN__ – __LAST_WINTER_MN__">Figure 2. Share of adult livestock that died each winter, __FIRST_WINTER__ to __LAST_WINTER__</p>
   <div class="chartwrap">__HIST_SVG__</div>
+  <p class="src" data-mn="Эх сурвалж: Үндэсний статистикийн хороо, малын тооллого ба том малын зүй бус хорогдол. Тухайн жилд хорогдсон мал, оны эхний тоонд харьцуулсан.">Source: National Statistics Office of Mongolia, livestock census and adult losses. Animals lost during the year as a share of the count at the start.</p>
   <p class="swipe" data-mn="← Өмнөх жилүүдийг харахын тулд гүйлгэнэ үү">← Slide for earlier years</p>
   <details><summary data-mn="Энэ тоо юуг хэлж байна">What this number means</summary><div class="more">
     <p data-mn="Жилийн туршид бүх шалтгаанаар (хүйтэн, тэжээлийн дутагдал, өвчин, чоно гэх мэт) хорогдсон том малыг оны эхний малын тоонд харьцуулсан хувь; ихэнх нь өвөл, хавар хорогддог. Энэ нь Үндэсний статистикийн хорооны «том малын зүй бус хорогдол»-ын албан ёсны үзүүлэлт. __FIRST_WINTER_MN__ оноос __LAST_WINTER_MN__ оны өвөл хүртэл.">Adult animals lost during the year from any cause (cold, hunger, disease, wolves and so on) as a share of the herd at the start of the year; most die in winter and spring. This is the official measure of Mongolia's National Statistics Office, from __FIRST_WINTER__ to __LAST_WINTER__.</p>
@@ -460,22 +573,21 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
 </div></section>
 
 <section class="panel" id="dzud"><div class="wrap">
-  <p class="ch" data-mn="02  Зуд гэж юу вэ">02  What is a dzud</p>
-  <h2 class="statement" data-mn="Зуд зунаас эхэлдэг.">A dzud starts in summer.</h2>
-  <p class="sub" data-mn="Малчид малаа жилийн дөрвөн улиралд бэлчээрт маллана. Хүнд жил ихэвчлэн гурван үе шаттай.">Herders keep their animals on open pasture all year. A bad year usually comes in three steps.</p>
-  <ol class="steps">
-    <li><span class="when" data-mn="6–8 дугаар сар">June to August</span><b data-mn="Ган">A dry summer</b><p data-mn="Өвс муу ургаж, мал тарга хүч муутай өвөлждөг.">Little grass grows. Animals go into winter thin.</p></li>
+  <h2 class="statement" data-mn="Зуд ихэвчлэн жилийн турш бүрэлддэг: гантай зун, хүнд өвөл, дараа нь хаврын хорогдол.">A dzud usually builds over a whole year: a dry summer, a hard winter, then losses in spring.</h2>
+  <p class="sub" data-mn="Малчид малаа жилийн дөрвөн улиралд бэлчээрт маллана, тиймээс өвлийн бэлчээр, бэлтгэсэн өвс тэжээл ихэнхийг шийддэг.">Herders keep their animals on open pasture all year, so winter grazing and stored hay decide most outcomes.</p>
+  <ol class="steps il">
+    <li><span class="when" data-mn="6–8 дугаар сар">June to August</span><b data-mn="Гантай зун">A dry summer</b><p data-mn="Өвс муу ургаж, мал тарга хүч муутай өвөлждөг.">Little grass grows. Animals go into winter thin.</p></li>
     <li><span class="when" data-mn="11–3 дугаар сар">November to March</span><b data-mn="Хүнд өвөл">A hard winter</b><p data-mn="Зузаан цас, мөс эсвэл тачигнасан хүйтэн бэлчээрийг дарна.">Deep snow, ice or bitter cold buries what grass is left.</p></li>
     <li><span class="when" data-mn="3–5 дугаар сар">March to May</span><b data-mn="Хаврын хорогдол">Spring losses</b><p data-mn="Сульдсан мал, ялангуяа төллөж буй мал хорогдоно.">The weakest animals die, often while giving birth.</p></li>
   </ol>
   <details><summary data-mn="Зудын төрлүүд">Kinds of dzud</summary><div class="more">
-    <p data-mn="Малчид зудыг шалтгаанаар нь нэрлэдэг: зузаан цастай цагаан зуд, цас усгүй хар зуд, цас хайлж дахин хөлдөөд мөсөн бүрхүүл үүсгэдэг төмөр зуд. Хуучны малчид «зуд зунаас» гэдэг.">Herders name dzuds by cause: <span lang="mn">цагаан зуд</span>, a white dzud of deep snow; <span lang="mn">хар зуд</span>, a black dzud with no snow and no water; <span lang="mn">төмөр зуд</span>, an iron dzud, when snow thaws and refreezes into ice. Older herders say <span lang="mn">«зуд зунаас»</span>: dzud starts in summer.</p>
+    <p data-mn="Ган, зудын байдалд үнэлгээ хийх журамд (Засгийн газрын 2015 оны 286 дугаар тогтоол) зудыг мал бэлчээрт өл залгаж чадахгүй болох шалтгаанаар нь цагаан, хар, туурайн, шуурган, төмөр буюу мөсөн зуд гэж ялгадаг. Жишээ нь цагаан зуд гэдэг нь бэлчээрийн цасны нягт 0.25 г/см³ буюу түүнээс их, цасны дундаж зузаан хээрийн бүсэд 22 см-ээс (өндөр уул, ойт хээрт 25 см-ээс, говь, цөлд 12 см-ээс) их, арав хоног, сарын дундаж агаарын температур олон жилийн дунджаас 3°C ба түүнээс хүйтэн байх нөхцөл. Хар зуд нь гантай зуны дараа цас ороогүй, мал ус, тэжээлээр дутагдах нөхцөл, төмөр буюу мөсөн зуд нь цасан дээр мөсөн бүрхэвч тогтож мал бэлчээрлэх боломжгүй болсон нөхцөл. Журамд мөн «цагаанаар зудархуу», «хараар зудархуу» нөхцөлийг тодорхойлсон. Энэ сайтын бусад хэсэгт «их хорогдол» гэдэг нь сумын том малын 6 ба түүнээс дээш хувь хорогдсон өвлийг хэлнэ. Энэ нь цаг уурын шалгуур биш, хорогдолд суурилсан тодорхойлолт.">Mongolia's official rules for assessing drought and dzud (Government Resolution No. 286 of 2015) name five kinds, by what keeps animals from grazing: <span lang="mn">цагаан</span> (white), <span lang="mn">хар</span> (black), <span lang="mn">туурайн</span> (hoof), <span lang="mn">шуурган</span> (storm) and <span lang="mn">төмөр</span> or <span lang="mn">мөсөн</span> (iron or ice). A white dzud, for example, means pasture snow with a density of 0.25 g/cm³ or more, an average depth above 22 cm on the steppe (25 cm in high mountains and forest steppe, 12 cm in the Gobi), and ten-day or monthly air temperature at least 3 °C below the long-term average. A black dzud is a winter without snow after a dry summer, so animals lack water and fodder; an iron or ice dzud is an ice crust over the snow that animals cannot break. The rules also define "near-dzud" conditions (<span lang="mn">зудархуу</span>). Elsewhere on this site a "disaster" means a soum-winter in which 6% or more of adult animals were lost. That definition is based on losses, not on these weather criteria.</p>
+    <p class="src" data-mn="Эх сурвалж: Засгийн газрын 2015 оны 286 дугаар тогтоол, «Ган, зудын байдалд үнэлгээ хийх журам», 3.3 дахь хэсэг (legalinfo.mn, 2026-12-21-нд үзсэн).">Source: Government of Mongolia Resolution No. 286 of 2015, "Procedure for assessing drought and dzud conditions", section 3.3 (legalinfo.mn, accessed 21 December 2026).</p>
   </div></details>
 </div></section>
 
 <section class="panel" id="map"><div class="wrap">
-  <p class="ch" data-mn="03  Газрын зураг">03  The map</p>
-  <h2 class="statement" data-mn="Хаана, хэзээ мал хорогдсон бэ.">Where the animals died, winter by winter.</h2>
+  <h2 class="statement" data-mn="Сум бүрийн хорогдол, 2011-2012 оноос хойш өвөл бүрээр.">Losses in every soum, each winter since 2011/12.</h2>
   <p class="sub" data-mn="Монгол Улс 330 сумтай. Үзүүлэлт, өвлөө сонгоно уу.">Mongolia has 330 soums. Pick what to show and a winter.</p>
   <div class="tabs" role="tablist" aria-label="What the map shows">
     <button class="tab" role="tab" aria-controls="mappanel" data-layer="0" aria-selected="true" data-mn="Хорогдлын хувь">Share that died</button>
@@ -485,8 +597,8 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
     <button class="tab" role="tab" aria-controls="mappanel" data-layer="5" aria-selected="false" data-mn="Зуны ган">Dry summer</button>
     <button class="tab" role="tab" aria-controls="mappanel" data-layer="10" aria-selected="false" data-mn="Зуны ногоо">Summer greenness</button>
     <button class="tab" role="tab" aria-controls="mappanel" data-layer="7" aria-selected="false" data-mn="Даатгалтай өрх">Families insured</button>
-    <button class="tab" role="tab" aria-controls="mappanel" data-layer="6" aria-selected="false" data-mn="Цаг агаарын дүрэм">Weather rule</button>
   </div>
+  <p class="fig" data-mn="Зураг 3. Сумын үзүүлэлт, сонгосон өвлөөр">Figure 3. Soum figures for the selected winter</p>
   <div class="mapcard" id="mappanel" role="tabpanel">
     <div class="chips" id="chips"><button class="playbtn" id="play" type="button"><svg id="pi" viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg><span>Play</span></button></div>
     <div class="maphead"><span class="yr" id="yr"></span><span class="nat" id="nat"></span></div>
@@ -505,22 +617,21 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
 </div></section>
 
 <section class="panel" id="two"><div class="wrap">
-  <p class="ch" data-mn="04  Хоёр зуд">04  Two dzuds</p>
-  <h2 class="statement" data-mn="Нэг зуд их цастай давхацсан, нөгөө нь үгүй.">Snow lines up with one disaster. Not the other.</h2>
+  <h2 class="statement" data-mn="2023-2024 оны хорогдол зузаан цастай газруудад гарсан бол 2022-2023 оных тийм биш.">The 2023/24 losses follow the deep snow; the 2022/23 losses do not.</h2>
   <div class="switch" role="group" aria-label="Compare"><button type="button" id="cmp-d" aria-pressed="true" data-mn="Хорогдол">Deaths</button><button type="button" id="cmp-s" aria-pressed="false" data-mn="Цас">Snow</button><button type="button" id="cmp-n" aria-pressed="false" data-mn="Зуны ногоо">Summer greenness</button></div>
+  <p class="fig" data-mn="Зураг 4. Хоёр зуд зэрэгцүүлэн">Figure 4. Two dzuds side by side</p>
   <div class="pair">
     <figure><div class="yr" data-mn="2023-2024">2023/24</div><div class="pct"><b>__P24__%</b> <span data-mn="хорогдсон">died</span></div><svg viewBox="0 0 __MW__ __MH__" data-year="2024" role="img" aria-label="Map, winter 2023/24"></svg>
-      <figcaption data-mn="Зузаан цас унасан. Манай цаг агаарын эх сурвалж өмнөх зуныг хүчтэй гантай гэж харуулдаг ч хиймэл дагуулын ногооны мэдээ болон өөр нэг хур тунадасны мэдээгээр баруун бүсээс бусад газарт бэлчээр ердийн байжээ.">Deep snow. Our weather source calls the summer before very dry; satellite greenness and a second rain record say pasture was near normal outside the west.</figcaption></figure>
+      <figcaption data-mn="Цас дунджаас хамаагүй зузаан байв. __ST_N__ цаг уурын станцын хэмжилтээр өмнөх зун зөвхөн баруун бүс, говьд гантай байсан.">Snow was much deeper than usual. The summer before was dry only in the west and the Gobi, according to __ST_N__ weather stations.</figcaption></figure>
     <figure><div class="yr" data-mn="2022-2023">2022/23</div><div class="pct"><b>__P23__%</b> <span data-mn="хорогдсон">died</span></div><svg viewBox="0 0 __MW__ __MH__" data-year="2023" role="img" aria-label="Map, winter 2022/23"></svg>
-      <figcaption data-mn="Цас ердийн байсан ч мал сүрэг дээд хэмжээндээ (__H22_MN__) хүрч, хавар хүйтэн байлаа.">Snow was ordinary. But the herd was the largest ever (__H22__), and spring was cold.</figcaption></figure>
+      <figcaption data-mn="Цас ердийн байсан ч мал сүрэг түүхэн дээд хэмжээндээ (__H22_MN__) хүрч, хавар хүйтэн байлаа.">Snow was ordinary, but the herd was the largest ever (__H22__) and the spring was cold.</figcaption></figure>
   </div>
 </div></section>
 
 <section class="panel" id="insurance"><div class="wrap">
-  <p class="ch" data-mn="05  Өнөөгийн даатгал">05  Today's insurance</p>
-  <h2 class="statement" data-mn="Малчид хохирлоос хойш хэдэн сарын дараа нөхөн төлбөр авдаг.">Today, herders are paid months after the losses.</h2>
-  <p class="sub" data-mn="Малын индексжүүлсэн даатгал 2006 оноос хэрэгжиж байна. Малчны өөрийн хохирлоор бус, сумын нийт хорогдлоор төлбөр олгоно.">Mongolia's index-based livestock insurance has run since 2006. It pays on the whole soum's losses, not on a herder's own.</p>
-  <ol class="flow">
+  <h2 class="statement" data-mn="Малын индексжүүлсэн даатгал 9, 10 дугаар сард, мал хорогдсоноос хэдэн сарын дараа нөхөн төлбөр олгодог.">Index insurance pays herders in September or October, months after the animals die.</h2>
+  <p class="sub" data-mn="Малын индексжүүлсэн даатгал 2006 онд Дэлхийн банкны дэмжлэгтэй туршилтаар эхэлж, 2014 оны 6 дугаар сарын 13-нд хууль болсон. Малчны өөрийн хохирлоор бус, сумын нийт хорогдлоор нөхөн төлбөр олгоно.">Mongolia's index-based livestock insurance began as a World Bank-supported pilot in 2006 and became law on 13 June 2014. It pays on the whole soum's losses, not on a herder's own.</p>
+  <ol class="flow il">
     <li><span class="when" data-mn="12–5 дугаар сар">December to May</span><b data-mn="Мал хорогдоно">Animals die</b><p data-mn="Өвөл, хавар.">Through winter and spring.</p></li>
     <li><span class="when" data-mn="6 дугаар сар">June</span><b data-mn="Тооллого">The count</b><p data-mn="Хагас жилийн тооллогоор сум бүрийн хорогдлыг тоолно.">A mid-year census counts each soum's losses.</p></li>
     <li><span class="when" data-mn="7–8 дугаар сар">July to August</span><b data-mn="Дүн гарна">Results final</b><p data-mn="Аль сум босго давсныг тогтооно.">Officials see which soums passed the threshold.</p></li>
@@ -533,20 +644,19 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
       <label for="rate"><span data-mn="Сумын хорогдлын хувь">The soum's death rate</span> <span class="val" id="rate-v">20%</span></label>
       <input type="range" id="rate" min="0" max="40" step="1" value="20">
       <label><span data-mn="Босго">Threshold</span></label>
-      <span class="thr"><button type="button" data-thr="5" aria-pressed="true" data-mn="5% (2026 оноос)">5% (from 2026)</button><button type="button" data-thr="6" aria-pressed="false" data-mn="6% (өмнө нь)">6% (before)</button></span>
+      <span class="thr"><button type="button" data-thr="4" aria-pressed="false">4%</button><button type="button" data-thr="5" aria-pressed="true">5%</button><button type="button" data-thr="6" aria-pressed="false">6%</button></span>
     </div>
     <div class="out"><span class="pay" id="pay">₮1,500,000</span><span class="how" id="how"></span><span class="prem" id="prem"></span></div>
   </div>
   <details><summary data-mn="Дүрэм, баримт">The rules and key facts</summary><div class="more"><ul>
     <li data-mn="Мал төрөл бүрийг тусад нь, нэг толгой малын үнэлгээгээр даатгуулна.">Each species is insured separately, at a declared value per animal.</li>
-    <li data-mn="Босгыг Засгийн газар сум, малын төрөл бүрээр гурван жил тутам тогтоодог. Удаан хугацаанд 6% байсан. УИХ 2025 оны 12 дугаар сард хуульд өөрчлөлт оруулж, Засгийн газар 2026–2028 онд мөрдөх нэгдүгээр босгыг 5% болгосон.">The government sets the threshold for each soum and species, every three years. It was 6% for many years. After parliament amended the law in December 2025, the government lowered the first threshold to 5% for 2026–2028.</li>
+    <li data-mn="Засгийн газар гурван жил тутам тогтоолоор хоёр босго тогтоодог. Нэгдүгээр босго хүртэлх хорогдлыг малчин өөрөө хариуцна; нэгдүгээрээс хоёрдугаар босго хүртэлхийг даатгагч, түүнээс дээшхийг Үндэсний давхар даатгал төлнө. 2015–2025 онд нэг аймгийн бүх суманд ижил босго (5% эсвэл 6%; хоёрдугаар нь 25% эсвэл 30%) байсан. 2026–2028 онд сум бүрт тусад нь: __TH26_4__ суманд 4%, __TH26_5__ суманд 5%, __TH26_6__ суманд 6%.">Every three years the government sets two thresholds by resolution. Losses up to the first are the herder's own; between the first and the second the insurers pay; above the second the state reinsurer pays. From 2015 to 2025 every soum in an aimag had the same thresholds (first 5% or 6%, second 25% or 30%). For 2026–2028 each soum has its own: 4% in __TH26_4__ soums, 5% in __TH26_5__, 6% in __TH26_6__.</li>
     <li data-mn="Нөхөн төлбөр = (сумын хорогдлын хувь − босго) × даатгалын үнэлгээ.">Payout = (soum death rate − threshold) × insured value.</li>
     <li data-mn="Хураамж нь даатгалын үнэлгээний ойролцоогоор __PREM_RATE__% (2023 оны улсын дундаж; сум, малын төрлөөс хамаарч өөр).">The premium is about __PREM_RATE__% of the insured value (national average in 2023; it varies by soum and species).</li>
   </ul></div></details>
 </div></section>
 
 <section class="panel" id="record"><div class="wrap">
-  <p class="ch" data-mn="06  Бодит байдал">06  How it has worked</p>
   <h2 class="statement" data-mn="2023-2024 оны зуд хамгийн хүнд туссан сумдад малчин өрхийн __HIT_NONE__% нь даатгалгүй байв.">Where the 2023/24 dzud hit hardest, __HIT_NONE__% of herder families had no insurance.</h2>
   <p class="sub" data-mn="Мал 30 ба түүнээс дээш хувиар хорогдсон __HIT_N__ сумын __HIT_HH__ малчин өрхийн __HIT_INS__ нь л даатгалтай байв. Тоо бүр Үндэсний статистикийн хорооных.">In the __HIT_N__ soums where 30% or more of animals died, only __HIT_INS__ of __HIT_HH__ herder households were insured. Every count is from the National Statistics Office.</p>
   <div class="stats">
@@ -554,7 +664,9 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
     <div class="stat blue"><b>__DZ_INS__</b><span data-mn="2023-2024 оны зудын өвөл даатгуулсан өрх, түүхэн дээд">households insured for the 2023/24 dzud, the most ever</span></div>
     <div class="stat rust"><b>−__DROP__%</b><span data-mn="дараа өвөл даатгуулсан өрхийн тоо">insured households the following winter</span></div>
   </div>
+  <p class="fig" data-mn="Зураг 5. Малын индексжүүлсэн даатгалтай малчин өрх, өвөл бүрээр">Figure 5. Herder households with index insurance, by winter covered</p>
   <div class="chartwrap">__UPTAKE_SVG__</div>
+  <p class="src" data-mn="Эх сурвалж: Үндэсний статистикийн хороо, DT_NSO_0700_007V2 ба DT_NSO_1001_027V1 хүснэгт.">Source: National Statistics Office of Mongolia, tables DT_NSO_0700_007V2 (insured households) and DT_NSO_1001_027V1 (herder households).</p>
   <p class="swipe" data-mn="← Өмнөх жилүүдийг харахын тулд гүйлгэнэ үү">← Slide for earlier years</p>
   <p class="lgtitle" data-mn="Даатгалтай малчин өрх, даатгал хамарсан өвлөөр. Даатгалыг 1–6 дугаар сард хийлгэж, дараагийн өвлийн хохирлыг хамруулдаг.">Herder households with insurance, by the winter the policy covered. Herders buy cover in January to June; it covers the winter that follows.</p>
 
@@ -570,9 +682,10 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
     </div>
   </div>
 
+  <details class="morebox"><summary data-mn="Дэлгэрэнгүй: бидний тооцоог бодит нөхөн төлбөртэй тулгасан нь, хэн даатгуулж, хэн болидог">More: our check against real payouts, and who insures and who stops</summary><div class="more">
   <div class="check">
-    <h3 class="subhead" data-mn="Бидний шалгалт: хуулийн томьёог манай өгөгдөлд хэрэглэвэл">Our check: the law's formula, on our data</h3>
-    <p data-mn="Нөхөн төлбөрийн томьёог (сумын хорогдол − босго) × даатгалын үнэлгээ манай сумын хорогдлын тоонд хэрэглэхэд бодит олгосон дүнтэй ойролцоо гарч байна. Энэ нь өгөгдөл болон даатгалын тооцоо зөв байгаагийн сайн шинж. Малын төрөл тус бүрээр тооцвол __EST24_SP__ тэрбум төгрөг гарна.">Apply the payout formula, (soum death rate − threshold) × insured value, to our soum death rates and it lands close to what was really paid: a good sign that the data, and our reading of the scheme, are sound. Worked out species by species, the estimate is ₮__EST24_SP__bn.</p>
+    <h3 class="subhead" data-mn="Өгөгдлийг бодит нөхөн төлбөртэй тулгав">Checking the data against what was actually paid</h3>
+    <p data-mn="Нөхөн төлбөрийн томьёог (сумын хорогдол − босго) × даатгалын үнэлгээ манай сумын хорогдлын тоонд хэрэглэхэд бодит олгосон дүнтэй ойролцоо гарч байна. Энэ нь өгөгдөл болон даатгалын тооцоо зөв байгаагийн сайн шинж. Бид малын төрөл тус бүрээр, тухайн жилд тухайн суманд мөрдөж байсан албан ёсны босгоор тооцов. Бүх суманд 6% гэж үзвэл __EST24_6__ тэрбум төгрөг болно.">Apply the payout formula, (soum death rate − threshold) × insured value, to our soum death rates and it lands close to what was really paid: a good sign that the data, and our reading of the scheme, are sound. We work it out species by species, with the official threshold each soum had that year; a flat 6% for every soum would give ₮__EST24_6__bn.</p>
     <div class="grp"><h4 data-mn="2023-2024 оны зуд">The 2023/24 dzud</h4>
       <div class="cb"><span data-mn="Бодит олгосон">Actually paid</span><div class="track"><div class="fill" style="width:100%"><span class="v" data-mn="__PAID24__ тэрбум ₮">₮__PAID24__bn</span></div></div></div>
       <div class="cb est"><span data-mn="Бидний тооцоо">Our estimate</span><div class="track"><div class="fill" style="width:__EST24_W__%"><span class="v" data-mn="__EST24__ тэрбум ₮">₮__EST24__bn</span></div></div></div>
@@ -591,73 +704,116 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
     </div>
     <p data-mn="Ихэвчлэн их хорогдол гардаг сумд илүү биш, харин арай бага даатгуулдаг. Хамгийн хүнд өвлийн дараа малчин өрхийн тоо бараг өөрчлөгдөөгүй (__UPHH30__%) ч олон өрх даатгалаас татгалзсан.">Soums that usually lose more animals insure slightly less, not more. After the worst winters, many families dropped insurance even though hardly any stopped herding (__UPHH30__%).</p>
   </div>
-  <div class="check">
-    <h3 class="subhead" data-mn="2026 оны өөрчлөлт: 5%-иас эхлэн төлөх">The 2026 change: paying from 5%</h3>
-    <div class="stats">
-      <div class="stat blue"><b>__T5_S5__</b><span data-mn="__T5_W0_MN__ оноос хойш босго давсан сум-өвөл (6%-д __T5_S6__)">soum-winters over the threshold since __T5_W0__ (__T5_S6__ at 6%)</span></div>
-      <div class="stat"><b>+__T5_UP__%</b><span data-mn="нөхөн төлбөр: __T5_P6__ тэрбум ₮ нь __T5_P5__ тэрбум ₮ болно (2023-2024-ийг хасвал +__T5_UPNO24__%)">in payouts: ₮__T5_P6__bn becomes ₮__T5_P5__bn (+__T5_UPNO24__% without 2023/24)</span></div>
-      <div class="stat"><b>₮__T5_LR5__</b><span data-mn="100 төгрөгийн хураамж тутамд буцаан олгох (6%-д __T5_LR6__ ₮)">paid back for every ₮100 of premiums (₮__T5_LR6__ at 6%)</span></div>
-    </div>
-    <p data-mn="2026 оноос сумын хорогдол тухайн малын төрлөөр 6% биш 5% хүрмэгц нөхөн төлбөр олгоно. Бид өнгөрсөн өвөл бүрийг ижил гэрээ, ижил хураамжтайгаар дахин тооцоолов; хураамж өсвөл энэ ашиг багасна.">From 2026 the scheme pays once a soum loses 5% of a species, not 6%. We replayed every past winter with the same policies and premiums; if premiums rise with the change, the gain is smaller.</p>
-  </div>
+  </div></details>
   <details><summary data-mn="Эх сурвалж, хязгаарлалт">Sources and limits</summary><div class="more"><ul>
     <li data-mn="Даатгуулсан өрх, мал, хураамж: ҮСХ-ны DT_NSO_0700_007V2 хүснэгт. Малчин өрхийн тоо: DT_NSO_1001_027V1. Эдгээр нь өөр эх сурвалжийн тоотой (2012, 2015, 2020, 2023) таарч байгааг шалгасан.">Insured households, animals and premiums: statistics office table DT_NSO_0700_007V2. Herder households: table DT_NSO_1001_027V1. Checked against published figures for 2012, 2015, 2020 and 2023.</li>
     <li data-mn="Нөхөн төлбөрийн хэмжээгээр ангилсан өрхийн тоо, нийт 16.8 тэрбум төгрөгийг Үндэсний давхар даатгал ХК 2024 оны 10 дугаар сард мэдээлсэн (mass.mn, itoim.mn). Сум тус бүрт олгосон нөхөн төлбөр нээлттэй биш.">Payouts by size and the ₮16.8 billion total were announced by National Reinsurance in October 2024 (mass.mn, itoim.mn). Payouts for each soum are not public.</li>
-    <li data-mn="Бидний тооцоо нэг хураамжийн хувь (__PREM_RATE__%), 6%-ийн босго ашигласан; бодит хувь, босго сумаас хамаарч өөр. Хуулийн дагуу 2014 оноос хойш олгосон нийт нөхөн төлбөр (__PAID_CUM__ тэрбум төгрөг) 2025 оны 1 дүгээр сарын байдлаар.">Our estimate uses one premium rate (__PREM_RATE__%) and a 6% threshold; real rates and thresholds vary by soum. The total paid since the 2014 law (₮__PAID_CUM__ billion) is as of January 2025.</li>
-    <li data-mn="Даатгалгүй гэдэг нь тухайн өрх даатгалын гэрээгүй гэсэн үг. Эдгээр нь хамаарал болохоос шалтгаан биш: 2024 онд даатгуулагч цөөрсөн нь хохирол багатай сумдад ч ажиглагдсан.">These are patterns, not proof of cause. Insured households fell in 2024 even in soums with few losses, so the drop is not only about lost animals.</li>
+    <li data-mn="Бидний тооцоо нэг хураамжийн хувь (__PREM_RATE__%) ашигласан; бодит хувь сумаас хамаарч өөр. Босго нь Засгийн газрын 2015 оны 123, 2018 оны 33, 2020 оны 219, 2023 оны 473, 2026 оны 39 дүгээр тогтоолын хавсралтаас (legalinfo.mn). Хуулийн дагуу 2014 оноос хойш олгосон нийт нөхөн төлбөр (__PAID_CUM__ тэрбум төгрөг) 2025 оны 1 дүгээр сарын байдлаар.">Our estimate uses one premium rate (__PREM_RATE__%); real rates vary by soum. Thresholds come from the appendices of government resolutions No. 123 (2015), 33 (2018), 219 (2020), 473 (2023) and 39 (2026), on legalinfo.mn. The total paid since the 2014 law (₮__PAID_CUM__ billion) is as of January 2025.</li>
+    <li data-mn="Даатгалгүй гэдэг нь тухайн өрх тэр жил малын индексжүүлсэн даатгалын гэрээгүй байсан гэсэн үг. Эдгээр нь хамаарал болохоос шалтгаан биш: 2024 онд даатгуулагч цөөрсөн нь хохирол багатай сумдад ч ажиглагдсан.">"Uninsured" means the household had no index insurance contract that year. These are patterns, not proof of cause. Insured households fell in 2024 even in soums with few losses, so the drop is not only about lost animals.</li>
   </ul></div></details>
 </div></section>
 
+<section class="panel" id="thresholds"><div class="wrap">
+  <h2 class="statement" data-mn="2026 оны босгоор тооцвол __T5_W0_MN__ оноос хойш даатгал __T26_MORE__ удаа илүү нөхөн төлбөр олгох байсан.">Under the 2026 thresholds, insurance would have paid out __T26_MORE__ more times since __T5_W0__.</h2>
+  <p class="sub" data-mn="Сум бүрийг өвөл бүр нэг удаа тоолбол __T26_S0__ биш __T26_S__ удаа нөхөн төлбөр олгох байсан. 2025 он хүртэл нэг аймгийн бүх сум 5% эсвэл 6%-ийн нэг ижил нэгдүгээр босготой байв. Засгийн газрын 2026 оны 39 дүгээр тогтоолоор сум бүрт нэгдүгээр босгыг тусад нь тогтоосон: __TH26_4__ суманд 4%, __TH26_5__ суманд 5%, __TH26_6__ суманд 6%. Нэгдүгээр босго хүртэлх хорогдлыг малчин өөрөө хариуцдаг тул босго буурах нь малчны өөрөө даах хэсэг багасна гэсэн үг.">Counting each soum in each winter once, payouts would have come __T26_S__ times instead of __T26_S0__. Until 2025 every soum in an aimag shared one first threshold, 5% or 6%. Government Resolution No. 39 of 2026 set one for each soum: 4% in __TH26_4__ soums, 5% in __TH26_5__ and 6% in __TH26_6__. Losses below the first threshold are the herder's own, so a lower threshold leaves less of the loss with the family.</p>
+  <p class="fig" data-mn="Зураг 6. Сум бүрийн нэгдүгээр босго, 2026–2028">Figure 6. First threshold by soum, 2026–2028</p>
+  <div class="th26">
+    <div class="thmap">__TH26_SVG__</div>
+    <div class="thside">
+      <ul class="thkey">
+        <li><i class="t4"></i><span data-mn="4%, __TH26_4__ сум">4%, __TH26_4__ soums</span></li>
+        <li><i class="t5"></i><span data-mn="5%, __TH26_5__ сум">5%, __TH26_5__ soums</span></li>
+        <li><i class="t6"></i><span data-mn="6%, __TH26_6__ сум">6%, __TH26_6__ soums</span></li>
+        <li><i class="tn"></i><span data-mn="Тогтоолд тусгаагүй">Not listed in the resolution</span></li>
+      </ul>
+      <p data-mn="2025 онтой харьцуулахад нэгдүгээр босго __TH_LOW__ суманд буурч, __TH_SAME__ суманд хэвээр, __TH_HIGH__ суманд нэмэгдсэн.">Compared with 2025, the first threshold went down in __TH_LOW__ soums, stayed the same in __TH_SAME__ and went up in __TH_HIGH__.</p>
+    </div>
+  </div>
+  <p class="src" data-mn="Эх сурвалж: Засгийн газрын 2026 оны 39 дүгээр тогтоолын хавсралт; 2025 оны босго 2023 оны 473 дугаар тогтоолоос (legalinfo.mn). Хилийн зураг: OCHA.">Source: appendix to Government Resolution No. 39 of 2026; 2025 thresholds from Resolution No. 473 of 2023 (legalinfo.mn). Boundaries: OCHA.</p>
+  <div class="check">
+    <h3 class="subhead" data-mn="Өнгөрсөн өвлүүдийг шинэ босгоор дахин тооцвол">Past winters, replayed with the new thresholds</h3>
+    <div class="stats">
+      <div class="stat blue"><b>__T26_S__</b><span data-mn="__T5_W0_MN__ оноос хойш шинэ босгоор нөхөн төлбөр авах байсан сум-өвөл (тухайн үеийн босгоор __T26_S0__)">soum-winters since __T5_W0__ that would have paid under the 2026 thresholds (__T26_S0__ under the thresholds of the time)</span></div>
+      <div class="stat"><b>+__T26_UP__%</b><span data-mn="нөхөн төлбөр: __T26_P0__ тэрбум ₮ нь __T26_P1__ тэрбум ₮ болно (2023-2024-ийг хасвал +__T26_UPNO24__%)">in payouts: ₮__T26_P0__bn becomes ₮__T26_P1__bn (+__T26_UPNO24__% without 2023/24)</span></div>
+      <div class="stat"><b>₮__T26_LR1__</b><span data-mn="100 төгрөгийн хураамж тутамд буцаан олгох (тухайн үеийн босгоор __T26_LR0__ ₮)">paid back for every ₮100 of premiums (₮__T26_LR0__ under the thresholds of the time)</span></div>
+    </div>
+    <p data-mn="Бид __T5_W0_MN__ оноос хойшх өвөл бүрийг тухайн үеийн даатгалын гэрээ, хураамжаар, гэхдээ 2026 оны босгоор дахин тооцоолов. Сум-өвөл гэдэг нь нэг сумын нэг өвөл. Хураамж шинэ босготой хамт өсвөл малчны хожих хэмжээ үүнээс бага байна. Сум тус бүрт бодитоор олгосон нөхөн төлбөр нээлттэй биш тул энэ нь тооцоо юм.">We replayed every winter since __T5_W0__ with the policies and premiums of the time but the 2026 thresholds. A soum-winter is one soum in one winter. If premiums rise along with the new thresholds, herders gain less than this. Payouts for each soum are not public, so these are estimates.</p>
+  </div>
+</div></section>
+
 <section class="panel" id="weather"><div class="wrap">
-  <p class="ch" data-mn="07  Цаг агаарын даатгал">07  Weather insurance</p>
   <h2 class="statement" data-mn="Цаг агаарын дүрэм цастай зудыг сайн илрүүлдэг ч бусдыг нь алгасаж, олон удаа дэмий төлнө.">A weather rule catches the snowy dzuds, misses many others, and pays many false alarms.</h2>
-  <p class="define"><b data-mn="Суурь эрсдэл">Basis risk</b> <span data-mn="гэдэг нь индексийн заасан ба малчны бодит хохирлын зөрүү. Малаа алдаад төлбөр авахгүй байх нь хамгийн муу тохиолдол. Өрх бүрийн хохирлын мэдээ нээлттэй биш тул бид сум бүрээр шалгасан: мал 6 ба түүнээс дээш хувиар хорогдсон суманд дүрэм төлсөн үү?">is the gap between what an index says and what a family really lost. Losing animals and getting nothing is the worst case. No public data show each family's losses, so we test it soum by soum: did the rule pay where 6% or more of animals died?</span></p>
+  <p class="sub" data-mn="Цаг агаарын индекст даатгал (олон оронд газар тариаланд хэрэглэдэг) мал тоолохын оронд цаг агаарын хэмжилтээр нөхөн төлбөр олгодог, учир нь цаг агаар эрт мэдэгддэг. Бид ийм энгийн дүрмийг туршив: өвлийн цас дунджаас 4 см-ээс илүү зузаан, эсвэл өмнөх зуны хур тунадас дунджийн 70%-иас бага бол тухайн суманд төлнө.">Weather-based insurance, used for crops in many countries, pays on weather readings instead of counted losses, because weather is known sooner. We tested a simple rule of that kind: pay a soum when winter snow is more than 4 cm deeper than usual, or when the summer before had less than 70% of its usual rain.</p>
+  <p class="define"><b data-mn="Суурь зөрүү (basis risk)">Basis risk</b> <span data-mn="гэдэг нь индексийн заасан ба малчны бодит хохирлын зөрүү. Малаа алдаад төлбөр авахгүй байх нь хамгийн муу тохиолдол. Өрх бүрийн хохирлын мэдээ нээлттэй биш тул бид сум бүрээр шалгасан: мал 6 ба түүнээс дээш хувиар хорогдсон суманд дүрэм төлсөн үү?">is the gap between what an index says and what a family really lost. Losing animals and getting nothing is the worst case. No public data show each family's losses, so we test it soum by soum: did the rule pay where 6% or more of animals died?</span></p>
   <div class="stats">
-    <div class="stat blue"><b>__T_RATE__%</b><span data-mn="илрүүлсэн зуд (__T_DIS__-ээс __T_HIT__)">of disasters caught (__T_HIT__ of __T_DIS__)</span></div>
+    <div class="stat blue"><b>__T_RATE__%</b><span data-mn="илрүүлсэн их хорогдол (__T_DIS__-ээс __T_HIT__)">of disasters caught (__T_HIT__ of __T_DIS__)</span></div>
     <div class="stat red"><b>__T_FALSE__</b><span data-mn="хорогдол бага байхад олгох байсан төлбөр">payouts where there was no disaster</span></div>
     <div class="stat"><b>__NO2324_RATE__%</b><span data-mn="2023-2024 оноос бусад __NO2324_N__ өвөлд илрүүлсэн хувь">caught in the other __NO2324_N__ winters, without the snowy 2023/24</span></div>
   </div>
+  <p class="fig" data-mn="Зураг 7. Цаг агаарын дүрэм хаана төлж, хаана алгасах байсан бэ, өвөл бүрээр">Figure 7. Where the weather rule would have paid and where it would have missed, by winter</p>
   <div class="chartwrap">__TRIG_SVG__</div>
+  <p class="src" data-mn="Бидний тооцоо: Үндэсний статистикийн хорооны сумын хорогдол, ERA5-Land цаг агаар. Их хорогдол = сумын том малын 6 ба түүнээс дээш хувь хорогдсон өвөл.">Our calculation from National Statistics Office soum losses and ERA5-Land weather. A disaster is a soum-winter in which 6% or more of adult animals died.</p>
   <p class="swipe" data-mn="← Өмнөх жилүүдийг харахын тулд гүйлгэнэ үү">← Slide for earlier years</p>
-  <ul class="key"><li><i style="background:var(--blue)"></i><span data-mn="зуд, төлсөн">disaster, paid</span></li><li><i style="background:var(--red)"></i><span data-mn="зуд, алгассан">disaster, missed</span></li><li><i style="background:var(--sand)"></i><span data-mn="зудгүй, төлсөн">no disaster, paid</span></li></ul>
+  <ul class="key"><li><i style="background:var(--blue)"></i><span data-mn="их хорогдол, төлсөн">disaster, paid</span></li><li><i style="background:var(--red)"></i><span data-mn="их хорогдол, алгассан">disaster, missed</span></li><li><i style="background:var(--sand)"></i><span data-mn="их хорогдолгүй, төлсөн">no disaster, paid</span></li></ul>
+  <details class="morebox"><summary data-mn="Дэлгэрэнгүй: туршсан дүрэм, бэлчээрийн ногоо">More: the exact rule, and what pasture greenness adds</summary><div class="more">
+    <p data-mn="Өвлийн цас олон жилийн дунджаас 4 см-ээс их зузаан, эсвэл өмнөх зуны хур тунадас дунджийн 70%-иас бага бол тухайн суманд төлнө. Их хорогдол гэж сумын том малын 6 ба түүнээс дээш хувь хорогдсон өвлийг хэлнэ. Дүрэм нийт сум-өвлийн __PAYS__%-д төлөх боловч их хорогдол __DISRATE__%-д л тохиолддог. 1970-1971 оноос хойшх өмнөх өвлүүдэд их хорогдлын __AH_RATE__%-ийг л илрүүлсэн.">Pay a soum when winter snow is more than 4 cm deeper than usual, or the summer before had less than 70% of its usual rain. A disaster means 6% or more of a soum's adult animals died. The rule pays in __PAYS__% of soum-winters while disasters happen in __DISRATE__%. On older winters back to 1970/71 it caught only __AH_RATE__%.</p>
+    <p data-mn="Хур тунадасны мэдээг шалгав: манай цаг агаарын эх сурвалж (ERA5-Land) 2023 оны зуныг бараг бүх газарт хамгийн гантай гэж харуулдаг (дунджийн __R2324__%). Гэвч __ST_N__ цаг уурын станцын хэмжилтээр тэр зун дунджийн __ST_MED__% байсан бөгөөд зөвхөн __ST_DRY__ станцад, голдуу баруун бүс, говьд гантай байжээ. Бусад жилүүдэд ERA5-Land станцтай таардаг тул энэ нь зөвхөн 2023 оны алдаа. Тэр зуны хур тунадасыг тооцохгүй бол дүрэм нийт их хорогдлын __CH__% биш __SENS__%-ийг илрүүлнэ.">A check on the rain data: our weather source (ERA5-Land) says summer 2023 was the driest on record almost everywhere (median __R2324__% of normal). But __ST_N__ weather stations measured __ST_MED__% of normal that summer, and only __ST_DRY__ of them were dry, mostly in the west and the Gobi. In every other summer ERA5-Land agrees with the stations, so this is a one-off error. Leaving that summer's rain out, the rule catches __SENS__% of disasters overall instead of __CH__%.</p>
   <div class="check">
     <h3 class="subhead" data-mn="Бүх зуд зунаас эхэлдэггүй">Not every dzud starts in summer</h3>
     <div class="stats">
-      <div class="stat rust"><b>__N1718__%</b><span data-mn="2017-2018 оны зудын өмнөх бэлчээрийн ногоо: гангийн зуд">pasture greenness before 2017/18: a drought dzud</span></div>
-      <div class="stat blue"><b>__N2324__%</b><span data-mn="2023-2024 оны өмнө, ердийн хэмжээнд: голдуу цасан зуд">before 2023/24, close to normal: mainly a snow dzud</span></div>
-      <div class="stat"><b>__EXTRA__%</b><span data-mn="ногооны нөхцөл нэмэхэд нэмэгдсэн төлбөрийн зөв хувь (аль ч сум-өвөлд зуд тохиолдох магадлал __BASE__%)">of the extra payouts were right when greenness was added to the rule (any soum-winter: __BASE__%)</span></div>
+      <div class="stat rust"><b>__N1718__%</b><span data-mn="2017-2018 оны зудын өмнөх зуны бэлчээрийн ногоо, дунджийн хувиар: гантай зуны дараах зуд">of normal pasture greenness the summer before 2017/18: a dzud after a dry summer</span></div>
+      <div class="stat blue"><b>__N2324__%</b><span data-mn="2023-2024 оны өмнөх зун, дунджийн хувиар, бараг ердийн: голдуу цагаан зуд">of normal the summer before 2023/24, close to usual: mainly a snow dzud</span></div>
+      <div class="stat"><b>__EXTRA__%</b><span data-mn="ногооны нөхцөл нэмэхэд гарсан нэмэлт төлбөрийн их хорогдолтой суманд очсон хувь; санамсаргүй сонгосон сум-өвөлд __BASE__% байна">of the extra payouts that greenness added went to soums with heavy losses; picking soums at random would give __BASE__%</span></div>
     </div>
-    <p data-mn="Хиймэл дагуулын зураг зун бүрийн бэлчээрийн ногоог дундажтай нь харьцуулан харуулдаг. Ногооны мэдээ зудууд яагаад ялгаатайг тайлбарлахад тусалдаг ч дүрэмд нэмэхэд (илрүүлэлт __CH__% → __CHN__%) илүү сайн дүрэм болохгүй.">Satellite images show how green the pasture was each summer, compared with normal. Greenness helps explain why dzuds differ, but adding it to the rule (__CH__% → __CHN__% of disasters caught) does not make a better trigger.</p>
+    <p data-mn="Хиймэл дагуулын зураг зун бүрийн бэлчээрийн ногоог дундажтай нь харьцуулан харуулдаг. Ногооны мэдээ зудууд яагаад ялгаатайг тайлбарлахад тусалдаг ч дүрэмд нэмэхэд (илрүүлэлт __CH__%-иас __CHN__% болно) илүү сайн дүрэм болохгүй.">Satellite images show how green the pasture was each summer, compared with normal. Greenness helps explain why dzuds differ, but adding it to the rule (from __CH__% to __CHN__% of disasters caught) does not make a better trigger.</p>
   </div>
-  <details><summary data-mn="Туршсан дүрэм">The rule we tested</summary><div class="more">
-    <p data-mn="Өвлийн цас олон жилийн дунджаас 4 см-ээс их зузаан, эсвэл өмнөх зуны хур тунадас дунджийн 70%-иас бага бол тухайн суманд төлнө. Зуд = малын 6 ба түүнээс дээш хувь хорогдсон сум. Дүрэм нийт сум-өвлийн __PAYS__%-д төлөх боловч зуд __DISRATE__%-д л тохиолддог. 1970-1971 оноос хойшх өмнөх өвлүүдэд зудын __AH_RATE__%-ийг л илрүүлсэн.">Pay a soum when winter snow is more than 4 cm deeper than usual, or the summer before had less than 70% of its usual rain. A disaster means 6% or more of a soum's adult animals died. The rule pays in __PAYS__% of soum-winters while disasters happen in __DISRATE__%. On older winters back to 1970/71 it caught only __AH_RATE__%.</p>
-    <p data-mn="Хур тунадасны мэдээг шалгав: манай цаг агаарын эх сурвалж (ERA5-Land) 2023 оны зуныг бараг бүх газарт түүхэн дэх хамгийн гантай гэж харуулдаг (дунджийн __R2324__%). Гэвч өөр нэг хур тунадасны мэдээ (NASA POWER, түүвэр __PWN__ сум: дунджийн __PW2324__%) болон хиймэл дагуулаар ихэнх нутагт ердийн, зөвхөн баруун бүс гантай байжээ. 2023-2024 онд зуд болсон __DIS24__ сумын __SNOW24__-ийг зөвхөн зузаан цасны нөхцөлөөр илрүүлэх байсан. Хэрэв 2023 оны хур тунадасны тоо буруу бол дүрэм нийт зудын __CH__% биш __SENS__%-ийг илрүүлнэ. Бүх сум, бүх жилд NASA POWER-ийн хур тунадасыг ашиглан дахин тооцоход зудын __PWR_ALL__%-ийг илрүүлсэн (2023-2024 оныг хасвал __PWR_NO24__%, манай үндсэн эх сурвалжаар __ERA_NO24__%): хоёр эх сурвалж ердийн өвлүүдэд ойролцоо, голдуу 2023-2024 онд зөрж байна.">A check on the rain data: our weather source (ERA5-Land) says summer 2023 was the driest on record almost everywhere (median __R2324__% of normal). A second rain record (NASA POWER, __PWN__ sample soums: median __PW2324__%) and the satellite say most of the country was near normal and only the west was dry. In 2023/24, deep snow alone would have caught __SNOW24__ of the __DIS24__ disaster soums. If the 2023 rain figure is wrong, the rule catches __SENS__% of disasters overall instead of __CH__%. Re-run with NASA POWER rain for every soum and year, it catches __PWR_ALL__% (__PWR_NO24__% without 2023/24, against __ERA_NO24__% with our usual source): the two sources agree on ordinary winters and differ mainly on 2023/24.</p>
   </div></details>
 </div></section>
 
 <section class="panel" id="early"><div class="wrap">
-  <p class="ch" data-mn="08  Урьдчилан мэдэх">08  Knowing early</p>
-  <h2 class="statement" data-mn="Анхааруулгын ихэнх нь 1 дүгээр сарын 1 гэхэд мэдэгдчихсэн байдаг.">Most of the warning is there by 1 January.</h2>
-  <p class="sub" data-mn="Тодорхой огноо хүртэлх цаг агаарын мэдээгээр хэдэн зудыг урьдчилан илрүүлэх байсан бэ.">How many disasters could the weather have flagged, using only what was known by each date?</p>
+  <h2 class="statement" data-mn="1 дүгээр сарын 1 гэхэд мэдэгдэх цаг агаарын мэдээ дүрмийн илрүүлэх их хорогдлын ихэнхийг аль хэдийн анхааруулах байсан.">Weather known by 1 January would already flag most of the disasters the rule catches.</h2>
+  <p class="sub" data-mn="Тодорхой огноо хүртэлх цаг агаарын мэдээгээр хэдэн их хорогдлыг урьдчилан илрүүлэх байсан бэ?">How many disasters could the weather have flagged, using only what was known by each date?</p>
   <div class="timeline">
     <div><span class="when" data-mn="10 дугаар сарын 1">1 October</span><b>__E_A__%</b><p data-mn="Зуны хур тунадасаар л.">From the summer's rain alone.</p></div>
     <div><span class="when" data-mn="1 дүгээр сарын 1">1 January</span><b>__E_B__%</b><p data-mn="Зун, эхэн өвлийн цас.">Summer plus early-winter snow.</p></div>
     <div><span class="when" data-mn="4 дүгээр сарын 1">1 April</span><b>__E_C__%</b><p data-mn="Өвлийг бүтнээр нь.">The whole winter.</p></div>
   </div>
-  <p class="sub" style="margin-top:22px" data-mn="Цаг агаар одоогийн даатгалыг орлохгүй ч өвс тэжээл, тусламжийг эрт хүргэх анхааруулга болж чадна. Гэхдээ олон анхааруулга худал дохио болно.">Weather cannot replace today's insurance. But it could warn early enough to move hay and cash, with the catch that many warnings would be false alarms.</p>
+  <p class="sub" style="margin-top:22px" data-mn="Цаг агаар одоогийн даатгалыг орлохгүй ч өвс тэжээл, тусламжийг эрт хүргэх анхааруулга болж чадна. Гэхдээ олон анхааруулга хуурамч дохио болно.">Weather cannot replace today's insurance. But it could warn early enough to move hay and cash, with the catch that many warnings would be false alarms.</p>
   <details><summary data-mn="2023-2024 оныг хасвал">Without 2023/24</summary><div class="more">
     <p data-mn="Хамгийн их цастай 2023-2024 оныг хасвал: 10 дугаар сарын 1 – __E_A2__%, 1 дүгээр сарын 1 – __E_B2__%, 4 дүгээр сарын 1 – __E_C2__%. Дүрмүүдийг үр дүнг харахаас өмнө тогтоосон.">Leaving out the very snowy 2023/24: 1 October __E_A2__%, 1 January __E_B2__%, 1 April __E_C2__%. The rules were written down before looking at the results.</p>
   </div></details>
 </div></section>
 
 <section class="panel" id="data"><div class="wrap">
-  <p class="ch" data-mn="09  Өгөгдөл">09  The data</p>
-  <h2 class="statement" data-mn="Нээлттэй, шалгагдсан, үнэгүй.">Open, checked, free to use.</h2>
+  <h2 class="statement" data-mn="Өгөгдлийг татах">Download the data</h2>
   <div class="cards">
     <a class="card" href="data/soum_panel_with_weather_2012_2025.csv" download><b data-mn="Сумын хүснэгт">Soum table</b><span data-mn="Сум бүр, өвөл бүр: малын тоо, хорогдол, цаг агаар. __W0_MN__ – __W1_MN__.">Every soum, every winter: animals, deaths, weather. __W0__ to __W1__.</span><small data-mn="CSV татах, __N_SOUM_ROWS__ мөр">Download CSV, __N_SOUM_ROWS__ rows</small></a>
     <a class="card" href="data/aimag_panel_with_weather_1971_2025.csv" download><b data-mn="Аймгийн хүснэгт">Aimag table</b><span data-mn="Аймаг бүр, __FIRST_WINTER_MN__ оноос хойш.">Every aimag since __FIRST_WINTER__.</span><small data-mn="CSV татах, __N_AIMAG_ROWS__ мөр">Download CSV, __N_AIMAG_ROWS__ rows</small></a>
     <a class="card" href="data/insurance_uptake_2010_2025.csv" download><b data-mn="Даатгалын хамрагдалт">Insurance uptake</b><span data-mn="Сум бүрээр даатгуулсан өрх, мал, хураамж. __INS_W0_MN__ – __INS_W1_MN__.">Insured households, animals and premiums for every soum. __INS_W0__ to __INS_W1__.</span><small data-mn="CSV татах, __N_INS_ROWS__ мөр">Download CSV, __N_INS_ROWS__ rows</small></a>
     <a class="card" href="data/codebook.csv" download><b data-mn="Тайлбар толь">Codebook</b><span data-mn="Багана бүрийн тайлбар, нэгж, монгол нэр томьёо.">Every column explained, with units and Mongolian terms.</span><small data-mn="CSV татах, __N_COLS__ багана">Download CSV, __N_COLS__ columns</small></a>
+  </div>
+  <div class="catalogue">
+    <h3 class="cat-title" data-mn="Мэдээллийн сангийн бүх хүснэгт">Everything else in the database</h3>
+    <p class="cat-lead" data-mn="Статистикийн хорооны өөр __CAT_N__ хүснэгт, нийт __CAT_ROWS__ мөр, нэг ижил хэлбэрт оруулсан: газар, он, ангилал, утга, англи, монгол нэртэй. Хүснэгт бүрийг шалгасан: давхардал байхгүй, боломжтой газар сумдын нийлбэр аймгийнхаа тоотой, аймгуудын нийлбэр улсын тоотой таарна. Дөрвийг нь бүр өөр, бие даасан хүснэгттэй тулгасан. Багана, нэгж бүрийн тайлбар &lt;a href=&quot;data/codebook_extra.csv&quot; download&gt;тайлбар толинд&lt;/a&gt; бий.">__CAT_N__ more tables from the statistics office, __CAT_ROWS__ rows, all in one shape: place, year, category, value, with English and Mongolian names. Every table was checked: no duplicates and, where it applies, soums add up to their aimag and aimags to the national total. Four were also matched against a separate table. Every column and unit is explained in the <a href="data/codebook_extra.csv" download>codebook for these tables</a>.</p>
+<details class="morebox catbox"><summary data-mn="Бүх __CAT_N__ хүснэгтийг харах">Show all __CAT_N__ tables</summary>
+__CATALOGUE__
+</details>
+  </div>
+  <details class="termsbox"><summary data-mn="Нэр томьёо">Terms used on this site</summary><div class="more">
+    <dl class="terms">
+      <dt data-mn="зуд &lt;span lang=&quot;en&quot;&gt;Dzud&lt;/span&gt;">Dzud <span lang="mn">зуд</span></dt><dd data-mn="Мал бэлчээрт өл залгаж чадахгүй болох өвлийн гамшиг. Засгийн газрын 2015 оны 286 дугаар тогтоолд цагаан, хар, туурайн, шуурган, төмөр буюу мөсөн зуд гэж ялгасан.">A winter in which animals cannot graze enough to survive. The government recognises white (snow), black (no snow after a dry summer), hoof, storm and iron or ice dzud (Resolution No. 286 of 2015).</dd>
+      <dt data-mn="сум, аймаг &lt;span lang=&quot;en&quot;&gt;Soum, aimag&lt;/span&gt;">Soum, aimag <span lang="mn">сум, аймаг</span></dt><dd data-mn="Монгол Улс 21 аймаг, 330 сумтай. Малын албан ёсны тоо гардаг хамгийн жижиг нэгж нь сум.">Mongolia has 21 aimags (provinces) and 330 soums (rural districts). Soums are the smallest unit with official livestock counts.</dd>
+      <dt data-mn="том малын зүй бус хорогдол &lt;span lang=&quot;en&quot;&gt;Adult livestock losses&lt;/span&gt;">Adult livestock losses <span lang="mn">том малын зүй бус хорогдол</span></dt><dd data-mn="Хүйтэн, тэжээлийн дутагдал, өвчин, араатан, осол зэрэг шалтгаанаар хорогдсон том мал. Идэш, борлуулалтад гаргасан мал үүнд орохгүй. Тухайн онд төрсөн төлийг тусад нь тоолдог.">The statistics office&#x27;s count of adult animals lost to cold, hunger, disease, predators, accidents and other causes, as opposed to animals slaughtered or sold. Young animals born that year are counted separately.</dd>
+      <dt data-mn="сумын малын хорогдол &lt;span lang=&quot;en&quot;&gt;Soum livestock losses (for insurance)&lt;/span&gt;">Soum livestock losses (for insurance) <span lang="mn">сумын малын хорогдол</span></dt><dd data-mn="Жилийн эцсийн болон хагас жилийн мал тооллогын албан ёсны дүнд үндэслэн тооцсон том малын хорогдол. Даатгал энэ үзүүлэлтээр нөхөн төлбөр олгоно (Малын индексжүүлсэн даатгалын тухай хууль, 4.1.2).">Adult losses in a soum, taken from the official year-end and half-year livestock counts. This is the index the insurance pays on (Law on Index-Based Livestock Insurance, article 4.1.2).</dd>
+      <dt data-mn="малын индексжүүлсэн даатгал &lt;span lang=&quot;en&quot;&gt;Index-based livestock insurance&lt;/span&gt;">Index-based livestock insurance <span lang="mn">малын индексжүүлсэн даатгал</span></dt><dd data-mn="Малчны өөрийн хохирлоос үл хамааран сумын хорогдол босго давсан үед тухайн суманд даатгуулсан бүх малчинд нөхөн төлбөр олгодог даатгал.">Insurance that pays every insured herder in a soum when the soum&#x27;s losses pass a threshold, whatever the herder&#x27;s own losses.</dd>
+      <dt data-mn="нэгдүгээр ба хоёрдугаар босго &lt;span lang=&quot;en&quot;&gt;First and second threshold&lt;/span&gt;">First and second threshold <span lang="mn">нэгдүгээр ба хоёрдугаар босго</span></dt><dd data-mn="Нэгдүгээр босго хүртэлх хорогдлыг малчин хариуцна; хоёр босгын хооронд даатгагч, хоёрдугаар босгоос дээш Үндэсний давхар даатгал ХК төлнө. Засгийн газар гурван жил тутам тогтоолоор батална.">Losses below the first threshold are the herder&#x27;s own; between the first and second, insurers pay; above the second, the state-owned National Reinsurance company pays. Set by government resolution every three years.</dd>
+      <dt data-mn="суурь зөрүү &lt;span lang=&quot;en&quot;&gt;Basis risk&lt;/span&gt;">Basis risk <span lang="mn">суурь зөрүү</span></dt><dd data-mn="Индексээр олгох нөхөн төлбөр ба өрхийн бодит хохирлын зөрүү.">The gap between what an index pays and what a family actually lost. Mongolian legal texts call it суурь зөрүү.</dd>
+      <dt data-mn="их хорогдол &lt;span lang=&quot;en&quot;&gt;Disaster (on this site)&lt;/span&gt;">Disaster (on this site) <span lang="mn">их хорогдол</span></dt><dd data-mn="Сумын том малын 6 ба түүнээс дээш хувь хорогдсон өвөл. Цаг агаарын дүрмийг шалгахад бидний хэрэглэсэн тодорхойлолт бөгөөд албан ёсны биш.">A soum-winter in which 6% or more of adult animals were lost. This is our working definition for testing weather rules, not an official one.</dd>
+    </dl>
+  </div></details>
+  <div class="cite" id="cite">
+    <h3 class="subhead" data-mn="Иш татах">How to cite</h3>
+    <p><span data-mn="Зудын эрсдэл (2026). Монгол орны малын хорогдол, цаг агаар, малын индексжүүлсэн даатгал, сумаар.">Pricing Dzud Risk (2026). Livestock losses, weather and index insurance in Mongolia, by soum.</span> <span data-mn="Хувилбар __VERSION__, өгөгдөл шинэчилсэн: __UPDATED_MN__.">Version __VERSION__, data updated __UPDATED__.</span> <span class="citeurl"></span></p>
   </div>
   <details><summary data-mn="Хэрхэн шалгасан, хязгаарлалт">How it was checked, and its limits</summary><div class="more"><ul>
     <li data-mn="Улсын нийт малын тоо статистикийн хорооны 2021–2023 оны албан ёсны тоотой таарна; 218,124 тоо бүгд монгол хэл дээрх хүснэгттэй таарна.">National totals match the statistics office for 2021–2023, and all 218,124 numbers match its Mongolian spreadsheets.</li>
@@ -669,7 +825,8 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
 </main>
 
 <footer class="wrap">
-  <p data-mn="Малын тоо, даатгалын хамрагдалт: Үндэсний статистикийн хороо (1212.mn). Нөхөн төлбөр: Үндэсний давхар даатгал ХК, Монголын хэвлэл мэдээллээр (2024–2025). Цаг агаар: ERA5-Land, Коперникусын уур амьсгалын өөрчлөлтийн алба. Бэлчээрийн ногоо: NASA MODIS MOD13Q1 (ORNL DAAC). Хур тунадасны хяналт: NASA POWER. Засаг захиргааны хил: OCHA, Humanitarian Data Exchange (CC BY-IGO).">Livestock and insurance uptake: National Statistics Office of Mongolia (1212.mn). Insurance payouts: National Reinsurance, as reported in Mongolian news (2024–2025). Weather: ERA5-Land, Copernicus Climate Change Service; contains modified Copernicus information. Pasture greenness: NASA MODIS MOD13Q1 via the ORNL DAAC web service. Rain cross-check: NASA Langley Research Center POWER Project. Boundaries: OCHA, via the Humanitarian Data Exchange (CC BY-IGO). Code written with the help of an AI assistant (Claude, by Anthropic).</p>
+  <p class="fmeta" data-mn="Хувилбар __VERSION__. Өгөгдөл шинэчилсэн: __UPDATED_MN__. Тоо бүр нийтэд нээлттэй эх сурвалжаас, хадгалсан скриптээр гарсан.">Version __VERSION__. Data updated __UPDATED__. Every number comes from a public source through a saved script.</p>
+  <p data-mn="Малын тоо, даатгалын хамрагдалт: Үндэсний статистикийн хороо (1212.mn). Нөхөн төлбөр: Үндэсний давхар даатгал ХК, Монголын хэвлэл мэдээллээр (2024–2025). Цаг агаар: ERA5-Land, Коперникусын уур амьсгалын өөрчлөлтийн алба. Бэлчээрийн ногоо: NASA MODIS MOD13Q1 (ORNL DAAC). Хур тунадасны хяналт: NASA POWER. Засаг захиргааны хил: OCHA, Humanitarian Data Exchange (CC BY-IGO). Кодыг хиймэл оюуны туслах (Anthropic-ийн Claude)-ын тусламжтай бичсэн.">Livestock and insurance uptake: National Statistics Office of Mongolia (1212.mn). Insurance payouts: National Reinsurance, as reported in Mongolian news (2024–2025). Weather: ERA5-Land, Copernicus Climate Change Service; contains modified Copernicus information. Pasture greenness: NASA MODIS MOD13Q1 via the ORNL DAAC web service. Rain cross-check: NASA Langley Research Center POWER Project. Boundaries: OCHA, via the Humanitarian Data Exchange (CC BY-IGO). Code written with the help of an AI assistant (Claude, by Anthropic).</p>
 </footer>
 
 <div id="tip" role="tooltip" aria-hidden="true"></div>
@@ -687,6 +844,10 @@ if(window.Lenis&&!matchMedia('(prefers-reduced-motion: reduce)').matches){try{wi
 </script>
 <script>
 const S=__SOUMS__, A=__AIMAGS__, DS=__DEATH_STEPS__, NAT=__NAT__, MW=__MW__;
+/* D73: 2026 threshold map, drawn from the same soum shapes */
+(()=>{const g=document.getElementById('thsvg');if(!g||!window.TH26)return;const ns='http://www.w3.org/2000/svg';
+ S.forEach((s,i)=>{const r=TH26[i];if(!r)return;const p=document.createElementNS(ns,'path');p.setAttribute('d',s.d);p.setAttribute('class','s t'+(r[0]||'n'));p.dataset.tip=r[1];p.dataset.tipMn=r[2];g.appendChild(p);});
+ A.forEach(d=>{const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('class','a');g.appendChild(p);});})();
 let LANG='en';
 const T=(en,mn)=>LANG==='mn'?mn:en;
 const NODATA='var(--nodata)', ns='http://www.w3.org/2000/svg';
@@ -699,7 +860,7 @@ const LAYERS={
  5:{t:'Rain the summer before, compared with usual',tm:'Өмнөх зуны хур тунадас, дундажтай харьцуулахад',b:[[60,'var(--l5-0)'],[85,'var(--l5-1)'],[115,'var(--l5-2)'],[140,'var(--l5-3)'],[1e9,'var(--l5-4)']],l:['very dry','dry','usual','wet','very wet'],lm:['хүчтэй ган','гантай','ердийн','чийглэг','маш чийглэг']},
  10:{t:'Pasture greenness the summer before, compared with usual',tm:'Өмнөх зуны бэлчээрийн ногоо, дундажтай харьцуулахад',b:[[85,'var(--l10-0)'],[95,'var(--l10-1)'],[105,'var(--l10-2)'],[115,'var(--l10-3)'],[1e9,'var(--l10-4)']],l:['much browner','browner','usual','greener','much greener'],lm:['ногоо маш муу','ногоо муу','ердийн','ногоо сайн','ногоо маш сайн']},
  7:{t:'Share of herder households insured for this winter',tm:'Энэ өвөл даатгалтай байсан малчин өрхийн хувь',b:[[5,'var(--l7-0)'],[15,'var(--l7-1)'],[30,'var(--l7-2)'],[50,'var(--l7-3)'],[1e9,'var(--l7-4)']],l:['under 5%','5–15%','15–30%','30–50%','50% +'],lm:['5%-иас бага','5–15%','15–30%','30–50%','50% +']},
- 6:{t:'Would the weather rule have paid?',tm:'Цаг агаарын дүрэм төлөх байсан уу?',b:[[0.5,'var(--l6-0)'],[1.5,'var(--l6-1)'],[2.5,'var(--l6-2)'],[1e9,'var(--l6-3)']],l:['disaster, paid','disaster, missed','no disaster, paid','no disaster, not paid'],lm:['зуд, төлсөн','зуд, алгассан','зудгүй, төлсөн','зудгүй, төлөөгүй']}};
+ 6:{t:'Would the weather rule have paid?',tm:'Цаг агаарын дүрэм төлөх байсан уу?',b:[[0.5,'var(--l6-0)'],[1.5,'var(--l6-1)'],[2.5,'var(--l6-2)'],[1e9,'var(--l6-3)']],l:['disaster, paid','disaster, missed','no disaster, paid','no disaster, not paid'],lm:['их хорогдол, төлсөн','их хорогдол, алгассан','их хорогдолгүй, төлсөн','их хорогдолгүй, төлөөгүй']}};
 const colour=(k,x)=>x==null?NODATA:LAYERS[k].b.find(b=>x<b[0])[1];
 const wl=y=>T((y-1)+'/'+String(y).slice(2),(y-1)+'–'+y);
 const wlong=y=>T('Winter '+(y-1)+'/'+String(y).slice(2),(y-1)+'-'+y+' оны өвөл');
@@ -727,11 +888,11 @@ function details(i){
   if(!v)return{head,body:T('No data for this winter.','Энэ өвлийн мэдээ байхгүй.')};
   const died=v[0]!=null?T(`<span style="color:var(--rust);font-weight:600">${pct(v[0])}</span> of adult animals died`,`том малын <span style="color:var(--rust);font-weight:600">${pct(v[0])}</span> хорогдсон`)+`<br><span class="q">${(v[1]||0).toLocaleString('en-US')} ${T('of','/')} ${(v[2]||0).toLocaleString('en-US')}</span>`:T('Deaths: no data','Хорогдлын мэдээгүй');
   const w=[];if(v[3]!=null)w.push(T('snow ','цас ')+num(v[3])+T(' cm',' см'));if(v[4]!=null)w.push(num(v[4])+' °C');if(v[5]!=null)w.push(T('summer rain ','зуны хур ')+v[5]+'%');if(v[10]!=null)w.push(T('pasture ','ногоо ')+v[10]+'%');
-  const rule=v[6]==null?'':'<br>'+T('Weather rule: ','Цаг агаарын дүрэм: ')+T(['paid, disaster','missed a disaster','paid, no disaster','no disaster, not paid'],['төлсөн, зуд','зудыг алгассан','төлсөн, зудгүй','зудгүй, төлөөгүй'])[v[6]];
+  const rule=v[6]==null?'':'<br>'+T('Weather rule: ','Цаг агаарын дүрэм: ')+T(['paid, disaster','missed a disaster','paid, no disaster','no disaster, not paid'],['төлсөн, их хорогдол','их хорогдлыг алгассан','төлсөн, их хорогдолгүй','их хорогдолгүй, төлөөгүй'])[v[6]];
   const ins=v[7]==null?'':'<br>'+T(`Insured: ${v[8].toLocaleString('en-US')} of ${v[9].toLocaleString('en-US')} herder households (${pct(v[7])})`,`Даатгалтай: ${v[9].toLocaleString('en-US')} малчин өрхийн ${v[8].toLocaleString('en-US')} (${pct(v[7])})`);
   return{head,body:`${died}<br><span class="q">${T('vs usual: ','дунджаас: ')}${w.join(', ')}</span>${rule}${ins}`};
 }
-function render(el,i){const d=details(i);el.innerHTML='<b></b>'+d.body;el.querySelector('b').textContent=d.head;}
+function render(el,i){const d=details(i);el.innerHTML='<b></b>'+d.body+(el===panel&&S[i].c?'<br><a class="solink" href="#soum/'+S[i].c+'">'+T('Open this soum\'s page','Энэ сумын хуудсыг нээх')+'</a>':'');el.querySelector('b').textContent=d.head;}
 let sel=null;
 gS.addEventListener('pointerover',e=>{const p=e.target.closest('path.s');if(p)hl.setAttribute('d',p.getAttribute('d'));});
 gS.addEventListener('pointermove',e=>{const p=e.target.closest('path.s');if(!p||e.pointerType!=='mouse')return;render(tip,+p.dataset.i);tip.classList.add('show');moveTip(e);});
@@ -797,10 +958,10 @@ cd.onclick=()=>setCmp(0,cd);cs.onclick=()=>setCmp(3,cs);cn.onclick=()=>setCmp(10
 /* notes on the insurance chart: point at the two winters that tell the story */
 (()=>{const svg=document.querySelector('.trig');if(!svg)return;
   const find=(cls,w)=>[...svg.querySelectorAll('rect.'+cls)].find(r=>(r.dataset.tip||'').indexOf('Winter '+w+'|')===0);
-  const add=(r,cls,en,mn)=>{if(!r)return;const x=+r.getAttribute('x')+(+r.getAttribute('width'))/2,y=+r.getAttribute('y')-10;
-    const t=document.createElementNS(ns,'text');t.setAttribute('x',x);t.setAttribute('y',y);t.setAttribute('text-anchor','middle');t.setAttribute('class','note '+cls);t.textContent=en;t.dataset.mn=mn;svg.appendChild(t);};
+  const add=(r,cls,en,mn,anc)=>{if(!r)return;const x0=+r.getAttribute('x'),bw=+r.getAttribute('width'),x=anc==='end'?x0+bw:x0+bw/2,y=+r.getAttribute('y')-10;
+    const t=document.createElementNS(ns,'text');t.setAttribute('x',x);t.setAttribute('y',y);t.setAttribute('text-anchor',anc||'middle');t.setAttribute('class','note '+cls);t.textContent=en;t.dataset.mn=mn;svg.appendChild(t);};
   add(find('hit','2023/24'),'b','Caught all of it','Бүгдийг илрүүлсэн');
-  add(find('miss','2022/23'),'r','Missed most','Ихэнхийг алгассан');})();
+  add(find('miss','2022/23'),'r','Missed most','Ихэнхийг алгассан','end');})();
 
 /* payout calculator */
 const rate=document.getElementById('rate'),rateV=document.getElementById('rate-v'),pay=document.getElementById('pay'),how=document.getElementById('how');let THR=5;const PREM=Math.round(10000000*__PREM_RATE_JS__/1000)*1000;
@@ -917,6 +1078,16 @@ setYear(2024);drawPairs();calc();onScroll();
 document.querySelectorAll('.chartwrap').forEach(w=>{w.scrollLeft=w.scrollWidth;});
 let start='en';try{start=localStorage.getItem('dzud-lang')||(location.hash==='#mn'?'mn':'en');}catch(e){}
 if(start==='mn')setLang('mn');
+document.querySelectorAll('.citeurl').forEach(e=>{e.textContent=location.origin+location.pathname;});
+/* top menu follows the reader: the link of the section on screen gets the underline */
+(()=>{const links=[...document.querySelectorAll('.bar nav a[href^="#"]')],map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+  const secs=[...document.querySelectorAll('main section[id]')];let cur=null;
+  const pick=()=>{const y=innerHeight*.35;let id=null;for(const s of secs){const r=s.getBoundingClientRect();if(r.top<=y)id=s.id;}
+    // a section without its own link belongs to the last linked section above it
+    let a=null;for(const s of secs){if(map.has(s.id))a=s.id;if(s.id===id)break;}if(!id)a=null;
+    if(a!==cur){cur=a;links.forEach(l=>l.setAttribute('aria-current',String(l.getAttribute('href')==='#'+a)));}};
+  addEventListener('scroll',pick,{passive:true});addEventListener('resize',pick);pick();})();
+
 </script>
 <script type="module">
 import {startGer} from './ger.js';

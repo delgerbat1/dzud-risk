@@ -199,6 +199,46 @@ def main():
         gap = max(abs(t[y] - q[y]) for y in t)
         check("5% replay: its 6% payouts equal the insurance reality check (by species)", gap < 0.011, f"largest gap {gap:.2f} bn MNT")
 
+    # ---- added 2026-12-15: rain flag (D56) and the 30 extra NSO tables (D57) ----
+    flagged = {r["year"] for r in soum if r.get("s_prev_summer_rain_flag")}
+    check("summer-2023 rain flag only on 2024 rows (D56)", flagged == {"2024"}, f"flagged years: {sorted(flagged)}")
+    ex = ROOT / "data/processed/extra"
+    with open(ex / "_manifest.csv", encoding="utf-8") as fh:
+        man = list(csv.DictReader(fh))
+    missing = [m["name"] for m in man if not (ex / f"{m['name']}.csv").exists()]
+    check("extra tables: every table in the list has its file", not missing and len(man) == 30, f"{len(man)} listed; missing: {missing}")
+    bad_rows = []
+    for m in man:
+        with open(ex / f"{m['name']}.csv", encoding="utf-8") as fh:
+            n = sum(1 for _ in fh) - 1
+        if n != int(m["rows"]):
+            bad_rows.append(m["name"])
+    check("extra tables: row counts match the list", not bad_rows, f"mismatched: {bad_rows}")
+    with open(ROOT / "outputs/extra_verification.csv", encoding="utf-8") as fh:
+        st = [r["status"] for r in csv.DictReader(fh)]
+    check("extra tables: none fail their checks (32_verify_extra)", all(s in ("verified", "consistent") for s in st),
+          f"{st.count('verified')} cross-checked, {st.count('consistent')} checked, {len(st) - st.count('verified') - st.count('consistent')} other")
+    site_ex = ROOT / "site/data/extra"
+    stale = [m["name"] for m in man if not (site_ex / f"{m['name']}.csv").exists()
+             or (site_ex / f"{m['name']}.csv").stat().st_size != (ex / f"{m['name']}.csv").stat().st_size]
+    check("website downloads equal the database files", not stale, f"different or missing: {stale}")
+
+    # ---- added 2026-12-15: official insurance thresholds (D61) ----
+    with open(ROOT / "data/processed/insurance_thresholds_2015_2028.csv", encoding="utf-8") as fh:
+        thr = list(csv.DictReader(fh))
+    villages = {"18340", "26770"}    # Tsagaannuur and Khatgal: villages NSO lists with zero animals (places.csv); not in the 2026 table
+    rural = {r["code"] for r in soum if r["is_ulaanbaatar"] == "0"} - villages
+    gaps = [(y, c) for y in range(2015, 2029) for c in rural
+            if not any(t["insurance_year"] == str(y) and t["soum_code"] == c for t in thr)] if len(rural) < 400 else []
+    check("thresholds: every panel soum has official thresholds 2015-2028", not gaps, f"{len(gaps)} soum-years missing {gaps[:5]}")
+    bad = [t for t in thr if not (4 <= float(t["first_threshold_pct"]) <= 6 and 25 <= float(t["second_threshold_pct"]) <= 35)]
+    check("thresholds within the law's limits (first 5% +/-1, second 30% +/-5; law art. 7.2, 7.4)", not bad, f"{len(bad)} outside")
+    with open(ROOT / "outputs/payout_official_thresholds.csv", encoding="utf-8") as fh:
+        po = {r["panel_year"]: r for r in csv.DictReader(fh)}
+    g = float(po["2024"]["official_vs_actual_pct"])
+    check("insurance: official thresholds reproduce the 2024 payout within 15%", abs(g) < 15,
+          f"estimate {po['2024']['est_payout_bn_mnt_official']} bn vs paid {po['2024']['actual_payout_bn_mnt']} bn ({g:+.1f}%)")
+
     print(f"\n{results.count('PASS')} pass, {results.count('WARN')} warn, {results.count('FAIL')} fail")
     sys.exit(1 if "FAIL" in results else 0)
 

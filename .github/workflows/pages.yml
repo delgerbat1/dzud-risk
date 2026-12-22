@@ -1,10 +1,11 @@
 # Publishes the site/ folder to GitHub Pages.
-# MANUAL ONLY for now (repo is private until December; free GitHub Pages needs a public repo).
-# In December: make the repo public, Settings > Pages > Source: "GitHub Actions",
-# then Actions tab > "Publish website" > Run workflow. To publish on every push later,
-# add "push: branches: [main]" under "on:".
+# Runs on every push to main that changes the site/ folder, and can also be run by hand
+# (Actions tab > "Publish website" > Run workflow). D82.
 name: Publish website
 on:
+  push:
+    branches: [main]
+    paths: ['site/**']
   workflow_dispatch:
 permissions:
   contents: read

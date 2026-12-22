@@ -1,5 +1,10 @@
 # December publishing checklist (do in this order)
 
+Decide first (Delgerbat, 2026-12-22):
+- [ ] Anonymous or named? The address https://delgerbat1.github.io/dzud-risk/ shows your GitHub username, and a Zenodo DOI needs a creator name. For anonymity: a second GitHub account or organisation with a neutral name (e.g. "dzud-data"), or a custom domain.
+- [ ] Which repo is public: this whole repo (code, data, docs), or a separate site-only repo.
+- [ ] Then set SITE_URL in scripts/11_build_site.py to the final address (ending in "/"), run `python3 scripts/11_build_site.py`, commit.
+
 Before (one sitting, about 1 hour):
 - [ ] `python3 scripts/18_audit.py` shows 0 FAIL
 - [ ] Re-read README, LIMITATIONS, AI_USE, LICENSE; check the Mongolian subtitle and "About" text on the site

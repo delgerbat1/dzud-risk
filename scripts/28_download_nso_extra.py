@@ -26,7 +26,7 @@ TABLES = {
     "DT_NSO_1001_006V2.px": "young_survival_soum", "DT_NSO_1001_015V3.px": "miscarriages_soum",
     "DT_NSO_1001_016V3.px": "barren_females_soum", "DT_NSO_1001_024V1.px": "breeding_stock_soum",
     "DT_NSO_1001_052V2.px": "yak_soum", "DT_NSO_1001_022V1.px": "herdsmen_soum",
-    "DT_NSO_1001_022V4.px": "herder_households_soum_1991", "DT_NSO_1001_025V1.px": "herding_household_indicators_soum",
+    "DT_NSO_1001_022V4.px": "livestock_owning_households_soum"   # NSO title says herder households; its own note: households with livestock (D57), "DT_NSO_1001_025V1.px": "herding_household_indicators_soum",
     "DT_NSO_1001_044V1.px": "wells_reservoirs_soum", "DT_NSO_1001_030V1.px": "domestic_animals_soum",
     # aimag level
     "DT_NSO_1001_011V1.px": "adult_losses_by_quarter_aimag", "DT_NSO_1001_008V1.px": "young_survival_by_quarter_aimag",

@@ -1,0 +1,202 @@
+place_code,place_name_en,place_name_mn,level,aimag_code,type_of_livestock_en,type_of_livestock_mn,type_of_livestock_depth,indicator_en,indicator_mn,indicator_depth,period,year,value
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Opening stock,Эхний үлдэгдэл,0,2023,2023,71121.5
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Opening stock,Эхний үлдэгдэл,0,2022,2022,67343.8
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Opening stock,Эхний үлдэгдэл,0,2021,2021,67068.5
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Total additions,Нийт нэмэгдсэн,1,2023,2023,18324
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Total additions,Нийт нэмэгдсэн,1,2022,2022,25404.5
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Total additions,Нийт нэмэгдсэн,1,2021,2021,20322.2
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Growth in livestock,Малын өсөлт,5,2023,2023,18323
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Growth in livestock,Малын өсөлт,5,2022,2022,25403.1
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Growth in livestock,Малын өсөлт,5,2021,2021,20321.6
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Import of stock,Импорт,5,2023,2023,0.9
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Import of stock,Импорт,5,2022,2022,1.4
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Import of stock,Импорт,5,2021,2021,0.6
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Other additions to stock,Бусад нэмэгдсэн,5,2023,2023,0
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Other additions to stock,Бусад нэмэгдсэн,5,2022,2022,0
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Other additions to stock,Бусад нэмэгдсэн,5,2021,2021,0
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Total reductions,Нийт хасагдсан,1,2023,2023,24763.5
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Total reductions,Нийт хасагдсан,1,2022,2022,21626.8
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Total reductions,Нийт хасагдсан,1,2021,2021,20047
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Livestock slaughtered,Нядалсан мал,5,2023,2023,19668.9
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Livestock slaughtered,Нядалсан мал,5,2022,2022,20931.9
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Livestock slaughtered,Нядалсан мал,5,2021,2021,17034.6
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Exports of livestock,Экспорт,5,2023,2023,173.1
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Exports of livestock,Экспорт,5,2022,2022,27.4
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Exports of livestock,Экспорт,5,2021,2021,0
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Other reductions in stock,Хорогдсон,5,2023,2023,4921.5
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Other reductions in stock,Хорогдсон,5,2022,2022,667.5
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Other reductions in stock,Хорогдсон,5,2021,2021,3012.3
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2023,2023,-6439.6
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2022,2022,3777.7
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2021,2021,275.3
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Closing stock,Эцсийн үлдэгдэл,1,2023,2023,64681.9
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Closing stock,Эцсийн үлдэгдэл,1,2022,2022,71121.5
+0,Mongolia,Монгол Улс,national,,Total livestock,Малын тоо,0,Closing stock,Эцсийн үлдэгдэл,1,2021,2021,67343.8
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Opening stock,Эхний үлдэгдэл,0,2023,2023,4821.1
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Opening stock,Эхний үлдэгдэл,0,2022,2022,4324.4
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Opening stock,Эхний үлдэгдэл,0,2021,2021,4093.9
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Total additions,Нийт нэмэгдсэн,1,2023,2023,950.3
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Total additions,Нийт нэмэгдсэн,1,2022,2022,1186.8
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Total additions,Нийт нэмэгдсэн,1,2021,2021,919.8
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Growth in livestock,Малын өсөлт,5,2023,2023,950
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Growth in livestock,Малын өсөлт,5,2022,2022,1185.9
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Growth in livestock,Малын өсөлт,5,2021,2021,919.3
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Import of stock,Импорт,5,2023,2023,0.3
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Import of stock,Импорт,5,2022,2022,0.9
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Import of stock,Импорт,5,2021,2021,0.5
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Total reductions,Нийт хасагдсан,1,2023,2023,941.7
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Total reductions,Нийт хасагдсан,1,2022,2022,690.1
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Total reductions,Нийт хасагдсан,1,2021,2021,689.2
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Livestock slaughtered,Нядалсан мал,5,2023,2023,672
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Livestock slaughtered,Нядалсан мал,5,2022,2022,655.9
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Livestock slaughtered,Нядалсан мал,5,2021,2021,570.8
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Exports of livestock,Экспорт,5,2023,2023,0.1
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Exports of livestock,Экспорт,5,2022,2022,0
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Exports of livestock,Экспорт,5,2021,2021,0
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Other reductions in stock,Хорогдсон,5,2023,2023,269.7
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Other reductions in stock,Хорогдсон,5,2022,2022,34.2
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Other reductions in stock,Хорогдсон,5,2021,2021,118.4
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2023,2023,8.6
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2022,2022,496.7
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2021,2021,230.6
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Closing stock,Эцсийн үлдэгдэл,1,2023,2023,4829.7
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Closing stock,Эцсийн үлдэгдэл,1,2022,2022,4821.1
+0,Mongolia,Монгол Улс,national,,Horses,Адуу,1,Closing stock,Эцсийн үлдэгдэл,1,2021,2021,4324.4
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Opening stock,Эхний үлдэгдэл,0,2023,2023,5512.8
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Opening stock,Эхний үлдэгдэл,0,2022,2022,5022.2
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Opening stock,Эхний үлдэгдэл,0,2021,2021,4732
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Total additions,Нийт нэмэгдсэн,1,2023,2023,1475.1
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Total additions,Нийт нэмэгдсэн,1,2022,2022,1650.9
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Total additions,Нийт нэмэгдсэн,1,2021,2021,1378.1
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Growth in livestock,Малын өсөлт,5,2023,2023,1474.5
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Growth in livestock,Малын өсөлт,5,2022,2022,1650.8
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Growth in livestock,Малын өсөлт,5,2021,2021,1378
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Import of stock,Импорт,5,2023,2023,0.5
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Import of stock,Импорт,5,2022,2022,0.1
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Import of stock,Импорт,5,2021,2021,0.1
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Total reductions,Нийт хасагдсан,1,2023,2023,1637.2
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Total reductions,Нийт хасагдсан,1,2022,2022,1160.3
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Total reductions,Нийт хасагдсан,1,2021,2021,1087.8
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Livestock slaughtered,Нядалсан мал,5,2023,2023,1221.7
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Livestock slaughtered,Нядалсан мал,5,2022,2022,1103.5
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Livestock slaughtered,Нядалсан мал,5,2021,2021,899.5
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Exports of livestock,Экспорт,5,2023,2023,0
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Exports of livestock,Экспорт,5,2022,2022,0
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Exports of livestock,Экспорт,5,2021,2021,0
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Other reductions in stock,Хорогдсон,5,2023,2023,415.5
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Other reductions in stock,Хорогдсон,5,2022,2022,56.8
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Other reductions in stock,Хорогдсон,5,2021,2021,188.4
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2023,2023,-162.1
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2022,2022,490.6
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2021,2021,290.2
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Closing stock,Эцсийн үлдэгдэл,1,2023,2023,5350.7
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Closing stock,Эцсийн үлдэгдэл,1,2022,2022,5512.8
+0,Mongolia,Монгол Улс,national,,Cattle,Үхэр,1,Closing stock,Эцсийн үлдэгдэл,1,2021,2021,5022.2
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Opening stock,Эхний үлдэгдэл,0,2023,2023,470.4
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Opening stock,Эхний үлдэгдэл,0,2022,2022,454
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Opening stock,Эхний үлдэгдэл,0,2021,2021,472.9
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Total additions,Нийт нэмэгдсэн,1,2023,2023,75.3
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Total additions,Нийт нэмэгдсэн,1,2022,2022,88.2
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Total additions,Нийт нэмэгдсэн,1,2021,2021,64.9
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Growth in livestock,Малын өсөлт,5,2023,2023,75.3
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Growth in livestock,Малын өсөлт,5,2022,2022,88.2
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Growth in livestock,Малын өсөлт,5,2021,2021,64.9
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Import of stock,Импорт,5,2023,2023,0
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Import of stock,Импорт,5,2022,2022,0
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Import of stock,Импорт,5,2021,2021,0
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Total reductions,Нийт хасагдсан,1,2023,2023,71.9
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Total reductions,Нийт хасагдсан,1,2022,2022,71.8
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Total reductions,Нийт хасагдсан,1,2021,2021,83.8
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Livestock slaughtered,Нядалсан мал,5,2023,2023,63.1
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Livestock slaughtered,Нядалсан мал,5,2022,2022,69.8
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Livestock slaughtered,Нядалсан мал,5,2021,2021,61.6
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Exports of livestock,Экспорт,5,2023,2023,0
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Exports of livestock,Экспорт,5,2022,2022,0
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Exports of livestock,Экспорт,5,2021,2021,0
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Other reductions in stock,Хорогдсон,5,2023,2023,8.8
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Other reductions in stock,Хорогдсон,5,2022,2022,2
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Other reductions in stock,Хорогдсон,5,2021,2021,22.2
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2023,2023,3.4
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2022,2022,16.4
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2021,2021,-18.9
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Closing stock,Эцсийн үлдэгдэл,1,2023,2023,473.8
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Closing stock,Эцсийн үлдэгдэл,1,2022,2022,470.4
+0,Mongolia,Монгол Улс,national,,Camels,Тэмээ,1,Closing stock,Эцсийн үлдэгдэл,1,2021,2021,454
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Opening stock,Эхний үлдэгдэл,0,2023,2023,32747.7
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Opening stock,Эхний үлдэгдэл,0,2022,2022,31087
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Opening stock,Эхний үлдэгдэл,0,2021,2021,30049.4
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Total additions,Нийт нэмэгдсэн,1,2023,2023,9455.5
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Total additions,Нийт нэмэгдсэн,1,2022,2022,12493.4
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Total additions,Нийт нэмэгдсэн,1,2021,2021,10457.5
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Growth in livestock,Малын өсөлт,5,2023,2023,9455.4
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Growth in livestock,Малын өсөлт,5,2022,2022,12493.3
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Growth in livestock,Малын өсөлт,5,2021,2021,10457.5
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Import of stock,Импорт,5,2023,2023,0
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Import of stock,Импорт,5,2022,2022,0.1
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Import of stock,Импорт,5,2021,2021,0.1
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Total reductions,Нийт хасагдсан,1,2023,2023,12793.8
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Total reductions,Нийт хасагдсан,1,2022,2022,10832.7
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Total reductions,Нийт хасагдсан,1,2021,2021,9420
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Livestock slaughtered,Нядалсан мал,5,2023,2023,10507.9
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Livestock slaughtered,Нядалсан мал,5,2022,2022,10508.9
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Livestock slaughtered,Нядалсан мал,5,2021,2021,8296.5
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Exports of livestock,Экспорт,5,2023,2023,111.7
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Exports of livestock,Экспорт,5,2022,2022,22
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Exports of livestock,Экспорт,5,2021,2021,0
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Other reductions in stock,Хорогдсон,5,2023,2023,2174.2
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Other reductions in stock,Хорогдсон,5,2022,2022,301.8
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Other reductions in stock,Хорогдсон,5,2021,2021,1123.5
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2023,2023,-3338.3
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2022,2022,1660.8
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2021,2021,1037.5
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Closing stock,Эцсийн үлдэгдэл,1,2023,2023,29409.4
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Closing stock,Эцсийн үлдэгдэл,1,2022,2022,32747.7
+0,Mongolia,Монгол Улс,national,,Sheep,Хонь,1,Closing stock,Эцсийн үлдэгдэл,1,2021,2021,31087
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Opening stock,Эхний үлдэгдэл,0,2023,2023,27569.4
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Opening stock,Эхний үлдэгдэл,0,2022,2022,26456.1
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Opening stock,Эхний үлдэгдэл,0,2021,2021,27720.3
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Total additions,Нийт нэмэгдсэн,1,2023,2023,6367.8
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Total additions,Нийт нэмэгдсэн,1,2022,2022,9985.1
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Total additions,Нийт нэмэгдсэн,1,2021,2021,7502
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Growth in livestock,Малын өсөлт,5,2023,2023,6367.8
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Growth in livestock,Малын өсөлт,5,2022,2022,9984.8
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Growth in livestock,Малын өсөлт,5,2021,2021,7502
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Import of stock,Импорт,5,2023,2023,0
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Import of stock,Импорт,5,2022,2022,0.3
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Import of stock,Импорт,5,2021,2021,0
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Total reductions,Нийт хасагдсан,1,2023,2023,9319
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Total reductions,Нийт хасагдсан,1,2022,2022,8871.8
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Total reductions,Нийт хасагдсан,1,2021,2021,8766.1
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Livestock slaughtered,Нядалсан мал,5,2023,2023,7204.3
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Livestock slaughtered,Нядалсан мал,5,2022,2022,8593.7
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Livestock slaughtered,Нядалсан мал,5,2021,2021,7206.2
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Exports of livestock,Экспорт,5,2023,2023,61.4
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Exports of livestock,Экспорт,5,2022,2022,5.4
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Exports of livestock,Экспорт,5,2021,2021,0
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Other reductions in stock,Хорогдсон,5,2023,2023,2053.3
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Other reductions in stock,Хорогдсон,5,2022,2022,272.7
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Other reductions in stock,Хорогдсон,5,2021,2021,1559.9
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2023,2023,-2951.2
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2022,2022,1113.3
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2021,2021,-1264.2
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Closing stock,Эцсийн үлдэгдэл,1,2023,2023,24618.2
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Closing stock,Эцсийн үлдэгдэл,1,2022,2022,27569.4
+0,Mongolia,Монгол Улс,national,,Goats,Ямаа,1,Closing stock,Эцсийн үлдэгдэл,1,2021,2021,26456.1
+0,Mongolia,Монгол Улс,national,,Pigs,Гахай,1,Opening stock,Эхний үлдэгдэл,0,2023,2023,34.8
+0,Mongolia,Монгол Улс,national,,Pigs,Гахай,1,Opening stock,Эхний үлдэгдэл,0,2022,2022,30.6
+0,Mongolia,Монгол Улс,national,,Pigs,Гахай,1,Opening stock,Эхний үлдэгдэл,0,2021,2021,24.5
+0,Mongolia,Монгол Улс,national,,Pigs,Гахай,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2023,2023,-9.2
+0,Mongolia,Монгол Улс,national,,Pigs,Гахай,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2022,2022,4.2
+0,Mongolia,Монгол Улс,national,,Pigs,Гахай,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2021,2021,6
+0,Mongolia,Монгол Улс,national,,Pigs,Гахай,1,Closing stock,Эцсийн үлдэгдэл,1,2023,2023,25.6
+0,Mongolia,Монгол Улс,national,,Pigs,Гахай,1,Closing stock,Эцсийн үлдэгдэл,1,2022,2022,34.8
+0,Mongolia,Монгол Улс,national,,Pigs,Гахай,1,Closing stock,Эцсийн үлдэгдэл,1,2021,2021,30.6
+0,Mongolia,Монгол Улс,national,,Poultry,Тахиа,1,Opening stock,Эхний үлдэгдэл,0,2023,2023,1515.6
+0,Mongolia,Монгол Улс,national,,Poultry,Тахиа,1,Opening stock,Эхний үлдэгдэл,0,2022,2022,1149.9
+0,Mongolia,Монгол Улс,national,,Poultry,Тахиа,1,Opening stock,Эхний үлдэгдэл,0,2021,2021,984.6
+0,Mongolia,Монгол Улс,national,,Poultry,Тахиа,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2023,2023,284.3
+0,Mongolia,Монгол Улс,national,,Poultry,Тахиа,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2022,2022,365.7
+0,Mongolia,Монгол Улс,national,,Poultry,Тахиа,1,Net change in stock,Хөрөнгийн цэвэр өөрчлөлт,1,2021,2021,165.3
+0,Mongolia,Монгол Улс,national,,Poultry,Тахиа,1,Closing stock,Эцсийн үлдэгдэл,1,2023,2023,1799.9
+0,Mongolia,Монгол Улс,national,,Poultry,Тахиа,1,Closing stock,Эцсийн үлдэгдэл,1,2022,2022,1515.6
+0,Mongolia,Монгол Улс,national,,Poultry,Тахиа,1,Closing stock,Эцсийн үлдэгдэл,1,2021,2021,1149.9
