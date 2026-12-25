@@ -401,6 +401,7 @@ def main():
     for f in ("lenis.min.js", "LICENSE"):
         shutil.copy(ROOT / "scripts/vendor/lenis" / f, SITE / "vendor/lenis" / f)
     shutil.copy(ROOT / "scripts/vendor/share.png", SITE / "share.png")   # D81: link preview image
+    shutil.copy(ROOT / "scripts/vendor/apple-touch-icon.png", SITE / "apple-touch-icon.png")   # D85: home-screen icon
     (SITE / "fonts").mkdir(exist_ok=True)
     for f in (ROOT / "scripts/vendor/fonts").glob("*"):
         if f.suffix in (".woff2", ".txt"):
@@ -541,7 +542,7 @@ def main():
     page = site_visuals.apply(page)
     if SITE_URL:                                            # D81: absolute addresses for link previews
         page = page.replace('<meta property="og:image" content="share.png">',
-                            f'<meta property="og:image" content="{SITE_URL}share.png">\n<meta property="og:url" content="{SITE_URL}">'
+                            f'<meta property="og:image" content="{SITE_URL}share.png">\n<meta name="twitter:image" content="{SITE_URL}share.png">\n<meta property="og:url" content="{SITE_URL}">'
                             f'\n<link rel="canonical" href="{SITE_URL}">', 1)
     out = SITE / "index.html"
     out.write_text(page, encoding="utf-8")

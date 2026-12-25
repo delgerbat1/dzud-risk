@@ -573,3 +573,13 @@ Not done (needs Delgerbat): deciding where and under what name the site is publi
 ## D84 (2026-12-22): Website moved to Cloudflare Pages: https://zud.pages.dev/
 Delgerbat did not want his GitHub username in the address and has no budget for a domain. Cloudflare Pages (free plan) publishes the site/ folder from this repo on every push to main, at zud.pages.dev, and works with a private repository, so GitHub Pro is no longer needed to keep the code private. Settings: project "zud", branch main, no build command, output directory "site". Limits checked: 25 MiB per file (largest 13 MB), 20,000 files, 500 builds a month.
 SITE_URL, README, CITATION.cff and .zenodo.json now use https://zud.pages.dev/. The GitHub Pages copy stops working once the repo is private; nothing important links to it yet.
+
+## D85 (2026-12-24): polish pass against a design checklist
+- Fixed: the calculator's handwritten note pushed phones (375 px and narrower) into sideways scrolling; it now sits inside the screen, and `overflow-x:clip` guards the page.
+- Removed the full-width rules between sections and the row rules in the number lists; spacing separates them. Card outlines and the squared paper stay (the notebook look of D80).
+- Buttons, tabs and the layer menu never wrap their text; the three-button switch tightens on very small phones instead.
+- The yellow highlight in "In short" now extends a little past the number on both sides, so the number stays aligned with the text below it.
+- The handwritten-note blue was moved onto the same hue as the site blue (#1f58a3, 214 degrees).
+- Added twitter:title, twitter:description, twitter:image, og:site_name, og:locale (en_US, alternate mn_MN) and a 180 px home-screen icon (scripts/vendor/apple-touch-icon.png).
+- Checked and already fine: focus rings (2 px on every control), no thin weights on small text, shadows tinted navy, no CSS animations (the year Play steps by winter), no fading gradients, no code blocks or quotation blocks, red always paired with words. Kept: the map's cream-to-brown loss scale shifts hue slightly on purpose so its five steps stay distinguishable.
+- Audit after the change: 34 pass, 7 warn, 0 fail.

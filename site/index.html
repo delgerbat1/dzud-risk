@@ -9,15 +9,23 @@
 <meta property="og:title" content="Pricing Dzud Risk: livestock losses, weather and insurance in every soum of Mongolia">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://zud.pages.dev/share.png">
+<meta name="twitter:image" content="https://zud.pages.dev/share.png">
 <meta property="og:url" content="https://zud.pages.dev/">
 <link rel="canonical" href="https://zud.pages.dev/">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Map of Mongolia showing the share of adult livestock lost in each soum in the 2023/24 dzud">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pricing Dzud Risk: livestock losses, weather and insurance in every soum of Mongolia">
+<meta name="twitter:description" content="Search any of Mongolia's 330 soums: losses each winter, the weather, insurance uptake and the 2026 payout threshold. Free open data, in English and Mongolian.">
+<meta name="twitter:image:alt" content="Map of Mongolia showing the share of adult livestock lost in each soum in the 2023/24 dzud">
+<meta property="og:site_name" content="Pricing Dzud Risk">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="mn_MN">
 <meta property="og:description" content="Search any of Mongolia's 330 soums: losses each winter, the weather, insurance uptake and the 2026 payout threshold. Free open data, in English and Mongolian.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%2317202b'/%3E%3Cpath d='M3 10.5h10L11 7H5z' fill='%23ffffff'/%3E%3Crect x='4' y='10.5' width='8' height='3' fill='%23ffffff'/%3E%3Crect x='7.3' y='11' width='1.4' height='2.5' fill='%23a3441a'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/commissioner-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* Commissioner (SIL Open Font License), served with the page: no request to Google, works offline (D70) */
@@ -68,7 +76,7 @@ button{font:inherit;cursor:pointer}
 .hero{position:relative;height:520vh;background:var(--page)}
 /* chapter 01 slides up into the last part of the opening and rises with the mist (no blank screen, no seam) */
 main{position:relative;z-index:4;margin-top:-40vh}
-.stage{position:sticky;top:0;height:100vh;min-height:560px;overflow:hidden;background:linear-gradient(180deg,#141f38 0%,#2c3a62 45%,#e6ad86 66%,#dfe6f0 67%,#dfe6f0 100%)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:linear-gradient(180deg,#141f38 0%,#2c3a62 45%,#e6ad86 66%,#dfe6f0 67%,#dfe6f0 100%)}
 #ger{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.6s var(--ease)}
 #ger.ready{opacity:1}
 .shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(14,26,43,.74) 0%,rgba(14,26,43,.38) 38%,rgba(14,26,43,0) 62%),linear-gradient(0deg,rgba(14,26,43,.4) 0%,rgba(14,26,43,0) 38%)}
@@ -739,7 +747,7 @@ details>summary{border-radius:999px}
 @font-face{font-family:'Caveat';font-style:normal;font-display:swap;font-weight:700;src:url(fonts/caveat-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:'Caveat';font-style:normal;font-display:swap;font-weight:700;src:url(fonts/caveat-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 /* D80: notebook theme - squared paper, drawn outlines, blue-pen notes (replaces the soft rounded cards of D78) */
-:root{--pen:#1f45a0;--gridline:rgba(29,79,145,.09);--hl:rgba(240,190,80,.55);--outline:#17202b}
+:root{--pen:#1f58a3;--gridline:rgba(29,79,145,.09);--hl:rgba(240,190,80,.55);--outline:#17202b}
 html:not([data-theme=light]){--pen:#a9c1ff;--gridline:rgba(160,190,255,.07);--hl:rgba(240,190,80,.28);--outline:#c9d3df}
 #map.mapopen{background-color:var(--page);background-image:linear-gradient(var(--gridline) 1px,transparent 1px),linear-gradient(90deg,var(--gridline) 1px,transparent 1px);background-size:22px 22px}
 .mapcard,#sout,.short a,.steps.il li,.flow.il li,.calc,.th26,.pair figure{border-radius:3px!important;box-shadow:none!important;border:1.5px solid var(--outline)!important;background:var(--paper)!important}
@@ -749,7 +757,7 @@ html:not([data-theme=light]){--pen:#a9c1ff;--gridline:rgba(160,190,255,.07);--hl
 #layersel{background-color:var(--paper)!important;border:1.5px solid var(--outline)!important}
 .morebox>summary{border:1.5px solid var(--outline);background:transparent!important}
 .short a:hover{transform:none!important;box-shadow:none!important;background:var(--page)!important}
-.short b{display:inline;align-self:flex-start;background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 90%,transparent 90%);padding:0 2px}
+.short b{display:inline;align-self:flex-start;background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 90%,transparent 90%);padding:0 .22em;margin:0 -.22em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .ill{border-radius:2px!important}
 /* handwritten notes */
 .hand{position:absolute;font-family:Caveat,'Comic Sans MS',cursive;font-weight:400;font-size:26px;line-height:1.05;color:var(--pen);pointer-events:none;z-index:5;max-width:15em}
@@ -760,7 +768,15 @@ html:not([data-theme=light]){--pen:#a9c1ff;--gridline:rgba(160,190,255,.07);--hl
 .hfind{left:2px;top:-38px;white-space:nowrap}
 .hcalc{left:230px;top:-36px;white-space:nowrap;transform:rotate(-2deg)}
 .hthr{position:static;display:block;margin-top:18px;transform:rotate(-1.5deg)}
-@media (max-width:760px){.hmap,.hand-arrow{display:none}.hfind{top:-32px}.mapintro .finder{margin-top:30px!important}.hcalc{top:-32px}}
+@media (max-width:760px){.hmap,.hand-arrow{display:none}.hfind{top:-32px}.mapintro .finder{margin-top:30px!important}.hcalc{top:-32px;left:10px;transform:rotate(-1deg)}}
+/* D85: polish pass - fewer rules, nothing scrolls sideways, buttons on one line */
+html,body{overflow-x:clip}
+button,.chip,.tab,#layersel,.hgo{white-space:nowrap}
+section.panel{border-top:0!important}
+.stats,.stats .stat{border-top:0!important;border-bottom:0!important}
+.hled li,.thkey li,dl.terms dd{border-bottom:0!important}
+input[type=range]{color:var(--mute)}
+@media (max-width:400px){.switch button{padding-left:10px!important;padding-right:10px!important}}
 </style>
 </head>
 <body>

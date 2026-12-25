@@ -187,7 +187,7 @@ CTL_JS = r'''<script>
 
 
 NB_CSS = r'''/* D80: notebook theme - squared paper, drawn outlines, blue-pen notes (replaces the soft rounded cards of D78) */
-:root{--pen:#1f45a0;--gridline:rgba(29,79,145,.09);--hl:rgba(240,190,80,.55);--outline:#17202b}
+:root{--pen:#1f58a3;--gridline:rgba(29,79,145,.09);--hl:rgba(240,190,80,.55);--outline:#17202b}
 html:not([data-theme=light]){--pen:#a9c1ff;--gridline:rgba(160,190,255,.07);--hl:rgba(240,190,80,.28);--outline:#c9d3df}
 #map.mapopen{background-color:var(--page);background-image:linear-gradient(var(--gridline) 1px,transparent 1px),linear-gradient(90deg,var(--gridline) 1px,transparent 1px);background-size:22px 22px}
 .mapcard,#sout,.short a,.steps.il li,.flow.il li,.calc,.th26,.pair figure{border-radius:3px!important;box-shadow:none!important;border:1.5px solid var(--outline)!important;background:var(--paper)!important}
@@ -197,7 +197,7 @@ html:not([data-theme=light]){--pen:#a9c1ff;--gridline:rgba(160,190,255,.07);--hl
 #layersel{background-color:var(--paper)!important;border:1.5px solid var(--outline)!important}
 .morebox>summary{border:1.5px solid var(--outline);background:transparent!important}
 .short a:hover{transform:none!important;box-shadow:none!important;background:var(--page)!important}
-.short b{display:inline;align-self:flex-start;background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 90%,transparent 90%);padding:0 2px}
+.short b{display:inline;align-self:flex-start;background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 90%,transparent 90%);padding:0 .22em;margin:0 -.22em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .ill{border-radius:2px!important}
 /* handwritten notes */
 .hand{position:absolute;font-family:Caveat,'Comic Sans MS',cursive;font-weight:400;font-size:26px;line-height:1.05;color:var(--pen);pointer-events:none;z-index:5;max-width:15em}
@@ -208,7 +208,17 @@ html:not([data-theme=light]){--pen:#a9c1ff;--gridline:rgba(160,190,255,.07);--hl
 .hfind{left:2px;top:-38px;white-space:nowrap}
 .hcalc{left:230px;top:-36px;white-space:nowrap;transform:rotate(-2deg)}
 .hthr{position:static;display:block;margin-top:18px;transform:rotate(-1.5deg)}
-@media (max-width:760px){.hmap,.hand-arrow{display:none}.hfind{top:-32px}.mapintro .finder{margin-top:30px!important}.hcalc{top:-32px}}
+@media (max-width:760px){.hmap,.hand-arrow{display:none}.hfind{top:-32px}.mapintro .finder{margin-top:30px!important}.hcalc{top:-32px;left:10px;transform:rotate(-1deg)}}
+'''
+
+POLISH_CSS = r'''/* D85: polish pass - fewer rules, nothing scrolls sideways, buttons on one line */
+html,body{overflow-x:clip}
+button,.chip,.tab,#layersel,.hgo{white-space:nowrap}
+section.panel{border-top:0!important}
+.stats,.stats .stat{border-top:0!important;border-bottom:0!important}
+.hled li,.thkey li,dl.terms dd{border-bottom:0!important}
+input[type=range]{color:var(--mute)}
+@media (max-width:400px){.switch button{padding-left:10px!important;padding-right:10px!important}}
 '''
 
 NB_JS = r'''<script>
@@ -287,6 +297,6 @@ def apply(page):
     page = page[:i] + short + "\n" + page[i:]
     k = page.rindex("</style>")
     caveat = (pathlib.Path(__file__).parent / "vendor/fonts/caveat.css").read_text(encoding="utf-8")
-    page = page[:k] + ILL_CSS + TILE_CSS + CTL_CSS + caveat + NB_CSS + page[k:]
+    page = page[:k] + ILL_CSS + TILE_CSS + CTL_CSS + caveat + NB_CSS + POLISH_CSS + page[k:]
     page = page.replace("</body>", CTL_JS + NB_JS + "</body>", 1)
     return page
