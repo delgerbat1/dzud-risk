@@ -949,7 +949,7 @@ function draw(){
   else{const L=LAYERS[LAYER],lab=T(L.l,L.lm);lgT.textContent=T(L.t,L.tm);
     lg.innerHTML=L.b.map((b,i)=>`<li><i style="background:${b[1]}"></i>${lab[i]}</li>`).join('')+`<li><i style="background:${NODATA}"></i>${T('no data','мэдээгүй')}</li>`;
     ps.forEach((p,i)=>{const v=S[i].v[YEAR];p.style.fill=colour(LAYER,v?v[LAYER]:null);});drawDots();}
-  if(sel!=null)render(panel,sel);else panel.innerHTML=`<span>${T('Hover over a soum, or tap it, for its numbers.','Сумын дээр хулганаа аваачих эсвэл дарж тоог нь харна уу.')}</span>`;
+  if(sel!=null)render(panel,sel);else panel.innerHTML=`<span>${(matchMedia('(hover:none)').matches?T('Tap a soum for its numbers.','Сум дээр дарж тоог нь харна уу.'):T('Hover over a soum, or click it, for its numbers.','Сум дээр хулганаа аваачих эсвэл дарж тоог нь харна уу.'))}</span>`;
 }
 
 /* two dzuds */

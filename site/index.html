@@ -651,7 +651,7 @@ main{margin-top:0}
   .parts a{grid-template-columns:1fr}.parts a .pk{grid-row:auto;padding:0}
   .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--page);border-top:1px solid var(--rule);
     padding:6px 4px calc(6px + env(safe-area-inset-bottom));justify-content:space-around}
-  .tabbar a{flex:1;text-align:center;font-size:12.5px;line-height:1.2;color:var(--slate);text-decoration:none;padding:8px 2px;border-radius:4px}
+  .tabbar a{flex:1;text-align:center;font-size:12.5px;line-height:1.2;white-space:nowrap;min-height:44px;display:flex;align-items:center;justify-content:center;color:var(--slate);text-decoration:none;padding:8px 2px;border-radius:4px}
   .tabbar a[aria-current=true]{color:var(--ink);font-weight:600;background:rgba(127,140,160,.12)}
   body{padding-bottom:64px}
 }
@@ -777,6 +777,30 @@ section.panel{border-top:0!important}
 .hled li,.thkey li,dl.terms dd{border-bottom:0!important}
 input[type=range]{color:var(--mute)}
 @media (max-width:400px){.switch button{padding-left:10px!important;padding-right:10px!important}}
+/* D86: "not vibe-coded" pass */
+/* the winter heading never breaks word by word; the menu moves to the next line instead */
+.maphead .yr{flex:1 0 auto!important;white-space:nowrap}
+/* the dzud year and the insurance steps: sketches with captions, not a grid of identical boxes */
+.steps.il li,.flow.il li{border:0!important;background:transparent!important;padding:0!important}
+.steps.il li>span,.steps.il li>b,.steps.il li>p,.flow.il li>span,.flow.il li>b,.flow.il li>p{padding:0!important}
+.steps.il .ill,.flow.il .ill{border:1.5px solid var(--outline);border-radius:3px!important}
+@media (max-width:640px){
+ .steps.il,.flow.il{grid-template-columns:1fr!important;gap:22px!important}
+ .steps.il li,.flow.il li{display:grid!important;grid-template-columns:116px 1fr;column-gap:16px;row-gap:2px;align-items:start}
+ .steps.il li .ill,.flow.il li .ill{grid-row:1 / span 3;margin:0!important}
+}
+/* uneven rhythm: sections that continue the one before sit closer to it */
+#short.panel{padding-top:48px!important}
+#two.panel,#record.panel,#early.panel{padding-top:64px!important}
+/* 44 px touch targets on phones, without changing how the controls look */
+@media (pointer:coarse){
+ #lang-en,#lang-mn,#theme,#play,.switch button,.thr button{position:relative}
+ #lang-en::after,#lang-mn::after,#theme::after,#play::after,.switch button::after,.thr button::after{content:"";position:absolute;left:0;right:0;top:-8px;bottom:-8px}
+ details>summary{min-height:44px}
+ .hled button{min-height:44px}
+ input[type=range]{height:44px}
+ .cat a{display:inline-block;padding:11px 0;margin:-11px 0}
+}
 </style>
 </head>
 <body>
@@ -1150,7 +1174,7 @@ input[type=range]{color:var(--mute)}
   </ul></div></details>
 </div></section>
 </main>
-<nav class="tabbar" aria-label="Sections"><a href="#map" data-mn="Газрын зураг">Map</a><a href="#top" data-mn="Зуд">Dzud</a><a href="#insurance" data-mn="Даатгал">Insurance</a><a href="#weather" data-mn="Эрт анхааруулга">Early warning</a><a href="#data" data-mn="Өгөгдөл">Data</a></nav>
+<nav class="tabbar" aria-label="Sections"><a href="#map" data-mn="Сумд">Map</a><a href="#top" data-mn="Зуд">Dzud</a><a href="#insurance" data-mn="Даатгал">Insurance</a><a href="#data" data-mn="Өгөгдөл">Data</a></nav>
 
 <footer class="wrap">
   <p class="fmeta" data-mn="Хувилбар 1.0. Өгөгдөл шинэчилсэн: 2026 оны 12 дугаар сарын 21. Тоо бүр нийтэд нээлттэй эх сурвалжаас, хадгалсан скриптээр гарсан.">Version 1.0. Data updated 21 December 2026. Every number comes from a public source through a saved script.</p>
@@ -1270,7 +1294,7 @@ function draw(){
   else{const L=LAYERS[LAYER],lab=T(L.l,L.lm);lgT.textContent=T(L.t,L.tm);
     lg.innerHTML=L.b.map((b,i)=>`<li><i style="background:${b[1]}"></i>${lab[i]}</li>`).join('')+`<li><i style="background:${NODATA}"></i>${T('no data','мэдээгүй')}</li>`;
     ps.forEach((p,i)=>{const v=S[i].v[YEAR];p.style.fill=colour(LAYER,v?v[LAYER]:null);});drawDots();}
-  if(sel!=null)render(panel,sel);else panel.innerHTML=`<span>${T('Hover over a soum, or tap it, for its numbers.','Сумын дээр хулганаа аваачих эсвэл дарж тоог нь харна уу.')}</span>`;
+  if(sel!=null)render(panel,sel);else panel.innerHTML=`<span>${(matchMedia('(hover:none)').matches?T('Tap a soum for its numbers.','Сум дээр дарж тоог нь харна уу.'):T('Hover over a soum, or click it, for its numbers.','Сум дээр хулганаа аваачих эсвэл дарж тоог нь харна уу.'))}</span>`;
 }
 
 /* two dzuds */

@@ -219,6 +219,30 @@ section.panel{border-top:0!important}
 .hled li,.thkey li,dl.terms dd{border-bottom:0!important}
 input[type=range]{color:var(--mute)}
 @media (max-width:400px){.switch button{padding-left:10px!important;padding-right:10px!important}}
+/* D86: "not vibe-coded" pass */
+/* the winter heading never breaks word by word; the menu moves to the next line instead */
+.maphead .yr{flex:1 0 auto!important;white-space:nowrap}
+/* the dzud year and the insurance steps: sketches with captions, not a grid of identical boxes */
+.steps.il li,.flow.il li{border:0!important;background:transparent!important;padding:0!important}
+.steps.il li>span,.steps.il li>b,.steps.il li>p,.flow.il li>span,.flow.il li>b,.flow.il li>p{padding:0!important}
+.steps.il .ill,.flow.il .ill{border:1.5px solid var(--outline);border-radius:3px!important}
+@media (max-width:640px){
+ .steps.il,.flow.il{grid-template-columns:1fr!important;gap:22px!important}
+ .steps.il li,.flow.il li{display:grid!important;grid-template-columns:116px 1fr;column-gap:16px;row-gap:2px;align-items:start}
+ .steps.il li .ill,.flow.il li .ill{grid-row:1 / span 3;margin:0!important}
+}
+/* uneven rhythm: sections that continue the one before sit closer to it */
+#short.panel{padding-top:48px!important}
+#two.panel,#record.panel,#early.panel{padding-top:64px!important}
+/* 44 px touch targets on phones, without changing how the controls look */
+@media (pointer:coarse){
+ #lang-en,#lang-mn,#theme,#play,.switch button,.thr button{position:relative}
+ #lang-en::after,#lang-mn::after,#theme::after,#play::after,.switch button::after,.thr button::after{content:"";position:absolute;left:0;right:0;top:-8px;bottom:-8px}
+ details>summary{min-height:44px}
+ .hled button{min-height:44px}
+ input[type=range]{height:44px}
+ .cat a{display:inline-block;padding:11px 0;margin:-11px 0}
+}
 '''
 
 NB_JS = r'''<script>

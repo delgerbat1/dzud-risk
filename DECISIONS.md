@@ -583,3 +583,13 @@ SITE_URL, README, CITATION.cff and .zenodo.json now use https://zud.pages.dev/. 
 - Added twitter:title, twitter:description, twitter:image, og:site_name, og:locale (en_US, alternate mn_MN) and a 180 px home-screen icon (scripts/vendor/apple-touch-icon.png).
 - Checked and already fine: focus rings (2 px on every control), no thin weights on small text, shadows tinted navy, no CSS animations (the year Play steps by winter), no fading gradients, no code blocks or quotation blocks, red always paired with words. Kept: the map's cream-to-brown loss scale shifts hue slightly on purpose so its five steps stay distinguishable.
 - Audit after the change: 34 pass, 7 warn, 0 fail.
+
+## D86 (2026-12-24): "not vibe-coded" pass
+Checked at 320/375/768/1280 px in English and Mongolian. Changed:
+- The map heading ("2023-2024 оны өвөл") broke into four stacked words on phones in Mongolian; it now stays on one line and the layer menu moves below it.
+- "How a dzud builds" and the insurance steps were grids of identical outlined boxes; they are now outlined sketches with captions, and on phones a sketch beside its caption (a much shorter page).
+- Section spacing is uneven on purpose: sections that continue the previous one ("In short", the two dzuds, the insurance record, early warning) sit closer.
+- The map hint told phone users to hover a mouse; phones now read "Tap a soum for its numbers" / "Сум дээр дарж тоог нь харна уу" ("Сумын дээр" corrected to "Сум дээр").
+- Touch targets on phones reach 44 px (language, theme, Play, chart switch, threshold buttons, sliders, disclosure rows, catalogue links) without changing how they look.
+- The phone tab bar wrapped its Mongolian labels; it now has four one-line labels (Map/Сумд, Dzud, Insurance, Data). Early warning stays in the top menu.
+Kept on purpose: the four "In short" tiles (requested), the "(show)" hint on expandable rows, the rust colour for loss numbers (it is the dark end of the loss map's scale). No number or finding changed; audit 34 pass, 7 warn, 0 fail.

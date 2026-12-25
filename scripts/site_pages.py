@@ -114,7 +114,7 @@ CSS = '''
   .parts a{grid-template-columns:1fr}.parts a .pk{grid-row:auto;padding:0}
   .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--page);border-top:1px solid var(--rule);
     padding:6px 4px calc(6px + env(safe-area-inset-bottom));justify-content:space-around}
-  .tabbar a{flex:1;text-align:center;font-size:12.5px;line-height:1.2;color:var(--slate);text-decoration:none;padding:8px 2px;border-radius:4px}
+  .tabbar a{flex:1;text-align:center;font-size:12.5px;line-height:1.2;white-space:nowrap;min-height:44px;display:flex;align-items:center;justify-content:center;color:var(--slate);text-decoration:none;padding:8px 2px;border-radius:4px}
   .tabbar a[aria-current=true]{color:var(--ink);font-weight:600;background:rgba(127,140,160,.12)}
   body{padding-bottom:64px}
 }
@@ -294,7 +294,9 @@ def apply(page, root, mw, mh):
     nav = "".join(f'<a href="{h}" data-mn="{mn}">{en}</a>' for h, en, mn in NAV)
     page, n = re.subn(r'<nav aria-label="Sections">.*?</nav>', f'<nav aria-label="Sections">{nav}</nav>', page, count=1, flags=re.S)
     assert n == 1
-    page = page.replace("</main>", f'</main>\n<nav class="tabbar" aria-label="Sections">{nav}</nav>', 1)
+    # D86: the phone tab bar keeps four short labels that never wrap (Early warning stays in the top menu)
+    tabs = "".join(f'<a href="{h}" data-mn="{"Сумд" if h == "#map" else mn}">{en}</a>' for h, en, mn in NAV if h != "#weather")
+    page = page.replace("</main>", f'</main>\n<nav class="tabbar" aria-label="Sections">{tabs}</nav>', 1)
     # the menu underline (D71) also follows on the phone tab bar
     page = R(page, """const links=[...document.querySelectorAll('.bar nav a[href^="#"]')]""",
              """const links=[...document.querySelectorAll('.bar nav a[href^="#"],.tabbar a[href^="#"]')]""")
