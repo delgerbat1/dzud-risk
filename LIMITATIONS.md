@@ -95,3 +95,9 @@ We report these rather than "fixing" NSO's numbers, because we cannot know which
 - Soums not listed in Resolution No. 39 (e.g. the villages Tsagaannuur 18340 and Khatgal 26770, and boundary shapes without a statistics-office match) are grey.
 - The replay keeps the policies and premiums of each past year. If premiums are raised for the lower thresholds, the gain to herders is smaller; we have no public 2026 premium rates per soum.
 - The glossary definition of "том малын зүй бус хорогдол" (losses other than slaughter or sale) is our plain-language reading of how the statistics office uses the term, not a quoted official definition. UNVERIFIED against an NSO methodology document.
+
+## L30 (2026-12-26): advance payouts and the history note
+- Since the December 2025 amendment (law article 12.4) insurers may pay part of the compensation in advance once per contract. No advance payment has been reported in public data yet, so the site's payout timing ("September or October") describes the record up to 2025, not a rule for the future.
+- The history note ("Before index insurance") summarises published studies; it is background, not an analysis of our data. The count of herding families in 1990-1997 is quoted from Mahul and Skees (2007), not computed from NSO data, because our NSO download of herder households starts in 2010.
+- Sources disagree on the first IBLI year (World Bank 2015 says four aimags at launch; Mahul and Skees 2007 and World Bank 2009 say three). We use three.
+- A January 2026 news report gave 4% in 120 soums and 5% in 155 soums under the new thresholds; our parse of the appendix to Resolution No. 39 gives 140, 165 and 25 (330 soums). We use the resolution appendix, the primary source.

@@ -101,6 +101,8 @@ sens = {"caught_pct_chosen": round(100 * (m.r_chosen & m.disaster).sum() / m.dis
         "disaster_rate_pct": round(100 * m.disaster.mean(), 1),
         "caught_pct_chosen_or_ndvi": round(100 * (m.r_both & m.disaster).sum() / m.disaster.sum(), 1),
         "median_ndvi_pct_2017_18": m[m.winter == "2017/18"].ndvi_pct_normal.median(),
+        # D87: summer 2009, before the 2009/10 dzud; read straight from the NDVI file because the soum panel starts in 2011/12
+        "median_ndvi_pct_2009_10": pd.read_csv(os.path.join(ROOT, "data", "processed", "ndvi_soum_summer_2000_2025.csv")).query("summer_year == 2009").ndvi_pct_normal.median(),
         "median_ndvi_pct_2023_24": m[m.winter == "2023/24"].ndvi_pct_normal.median(),
         "median_rain_pct_2017_18": m[m.winter == "2017/18"].s_prev_summer_rain_pct_normal.median(),
         "median_rain_pct_2023_24": m[m.winter == "2023/24"].s_prev_summer_rain_pct_normal.median()}

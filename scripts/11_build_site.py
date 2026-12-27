@@ -264,7 +264,7 @@ def new_findings():
         "__UPQ1__": f'{float(q["smallest"]["median_uptake_pct"]):.0f}', "__UPQ4__": f'{float(q["largest"]["median_uptake_pct"]):.0f}',
         "__UP30__": f'{-float(u["30%+"]["median_change_pct"]):.0f}', "__UPMOD__": f'{float(u["6-15%"]["median_change_pct"]):.0f}',
         "__UPHH30__": f'{float(u["30%+"]["median_herder_hh_change_pct"]):+.1f}'.replace("-", "−"),
-        "__N1718__": f'{n["median_ndvi_pct_2017_18"]:.0f}', "__N2324__": f'{n["median_ndvi_pct_2023_24"]:.0f}',
+        "__N0910__": f'{n["median_ndvi_pct_2009_10"]:.0f}', "__N2324__": f'{n["median_ndvi_pct_2023_24"]:.0f}',
         "__CH__": f'{n["caught_pct_chosen"]:.0f}', "__CHN__": f'{n["caught_pct_chosen_or_ndvi"]:.0f}',
         "__EXTRA__": f'{n["extra_payouts_ndvi_disaster_pct"]:.0f}', "__BASE__": f'{n["disaster_rate_pct"]:.0f}',
         "__R2324__": f'{n["median_rain_pct_2023_24"]:.0f}', "__PW2324__": f"{pw:.0f}", "__PWN__": str(len(rc)),
@@ -527,6 +527,8 @@ def main():
     sub["__VERSION__"] = SITE_VERSION
     sub["__UPDATED__"] = f"{today.day} {today.strftime('%B')} {today.year}"
     sub["__UPDATED_MN__"] = f"{today.year} оны {MN_MONTH[today.month - 1]} сарын {today.day}"
+    MLA_MONTH = ["Jan.", "Feb.", "Mar.", "Apr.", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]   # D87: MLA 9 date style
+    sub["__UPDATED_MLA__"] = f"{today.day} {MLA_MONTH[today.month - 1]} {today.year}"
     sub["__FONT_FACES__"] = (ROOT / "scripts/vendor/fonts/fonts.css").read_text(encoding="utf-8")
     page = TEMPLATE
     for k, v in sub.items():

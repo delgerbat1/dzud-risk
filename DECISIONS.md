@@ -593,3 +593,14 @@ Checked at 320/375/768/1280 px in English and Mongolian. Changed:
 - Touch targets on phones reach 44 px (language, theme, Play, chart switch, threshold buttons, sliders, disclosure rows, catalogue links) without changing how they look.
 - The phone tab bar wrapped its Mongolian labels; it now has four one-line labels (Map/Сумд, Dzud, Insurance, Data). Early warning stays in the top menu.
 Kept on purpose: the four "In short" tiles (requested), the "(show)" hint on expandable rows, the rust colour for loss numbers (it is the dark end of the loss map's scale). No number or finding changed; audit 34 pass, 7 warn, 0 fail.
+
+## D87 (2026-12-26): full content audit, MLA 9 works cited, history note, byline
+Every sentence of the page was read against its data or source. Fixed:
+- The December 2025 amendment (article 12.4) allows one advance payment per contract; the insurance headline and the "In short" tile now say payouts have come in September or October "so far", and the amendment is described.
+- Thresholds: "every three years" is now tied to law article 7.3, and the early 2026 reset is noted. "State-owned" / "state reinsurer" removed: no reachable source confirmed the ownership of National Reinsurance.
+- Glossary: the statistics office also publishes livestock counts for bags; the old line said soums were the smallest unit with official counts.
+- Rain cross-check: "in every other summer ERA5-Land agrees with the stations" overstated it (2013 also had a large gap); reworded without new numbers.
+- Greenness example: 2017/18 was called "a dzud", but national losses that winter were 4.0%, near the 1971-2025 median (3.6%). Replaced with summer 2009 before the 2009/10 dzud (median soum greenness 92% of normal, added to scripts/24 output).
+- Catalogue button said "Show all 30 tables" but lists 31 (30 statistics-office tables plus the thresholds table); now "Show the full list of tables".
+- Added: author byline (Delgerbat Gantulga, independent researcher; no college named), an MLA 9 "How to cite" line, a "Works cited (MLA 9)" list of 20 sources with DOIs checked through Crossref or DataCite, and a short expandable history note ("Before index insurance: who carried the risk?") built only from sources that were checked, reusing the site's own 74% and -40% figures through the same placeholders.
+- Checked and unchanged: Galshar 89% (346,320 head at the start, 308,457 adult losses), the cold spring of 2023 (herd-weighted spring temperature anomaly -2.1 C, the coldest in 2012-2025), "most deaths in winter and spring" (January-June held 79-86% of the year's adult losses in 2018, 2021, 2023 and 2024, the years since 2011 with national losses above 3.9%; quarterly table adult_losses_by_quarter_aimag), the payout arithmetic, all download links and row counts, and codebook coverage of every column in the three main tables.
