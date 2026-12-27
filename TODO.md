@@ -124,3 +124,6 @@
 - [ ] When GitHub Pro (Student Pack) shows on the account: make the repo private, then check the site still loads (D82)
 - [ ] Zenodo DOI: upload by hand if the repo is private (the GitHub link needs a public repo)
 - [ ] Early 2027: NSO year-end 2026 livestock count -> `python3 scripts/run_all.py --download`, then rebuild and push
+
+## Reminder (added 2026-12-26)
+- [ ] Write "Why I built this" (4-5 sentences, in your own words, not AI) for the website. Ask Claude to place it once written.
